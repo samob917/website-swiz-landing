@@ -27,6 +27,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${base}/demo`, lastModified: STATIC_ROUTES_UPDATED, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/customers`, lastModified: STATIC_ROUTES_UPDATED, changeFrequency: "monthly", priority: 0.7 },
     { url: `${base}/team`, lastModified: STATIC_ROUTES_UPDATED, changeFrequency: "monthly", priority: 0.6 },
+    { url: `${base}/book`, lastModified: new Date("2026-12-02T00:00:00.000Z"), changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/contact`, lastModified: STATIC_ROUTES_UPDATED, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/privacy`, lastModified: STATIC_ROUTES_UPDATED, changeFrequency: "yearly", priority: 0.3 },
     ...(blogLive ? [{ url: `${base}/blog`, lastModified: STATIC_ROUTES_UPDATED, changeFrequency: "weekly" as const, priority: 0.8 }] : []),

@@ -1,11 +1,13 @@
 "use client"
 
 import { useEffect, useState } from "react"
+import Link from "next/link"
 import { usePathname } from "next/navigation"
 import { Calendar } from "lucide-react"
 
-const CALENDLY_URL =
-  "https://calendly.com/zacdermody-schedulingwiz/new-meeting"
+// Bookings happen on our own /book page (Calendly embedded) so that Google
+// Ads can count a booked call as a conversion.
+const BOOK_URL = "/book"
 
 /**
  * "Schedule a call", pinned to the top right of the viewport on every page.
@@ -28,7 +30,8 @@ const CALENDLY_URL =
 export function ScheduleACallFloat() {
   const [scrollY, setScrollY] = useState(0)
   const [viewport, setViewport] = useState(0)
-  const isHome = usePathname() === "/"
+  const pathname = usePathname()
+  const isHome = pathname === "/"
 
   useEffect(() => {
     const onScroll = () => setScrollY(window.scrollY)
@@ -47,11 +50,12 @@ export function ScheduleACallFloat() {
   const pastHero = viewport > 0 && scrollY > viewport * 0.75
   const visible = isHome ? pastHero : true
 
+  // Pointless on the booking page itself.
+  if (pathname === BOOK_URL) return null
+
   return (
-    <a
-      href={CALENDLY_URL}
-      target="_blank"
-      rel="noopener noreferrer"
+    <Link
+      href={BOOK_URL}
       aria-hidden={!visible}
       tabIndex={visible ? 0 : -1}
       className={`fixed right-0 z-50 hidden items-center gap-2 rounded-l-xl border border-r-0 border-white/15 bg-gray-900/90 py-3 pl-5 pr-6 text-sm font-medium text-white shadow-[0_8px_30px_rgba(0,0,0,0.35)] backdrop-blur-md transition-all duration-300 hover:border-yellow-400/60 hover:bg-gray-900 hover:pr-7 lg:inline-flex ${
@@ -60,6 +64,6 @@ export function ScheduleACallFloat() {
     >
       <Calendar className="h-4 w-4 text-yellow-400" />
       Schedule a call
-    </a>
+    </Link>
   )
 }
