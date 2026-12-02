@@ -41,10 +41,13 @@ function consent(state: ConsentState) {
 }
 
 let loaded = false
+// True while the visitor has not opted out. Events are only pushed then.
+let active = false
 
 /** Idempotent: safe to call on every page load and again from the dialog. */
 export function startGTM() {
   if (typeof window === "undefined") return
+  active = true
 
   if (loaded) {
     // Visitor switched back on after opting out during this visit.
@@ -64,6 +67,18 @@ export function startGTM() {
 
 /** Stops Google's tags using cookies or ad data for a visitor who opts out. */
 export function stopGTM() {
+  active = false
   if (!loaded) return
   gtag("consent", "update", consent("denied"))
+}
+
+/**
+ * Sends a named event to the GTM dataLayer, where a trigger can fire a tag on
+ * it (e.g. the Google Ads "Booked call" conversion on `calendly_booked`).
+ * Does nothing for a visitor who has opted out.
+ */
+export function gtmEvent(event: string) {
+  if (!active || typeof window === "undefined") return
+  window.dataLayer = window.dataLayer || []
+  window.dataLayer.push({ event })
 }

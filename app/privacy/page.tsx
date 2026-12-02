@@ -31,7 +31,7 @@ export const metadata: Metadata = {
 
 // Shown to visitors. Update this whenever the policy text changes;
 // scripts/check-privacy-date.mjs warns on every build if it goes stale.
-const LAST_UPDATED = "November 20, 2026"
+const LAST_UPDATED = "December 2, 2026"
 
 export default function PrivacyPage() {
   return (
@@ -102,9 +102,11 @@ export default function PrivacyPage() {
               <p>
                 If you fill in a form here, we receive what you type into it,
                 and we keep it in our email for as long as we are in touch with
-                you. Our &ldquo;schedule a call&rdquo; links go to Calendly,
-                which collects whatever you enter when you book and is covered
-                by its own privacy policy.
+                you. Calls are booked through Calendly, embedded on our booking
+                page, which collects whatever you enter when you book and is
+                covered by its own privacy policy. When you book, we tell Google
+                Ads that a call was booked, so we can see which ads lead to
+                calls; we do not send it what you entered.
               </p>
               <p>
                 PostHog processes analytics data on our behalf, under our

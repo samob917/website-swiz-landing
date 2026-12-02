@@ -4,8 +4,9 @@ import Link from "next/link"
 import { usePathname } from "next/navigation"
 import { Calendar } from "lucide-react"
 
-const CALENDLY_URL =
-  "https://calendly.com/zacdermody-schedulingwiz/new-meeting"
+// Bookings happen on our own /book page (Calendly embedded) so that Google
+// Ads can count a booked call as a conversion.
+const BOOK_URL = "/book"
 
 /**
  * Site-wide closing call to action, rendered above the footer on every page.
@@ -19,6 +20,8 @@ export function ScheduleACall() {
   // directly beneath it was asking twice. Everywhere else this is the only one.
   const pathname = usePathname()
   if (pathname && /^\/uses\/[^/]+/.test(pathname)) return null
+  // On the booking page itself, the calendar is the call to action.
+  if (pathname === BOOK_URL) return null
 
   return (
     <section className="border-t border-gray-100 bg-gray-50">
@@ -32,15 +35,13 @@ export function ScheduleACall() {
         </p>
 
         <div className="mt-5">
-          <a
-            href={CALENDLY_URL}
-            target="_blank"
-            rel="noopener noreferrer"
+          <Link
+            href={BOOK_URL}
             className="group inline-flex items-center gap-2.5 rounded-md bg-gray-900 px-6 py-3 text-sm font-medium text-white transition-colors duration-300 hover:bg-gray-800"
           >
             <Calendar className="h-4 w-4" />
             Schedule a call
-          </a>
+          </Link>
         </div>
 
         <p className="mt-4 text-sm text-gray-500">
