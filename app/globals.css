@@ -19,11 +19,10 @@ html {
    blue one bottom left. Used by every page's opening band, the stats band,
    the closing call to action and the footer. */
 .hero-background {
-  background-color: #0a1020;
-  background-image:
-    radial-gradient(ellipse 85% 60% at 50% -10%, rgba(64, 84, 140, 0.55) 0%, rgba(64, 84, 140, 0.18) 45%, transparent 75%),
-    radial-gradient(ellipse 120% 90% at 50% 50%, transparent 55%, rgba(4, 7, 15, 0.55) 100%),
-    linear-gradient(180deg, #111a30 0%, #0c1324 55%, #0a1020 100%);
+  background-color: #111826;
+  background-image: url("/textures/navy-paper.jpg");
+  background-size: cover;
+  background-position: center;
   position: relative;
   isolation: isolate;
 }
@@ -36,28 +35,79 @@ html {
   inset: 0;
   z-index: -1;
   pointer-events: none;
-  opacity: 0.07;
-  mix-blend-mode: overlay;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E");
+  background: radial-gradient(ellipse 120% 90% at 50% 50%, transparent 55%, rgba(5, 8, 16, 0.35) 100%);
+}
+
+/* The same paper grain on light sections, very faint. */
+.bg-ivory { position: relative; isolation: isolate; }
+.bg-ivory::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image: url("/textures/paper-grain.jpg");
+  background-size: 512px 512px;
+  mix-blend-mode: multiply;
+  opacity: 0.06;
 }
 
 .text-gradient-gold {
-  background: linear-gradient(100deg, #FFE599 0%, #E6C877 50%, #D9B868 100%);
+  background: linear-gradient(100deg, #D9B868 0%, #FFE599 25%, #E6C877 50%, #FFF3C4 70%, #D9B868 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
 }
 
 .btn-gold {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
   background: linear-gradient(180deg, #FFE599 0%, #D9B868 100%);
   box-shadow: 0 0 0 1px rgba(217, 184, 104, 0.6), 0 8px 24px -8px rgba(217, 184, 104, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.55);
-  transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
+/* A band of light that sweeps across every few seconds, and again on hover. */
+.btn-gold::after {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  z-index: -1;
+  background: linear-gradient(110deg, transparent 35%, rgba(255, 255, 255, 0.7) 50%, transparent 65%);
+  transform: translateX(-120%);
+  animation: btn-sheen 5.5s ease-in-out 1.8s infinite;
+}
+.btn-gold:hover::after { animation: btn-sheen-once 0.9s ease-out; }
 .btn-gold:hover {
   transform: translateY(-1px);
-  filter: brightness(1.05);
-  box-shadow: 0 0 0 1px rgba(217, 184, 104, 0.7), 0 14px 34px -10px rgba(217, 184, 104, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.55);
+  box-shadow: 0 0 0 1px rgba(217, 184, 104, 0.75), 0 16px 36px -10px rgba(217, 184, 104, 0.75), inset 0 1px 0 rgba(255, 255, 255, 0.6);
 }
+.btn-gold:active { transform: translateY(0) scale(0.98); }
+@keyframes btn-sheen {
+  0%, 70% { transform: translateX(-120%); }
+  85%, 100% { transform: translateX(120%); }
+}
+@keyframes btn-sheen-once {
+  from { transform: translateX(-120%); }
+  to { transform: translateX(120%); }
+}
+
+/* Gold words catch the light slowly, like metal. */
+.text-gradient-gold {
+  background-size: 220% 100% !important;
+  animation: gold-shimmer 7s ease-in-out infinite;
+}
+@keyframes gold-shimmer {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+/* Headline words rise in, one after another. */
+@keyframes word-rise {
+  from { opacity: 0; transform: translateY(0.35em); filter: blur(6px); }
+  to { opacity: 1; transform: none; filter: blur(0); }
+}
+.word-rise { display: inline-block; animation: word-rise 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
 
 /* Section label: a small gold diamond and the label in quiet navy. */
 .eyebrow {
@@ -143,7 +193,7 @@ html.theme-light .hero-home .hero-spot { background: radial-gradient(420px circl
 .fade-up { animation: fade-up 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
 
 @media (prefers-reduced-motion: reduce) {
-  .fade-up, .hero-drift { animation: none; }
+  .fade-up, .hero-drift, .word-rise, .text-gradient-gold, .btn-gold::after { animation: none; }
   .reveal { opacity: 1; transform: none; transition: none; }
 }
 
@@ -188,12 +238,11 @@ html.theme-light .hero-home .hero-spot { background: radial-gradient(420px circl
   width: 100%;
 }
 
-/* Same navy gradient as .hero-background; kept so existing pages need no change. */
+/* Same slide paper as .hero-background; kept so existing pages need no change. */
 .medical-pattern {
-  background-image:
-    radial-gradient(ellipse 85% 60% at 50% -10%, rgba(64, 84, 140, 0.55) 0%, rgba(64, 84, 140, 0.18) 45%, transparent 75%),
-    radial-gradient(ellipse 120% 90% at 50% 50%, transparent 55%, rgba(4, 7, 15, 0.55) 100%),
-    linear-gradient(180deg, #111a30 0%, #0c1324 55%, #0a1020 100%);
+  background-image: url("/textures/navy-paper.jpg");
+  background-size: cover;
+  background-position: center;
 }
 
 /* Blue gradient only, no lines */

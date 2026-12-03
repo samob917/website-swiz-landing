@@ -1,12 +1,11 @@
 import Image from "next/image"
 import Link from "next/link"
-import { ArrowRight, ArrowUpRight, PlayCircle } from "lucide-react"
+import { ArrowRight, ArrowUpRight } from "lucide-react"
 import LogoCarousel from "@/components/logo-carousel"
 import { Reveal } from "@/components/reveal"
 import { TypedAgain } from "@/components/home/typed-again"
 import { CountUp } from "@/components/home/count-up"
 import { HeroSpotlight } from "@/components/home/hero-spotlight"
-import { ScheduleStory } from "@/components/home/schedule-story"
 
 const testimonials = [
   {
@@ -121,8 +120,8 @@ export default function HomePage() {
             Backed by Y Combinator
           </a>
 
-          <h1 className="fade-up mt-8 text-[2.9rem] font-semibold leading-[0.98] tracking-[-0.045em] text-white sm:text-7xl lg:text-[6.5rem]" style={{ animationDelay: "80ms" }}>
-            Never schedule <TypedAgain />
+          <h1 className="mt-8 text-[2.9rem] font-semibold leading-[0.98] tracking-[-0.045em] text-white sm:text-7xl lg:text-[6.5rem]" style={{ animationDelay: "80ms" }}>
+            <span className="word-rise" style={{ animationDelay: "60ms" }}>Never</span>{" "}<span className="word-rise" style={{ animationDelay: "180ms" }}>schedule</span>{" "}<TypedAgain />
           </h1>
 
           <p className="fade-up mx-auto mt-7 max-w-[38rem] text-lg leading-relaxed text-white/80 sm:text-xl" style={{ animationDelay: "160ms" }}>
@@ -136,13 +135,6 @@ export default function HomePage() {
             >
               Schedule a call
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
-            </Link>
-            <Link
-              href="/demo"
-              className="group inline-flex w-full items-center justify-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-7 py-3.5 text-[15px] font-semibold text-white transition hover:border-white/25 hover:bg-white/[0.08] sm:w-auto"
-            >
-              <PlayCircle className="h-4 w-4 text-yellow-400" />
-              Watch the demo
             </Link>
           </div>
         </div>
@@ -177,9 +169,6 @@ export default function HomePage() {
           <LogoCarousel />
         </div>
       </section>
-
-      {/* ───────────────────────── Scroll story ───────────────────────── */}
-      <ScheduleStory />
 
       {/* ───────────────────────── What we build ───────────────────────── */}
       <section className="bg-ivory py-20 sm:py-28">
