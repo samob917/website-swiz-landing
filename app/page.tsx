@@ -88,7 +88,7 @@ export default function HomePage() {
 
           <div className="mb-7 sm:mb-10 md:mb-12">
             <span className="inline-block border border-white/20 text-white/70 text-[10px] sm:text-sm font-medium uppercase tracking-wider sm:tracking-widest px-3 py-1 sm:px-5 sm:py-2 rounded-full backdrop-blur-sm whitespace-nowrap">
-              Serving 30+ Departments
+              Serving 35+ Departments
             </span>
           </div>
 

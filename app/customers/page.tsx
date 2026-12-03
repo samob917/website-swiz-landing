@@ -111,7 +111,7 @@ export default function CustomersPage() {
           </h1>
           <div className="mt-6">
             <span className="inline-block border border-white/20 text-white/70 text-xs sm:text-sm font-medium uppercase tracking-widest px-5 py-2 rounded-full backdrop-blur-sm">
-              Serving 30+ Departments
+              Serving 35+ Departments
             </span>
           </div>
         </div>
