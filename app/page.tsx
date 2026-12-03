@@ -5,6 +5,7 @@ import LogoCarousel from "@/components/logo-carousel"
 import { Reveal } from "@/components/reveal"
 import { TypedAgain } from "@/components/home/typed-again"
 import { Owl } from "@/components/home/owl"
+import { HeroLogos } from "@/components/home/hero-logos"
 import { CountUp } from "@/components/home/count-up"
 
 const testimonials = [
@@ -127,22 +128,7 @@ export default function HomePage() {
 
         {/* Client logos in white along the bottom of the first screen. */}
         <div className="fade-up relative z-10 mx-auto w-full max-w-6xl px-5 pb-10 sm:px-6 sm:pb-14 lg:px-8" style={{ animationDelay: "360ms" }}>
-          <p className="text-center text-[13px] font-medium uppercase tracking-[0.16em] text-white/60">
-            Serving 35+ departments, including
-          </p>
-          <div className="mt-6 flex flex-wrap items-center justify-center gap-x-10 gap-y-6 sm:gap-x-14">
-            {heroLogos.map((l) => (
-              <Image
-                key={l.src}
-                src={l.src}
-                alt={l.alt}
-                width={l.w}
-                height={l.h}
-                style={{ height: l.h, width: "auto" }}
-                className="max-h-8 opacity-85 brightness-0 invert transition-opacity duration-300 hover:opacity-100 sm:max-h-none"
-              />
-            ))}
-          </div>
+          <HeroLogos logos={heroLogos} />
         </div>
       </section>
 
