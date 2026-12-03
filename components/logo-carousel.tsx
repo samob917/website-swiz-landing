@@ -9,6 +9,7 @@ const logosRow1 = [
   { src: "/logos/ut-southwestern.png", alt: "UT Southwestern Medical Center", width: 180, height: 70 },
   { src: "/logos/hca-healthcare.png", alt: "HCA Healthcare", width: 160, height: 80 },
   { src: "/logos/mass-general-brigham.png", alt: "Mass General Brigham", width: 160, height: 80 },
+  { src: "/logos/ucla-health.png", alt: "UCLA Health", width: 189, height: 42 },
 ]
 
 const logosRow2 = [
@@ -19,6 +20,7 @@ const logosRow2 = [
   { src: "/logos/yale.jpg", alt: "Yale", width: 160, height: 80 },
   { src: "/logos/texoma-medical.png", alt: "Texoma Medical Center", width: 160, height: 60 },
   { src: "/logos/university-of-iowa.png", alt: "University of Iowa", width: 110, height: 110 },
+  { src: "/logos/washu-medicine.png", alt: "WashU Medicine", width: 217, height: 32 },
 ]
 
 export default function LogoCarousel() {
