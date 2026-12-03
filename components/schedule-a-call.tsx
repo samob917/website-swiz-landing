@@ -1,6 +1,5 @@
 "use client"
 
-import Image from "next/image"
 import Link from "next/link"
 import { usePathname } from "next/navigation"
 import { ArrowRight } from "lucide-react"
@@ -26,13 +25,11 @@ export function ScheduleACall() {
 
   return (
     <section className="hero-background relative overflow-hidden border-t border-yellow-500/20">
-      <Image src="/emblem.png" alt="" width={171} height={356} aria-hidden className="pointer-events-none absolute left-1/2 top-1/2 h-[26rem] w-auto -translate-x-1/2 -translate-y-1/2 opacity-[0.05]" />
       <div className="relative z-10 mx-auto max-w-3xl px-5 py-24 text-center sm:px-6 sm:py-32 lg:px-8">
-        <Image src="/emblem.png" alt="" width={171} height={356} className="emblem-glow mx-auto h-14 w-auto" />
-        <h2 className="mt-8 text-3xl font-semibold tracking-[-0.035em] text-white sm:text-5xl">
+        <h2 className="text-3xl font-semibold tracking-[-0.035em] text-white sm:text-5xl">
           Want us to build <span className="text-gradient-gold">your schedules?</span>
         </h2>
-        <p className="mx-auto mt-5 max-w-lg text-base leading-relaxed text-white/55 sm:text-lg">
+        <p className="mx-auto mt-5 max-w-lg text-lg leading-relaxed text-white/80 sm:text-xl">
           Tell us how your schedules work and we will build them for you.
         </p>
         <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">

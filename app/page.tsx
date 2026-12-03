@@ -126,12 +126,11 @@ export default function HomePage() {
       <section className="hero-background relative flex min-h-[100svh] flex-col overflow-hidden">
         <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-yellow-500/50 to-transparent" />
         <div className="relative z-10 mx-auto flex w-full max-w-4xl flex-1 flex-col items-center justify-center px-5 pt-28 pb-12 text-center sm:px-6 lg:px-8">
-          <Image src="/emblem.png" alt="" width={171} height={356} priority className="fade-up emblem-glow mb-8 h-20 w-auto sm:h-24" />
           <a
             href="https://www.ycombinator.com"
             target="_blank"
             rel="noopener noreferrer"
-            className="fade-up inline-flex items-center gap-2.5 rounded-full border border-white/10 bg-white/[0.04] py-1.5 pl-1.5 pr-4 text-xs font-medium text-white/70 transition hover:border-white/25 hover:text-white sm:text-[13px]"
+            className="fade-up inline-flex items-center gap-2.5 rounded-full border border-white/10 bg-white/[0.04] py-1.5 pl-1.5 pr-4 text-sm font-medium text-white/85 transition hover:border-white/25 hover:text-white"
           >
             <span className="inline-flex h-5 w-5 items-center justify-center rounded-[5px] bg-[#F26522] text-[11px] font-bold leading-none text-white" style={{ fontFamily: "Helvetica, Arial, sans-serif" }}>
               Y
@@ -139,11 +138,11 @@ export default function HomePage() {
             Backed by Y Combinator
           </a>
 
-          <h1 className="fade-up mt-7 text-[2.9rem] font-semibold leading-[0.98] tracking-[-0.045em] text-white sm:text-7xl lg:text-[6.5rem]" style={{ animationDelay: "80ms" }}>
+          <h1 className="fade-up mt-8 text-[2.9rem] font-semibold leading-[0.98] tracking-[-0.045em] text-white sm:text-7xl lg:text-[6.5rem]" style={{ animationDelay: "80ms" }}>
             Never schedule <span className="text-gradient-gold">again.</span>
           </h1>
 
-          <p className="fade-up mx-auto mt-7 max-w-[38rem] text-base leading-relaxed text-white/60 sm:text-lg" style={{ animationDelay: "160ms" }}>
+          <p className="fade-up mx-auto mt-7 max-w-[38rem] text-lg leading-relaxed text-white/80 sm:text-xl" style={{ animationDelay: "160ms" }}>
             We build your <span className="text-white">call, clinic and block schedules</span> for you. GME programs and provider groups send us their rules and get back a finished schedule, saving hundreds of hours a year.
           </p>
 
@@ -167,7 +166,7 @@ export default function HomePage() {
 
         {/* Client logos in white along the bottom of the first screen. */}
         <div className="fade-up relative z-10 mx-auto w-full max-w-6xl px-5 pb-10 sm:px-6 sm:pb-14 lg:px-8" style={{ animationDelay: "360ms" }}>
-          <p className="text-center text-[11px] font-medium uppercase tracking-[0.2em] text-white/35">
+          <p className="text-center text-[13px] font-medium uppercase tracking-[0.16em] text-white/60">
             Serving 30+ departments, including
           </p>
           <div className="mt-6 flex flex-wrap items-center justify-center gap-x-10 gap-y-6 sm:gap-x-14">
@@ -179,7 +178,7 @@ export default function HomePage() {
                 width={l.w}
                 height={l.h}
                 style={{ height: l.h, width: "auto" }}
-                className="max-h-8 opacity-60 brightness-0 invert transition-opacity duration-300 hover:opacity-100 sm:max-h-none"
+                className="max-h-8 opacity-85 brightness-0 invert transition-opacity duration-300 hover:opacity-100 sm:max-h-none"
               />
             ))}
           </div>
@@ -189,7 +188,7 @@ export default function HomePage() {
       {/* ───────────────────────── Logos ───────────────────────── */}
       <section className="border-b border-line bg-ivory py-14 sm:py-16">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-          <p className="mb-10 text-center text-xs font-semibold uppercase tracking-[0.18em] text-gray-400">
+          <p className="mb-10 text-center text-[13px] font-semibold uppercase tracking-[0.16em] text-slate-500">
             Trusted by programs at leading medical institutions
           </p>
           <LogoCarousel />
@@ -204,32 +203,28 @@ export default function HomePage() {
             <h2 className="mt-4 text-[2rem] font-semibold leading-[1.05] tracking-[-0.035em] text-white sm:text-5xl">
               Not software. <span className="text-gradient-gold">Your schedule, built for you.</span>
             </h2>
-            <p className="mx-auto mt-5 max-w-xl text-base leading-relaxed text-white/55 sm:text-lg">
+            <p className="mx-auto mt-5 max-w-xl text-lg leading-relaxed text-white/75 sm:text-xl">
               Most options hand your team a tool. We hand you the finished schedule.
             </p>
           </Reveal>
 
           <div className="mt-16 grid gap-5 lg:grid-cols-2">
             <Reveal className="rounded-2xl border border-white/10 bg-white/[0.03] p-8 sm:p-10">
-              <p className="text-sm font-semibold uppercase tracking-[0.18em] text-white/40">Scheduling software</p>
+              <p className="text-base font-semibold text-white/70 sm:text-lg">With scheduling software</p>
               <ul className="mt-8 space-y-5">
                 {comparison.map((row) => (
-                  <li key={row.them} className="flex items-start gap-4 text-[15px] leading-relaxed text-white/50 sm:text-base">
-                    <span aria-hidden className="mt-[0.7rem] h-px w-4 shrink-0 bg-white/25" />
+                  <li key={row.them} className="flex items-start gap-4 text-base leading-relaxed text-white/70 sm:text-[17px]">
+                    <span aria-hidden className="mt-[0.8rem] h-px w-4 shrink-0 bg-white/40" />
                     {row.them}
                   </li>
                 ))}
               </ul>
             </Reveal>
             <Reveal delay={120} className="relative overflow-hidden rounded-2xl border border-yellow-500/40 bg-gradient-to-b from-yellow-500/[0.09] to-yellow-500/[0.02] p-8 shadow-[0_0_80px_-20px_rgba(217,184,104,0.35)] sm:p-10">
-              <Image src="/emblem.png" alt="" width={171} height={356} aria-hidden className="pointer-events-none absolute -right-6 -top-6 h-44 w-auto opacity-[0.08]" />
-              <p className="flex items-center gap-2.5 text-sm font-semibold uppercase tracking-[0.18em] text-yellow-400">
-                <Image src="/emblem.png" alt="" width={171} height={356} className="h-6 w-auto" />
-                Scheduling Wizard
-              </p>
+              <p className="text-base font-semibold text-yellow-400 sm:text-lg">With Scheduling Wizard</p>
               <ul className="mt-8 space-y-5">
                 {comparison.map((row) => (
-                  <li key={row.us} className="flex items-start gap-4 text-[15px] leading-relaxed text-white sm:text-base">
+                  <li key={row.us} className="flex items-start gap-4 text-base leading-relaxed text-white sm:text-[17px]">
                     <Check className="mt-1 h-4 w-4 shrink-0 text-yellow-400" strokeWidth={3} />
                     {row.us}
                   </li>
@@ -246,7 +241,7 @@ export default function HomePage() {
           <Reveal className="mx-auto max-w-2xl text-center">
             <p className="eyebrow">How it works</p>
             <h2 className="section-title mt-4">We build schedules for you.</h2>
-            <p className="mt-5 text-base leading-relaxed text-gray-500 sm:text-lg">
+            <p className="mt-5 text-lg leading-relaxed text-slate-600 sm:text-xl">
               Not another tool to learn. A team that takes the whole job off your plate and sends it back finished.
             </p>
           </Reveal>
@@ -259,8 +254,8 @@ export default function HomePage() {
                 <span className="relative mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-navy-950 text-sm font-semibold text-yellow-400 ring-8 ring-ivory">
                   {String(i + 1).padStart(2, "0")}
                 </span>
-                <h3 className="mt-7 text-xl font-semibold tracking-tight text-navy-950">{s.title}</h3>
-                <p className="mx-auto mt-3 max-w-xs text-[15px] leading-relaxed text-gray-500">{s.body}</p>
+                <h3 className="mt-7 text-[1.35rem] font-semibold tracking-tight text-navy-950">{s.title}</h3>
+                <p className="mx-auto mt-3 max-w-xs text-base leading-relaxed text-slate-600 sm:text-[17px]">{s.body}</p>
               </Reveal>
             ))}
           </ol>
@@ -273,7 +268,7 @@ export default function HomePage() {
           <Reveal className="mx-auto max-w-2xl text-center">
             <p className="eyebrow">What we build</p>
             <h2 className="section-title mt-4">Every schedule your program runs.</h2>
-            <p className="mt-5 text-base leading-relaxed text-gray-500 sm:text-lg">
+            <p className="mt-5 text-lg leading-relaxed text-slate-600 sm:text-xl">
               Block, call and clinic, built together so they fit. Plus whatever else your department needs.
             </p>
           </Reveal>
@@ -286,8 +281,8 @@ export default function HomePage() {
                     <Image src={t.img} alt="" width={360} height={240} className="h-[88%] w-[88%] object-contain drop-shadow-[0_12px_24px_rgba(15,22,40,0.10)] transition duration-500 group-hover:scale-[1.04]" />
                   </div>
                   <div className="flex flex-1 flex-col px-6 pb-7 pt-5">
-                    <h3 className="text-xl font-semibold tracking-tight text-navy-950">{t.name}</h3>
-                    <p className="mt-2 flex-1 text-[15px] leading-relaxed text-gray-500">{t.body}</p>
+                    <h3 className="text-[1.35rem] font-semibold tracking-tight text-navy-950">{t.name}</h3>
+                    <p className="mt-2 flex-1 text-base leading-relaxed text-slate-600 sm:text-[17px]">{t.body}</p>
                     <span className="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-navy-950">
                       Learn more
                       <ArrowRight className="h-4 w-4 text-yellow-600 transition-transform group-hover:translate-x-1" />
@@ -311,7 +306,7 @@ export default function HomePage() {
                   {s.value.replace(/[+%s]+$/, "")}
                   <span className="text-yellow-500">{s.value.match(/[+%s]+$/)?.[0]}</span>
                 </p>
-                <p className="mt-3 max-w-[13rem] text-sm leading-snug text-white/50">{s.label}</p>
+                <p className="mt-3 max-w-[14rem] text-base leading-snug text-white/75">{s.label}</p>
               </Reveal>
             ))}
           </div>
@@ -342,7 +337,7 @@ export default function HomePage() {
                   <span aria-hidden className="hidden h-10 w-px bg-line sm:block" />
                   <div>
                     <p className="font-semibold text-navy-950">{featured.author}</p>
-                    <p className="text-sm text-gray-500">{featured.role}</p>
+                    <p className="text-[15px] text-slate-600">{featured.role}</p>
                   </div>
                 </div>
                 <span className="inline-flex items-center gap-1.5 text-sm font-semibold text-navy-950">
@@ -362,13 +357,13 @@ export default function HomePage() {
                   className="group flex h-full flex-col rounded-2xl border border-line bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-yellow-500/50 hover:shadow-[0_30px_60px_-30px_rgba(15,22,40,0.25)]"
                 >
                   <svg aria-hidden viewBox="0 0 32 24" className="h-4 w-5 text-yellow-500" fill="currentColor"><path d="M0 24V14.4C0 6.24 4.32 1.44 12.96 0l1.44 3.36C9.6 4.56 7.2 7.2 6.72 10.8H12V24H0zm18 0V14.4C18 6.24 22.32 1.44 30.96 0l1.44 3.36c-4.8 1.2-7.2 3.84-7.68 7.44H30V24H18z"/></svg>
-                  <blockquote className="mt-5 line-clamp-6 flex-1 text-[15px] leading-relaxed text-gray-600">
+                  <blockquote className="mt-5 line-clamp-6 flex-1 text-base leading-relaxed text-slate-700">
                     {t.quote.replace(/\n+/g, " ")}
                   </blockquote>
                   <div className="mt-7 flex items-end justify-between gap-4 border-t border-line pt-5">
                     <div className="min-w-0">
-                      <p className="text-sm font-semibold text-navy-950">{t.author}</p>
-                      <p className="mt-0.5 text-xs leading-snug text-gray-500">{t.role}</p>
+                      <p className="text-base font-semibold text-navy-950">{t.author}</p>
+                      <p className="mt-0.5 text-sm leading-snug text-slate-600">{t.role}</p>
                     </div>
                     <ArrowRight className="h-4 w-4 shrink-0 text-gray-300 transition group-hover:translate-x-1 group-hover:text-yellow-600" />
                   </div>
@@ -385,7 +380,7 @@ export default function HomePage() {
           <Reveal>
             <p className="eyebrow">Specialties</p>
             <h2 className="section-title mt-4">Serving any specialty.</h2>
-            <p className="mx-auto mt-4 max-w-xl text-[15px] leading-relaxed text-gray-500 sm:text-base">
+            <p className="mx-auto mt-4 max-w-xl text-base leading-relaxed text-slate-600 sm:text-[17px] sm:text-base">
               Residencies, fellowships, attending groups and private practices. If it has a schedule, we can build it.
             </p>
           </Reveal>
@@ -395,18 +390,18 @@ export default function HomePage() {
                 <Link
                   key={s.name}
                   href={`/uses/${s.slug}`}
-                  className="group inline-flex items-center gap-1.5 rounded-full border border-line bg-white px-4 py-2 text-sm font-medium text-navy-950 transition hover:border-yellow-500"
+                  className="group inline-flex items-center gap-1.5 rounded-full border border-line bg-white px-4 py-2 text-[15px] font-medium text-navy-950 transition hover:border-yellow-500"
                 >
                   {s.name}
                   <ArrowUpRight className="h-3.5 w-3.5 text-gray-300 transition group-hover:text-yellow-500" />
                 </Link>
               ) : (
-                <span key={s.name} className="inline-flex items-center rounded-full border border-line bg-white px-4 py-2 text-sm font-medium text-navy-950">
+                <span key={s.name} className="inline-flex items-center rounded-full border border-line bg-white px-4 py-2 text-[15px] font-medium text-navy-950">
                   {s.name}
                 </span>
               ),
             )}
-            <span className="inline-flex items-center rounded-full border border-dashed border-line px-4 py-2 text-sm font-medium italic text-gray-400">
+            <span className="inline-flex items-center rounded-full border border-dashed border-line px-4 py-2 text-[15px] font-medium italic text-slate-500">
               &amp; many others
             </span>
           </Reveal>

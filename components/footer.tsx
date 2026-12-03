@@ -32,15 +32,15 @@ export function Footer() {
         <div className="grid gap-12 md:grid-cols-[1.4fr_1fr_1fr]">
           <div>
             <Link href="/" className="group inline-flex items-center gap-2.5">
-              <Image src="/logo.png" alt="Scheduling Wizard" width={28} height={35} className="h-8 w-6 transition-transform duration-300 group-hover:scale-105" />
+              <Image src="/emblem.png" alt="Scheduling Wizard" width={171} height={356} className="h-9 w-auto transition-transform duration-300 group-hover:scale-105" />
               <span className="text-sm font-semibold tracking-[0.08em]">SCHEDULING <span className="text-yellow-500">WIZARD</span></span>
             </Link>
-            <p className="mt-4 max-w-xs text-sm leading-relaxed text-white/50">
+            <p className="mt-4 max-w-xs text-[15px] leading-relaxed text-white/70">
               Making your scheduling problems disappear. Call, clinic and block schedules, built for you.
             </p>
             <div className="mt-6 space-y-1.5 text-sm">
-              <a href="mailto:founders@schedulingwiz.com" className="block text-white/70 transition hover:text-white">founders@schedulingwiz.com</a>
-              <a href="tel:+13029321448" className="block text-white/70 transition hover:text-white">(302) 932-1448</a>
+              <a href="mailto:founders@schedulingwiz.com" className="block text-white/85 transition hover:text-white">founders@schedulingwiz.com</a>
+              <a href="tel:+13029321448" className="block text-white/85 transition hover:text-white">(302) 932-1448</a>
             </div>
             <a
               href="https://www.linkedin.com/company/scheduling-wizard/"
@@ -55,11 +55,11 @@ export function Footer() {
 
           {COLUMNS.map((col) => (
             <div key={col.title}>
-              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-white/40">{col.title}</p>
+              <p className="text-[13px] font-semibold uppercase tracking-[0.14em] text-yellow-400/90">{col.title}</p>
               <ul className="mt-4 space-y-2.5">
                 {col.links.map((l) => (
                   <li key={l.href}>
-                    <Link href={l.href} className="text-sm text-white/70 transition hover:text-white">
+                    <Link href={l.href} className="text-[15px] text-white/80 transition hover:text-white">
                       {l.label}
                     </Link>
                   </li>
@@ -69,7 +69,7 @@ export function Footer() {
           ))}
         </div>
 
-        <div className="mt-14 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-6 text-xs text-white/40 sm:flex-row">
+        <div className="mt-14 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-6 text-[13px] text-white/60 sm:flex-row">
           <span>&copy; {new Date().getFullYear()} Scheduling Wizard. All rights reserved.</span>
           <span className="flex items-center gap-4">
             <Link href="/privacy" className="transition hover:text-white/80">Privacy Policy</Link>

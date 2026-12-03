@@ -44,8 +44,8 @@ export function Navigation() {
         }`}
       >
         <Link href="/" className="group flex min-w-0 items-center gap-2.5">
-          <Image src="/logo.png" alt="Scheduling Wizard" width={36} height={45} className="h-10 w-8 shrink-0 transition-transform duration-300 group-hover:scale-105" />
-          <span className="truncate text-sm font-semibold tracking-[0.08em] text-white sm:text-[15px]">SCHEDULING <span className="text-yellow-500">WIZARD</span></span>
+          <Image src="/emblem.png" alt="Scheduling Wizard" width={171} height={356} priority className="h-10 w-auto shrink-0 transition-transform duration-300 group-hover:scale-105" />
+          <span className="truncate text-[15px] font-semibold tracking-[0.08em] text-white sm:text-base">SCHEDULING <span className="text-yellow-500">WIZARD</span></span>
         </Link>
 
         <div className="hidden items-center gap-1 lg:flex">
@@ -55,8 +55,8 @@ export function Navigation() {
               <Link
                 key={l.href}
                 href={l.href}
-                className={`rounded-full px-3.5 py-2 text-sm font-medium transition-colors ${
-                  active ? "text-white" : "text-white/60 hover:text-white"
+                className={`rounded-full px-3.5 py-2 text-[15px] font-medium transition-colors ${
+                  active ? "text-white" : "text-white/80 hover:text-white"
                 }`}
               >
                 {l.label}

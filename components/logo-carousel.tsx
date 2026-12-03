@@ -43,7 +43,7 @@ export default function LogoCarousel() {
                 alt={logo.alt}
                 width={logo.width}
                 height={logo.height}
-                className={`${logo.size ?? "max-h-10 sm:max-h-16"} w-auto object-contain opacity-60 grayscale transition-all duration-500 group-hover:opacity-100 group-hover:grayscale-0`}
+                className={`${logo.size ?? "max-h-10 sm:max-h-16"} w-auto object-contain transition-transform duration-300 group-hover:scale-105`}
               />
             </div>
           ))}
@@ -63,7 +63,7 @@ export default function LogoCarousel() {
                 alt={logo.alt}
                 width={logo.width}
                 height={logo.height}
-                className={`${logo.size ?? "max-h-10 sm:max-h-16"} w-auto object-contain opacity-60 grayscale transition-all duration-500 group-hover:opacity-100 group-hover:grayscale-0`}
+                className={`${logo.size ?? "max-h-10 sm:max-h-16"} w-auto object-contain transition-transform duration-300 group-hover:scale-105`}
               />
             </div>
           ))}
