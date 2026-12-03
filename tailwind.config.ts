@@ -26,10 +26,11 @@ const config: Config = {
   				900: '#4A3A17'
   			},
   			navy: {
-  				700: '#272E4D',
-  				800: '#1F263E',
-  				900: '#151C2C',
-  				950: '#0E1422'
+  				600: '#2A3656',
+  				700: '#1C2640',
+  				800: '#141C31',
+  				900: '#0F1628',
+  				950: '#0A1020'
   			},
   			background: 'hsl(var(--background))',
   			foreground: 'hsl(var(--foreground))',

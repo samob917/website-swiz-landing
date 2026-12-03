@@ -19,14 +19,26 @@ html {
    blue one bottom left. Used by every page's opening band, the stats band,
    the closing call to action and the footer. */
 .hero-background {
-  background-color: #111826;
+  background-color: #0a1020;
   background-image:
-    radial-gradient(70% 80% at 100% 0%, rgba(83, 85, 120, 0.55), transparent 65%),
-    radial-gradient(60% 70% at 85% 20%, rgba(39, 46, 77, 0.9), transparent 70%),
-    radial-gradient(40% 40% at 50% 0%, rgba(217, 184, 104, 0.08), transparent 70%),
-    linear-gradient(160deg, #111826 0%, #161d2e 45%, #1f263e 100%);
+    radial-gradient(ellipse 85% 60% at 50% -10%, rgba(64, 84, 140, 0.55) 0%, rgba(64, 84, 140, 0.18) 45%, transparent 75%),
+    radial-gradient(ellipse 120% 90% at 50% 50%, transparent 55%, rgba(4, 7, 15, 0.55) 100%),
+    linear-gradient(180deg, #111a30 0%, #0c1324 55%, #0a1020 100%);
   position: relative;
   isolation: isolate;
+}
+
+/* Fine grain, like the paper texture on the slides. Keeps large navy areas
+   from looking flat or banded. */
+.hero-background::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0.07;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 
 .text-gradient-gold {
@@ -127,9 +139,9 @@ html {
 /* Same navy gradient as .hero-background; kept so existing pages need no change. */
 .medical-pattern {
   background-image:
-    radial-gradient(70% 80% at 100% 0%, rgba(83, 85, 120, 0.55), transparent 65%),
-    radial-gradient(60% 70% at 85% 20%, rgba(39, 46, 77, 0.9), transparent 70%),
-    linear-gradient(160deg, #111826 0%, #161d2e 45%, #1f263e 100%);
+    radial-gradient(ellipse 85% 60% at 50% -10%, rgba(64, 84, 140, 0.55) 0%, rgba(64, 84, 140, 0.18) 45%, transparent 75%),
+    radial-gradient(ellipse 120% 90% at 50% 50%, transparent 55%, rgba(4, 7, 15, 0.55) 100%),
+    linear-gradient(180deg, #111a30 0%, #0c1324 55%, #0a1020 100%);
 }
 
 /* Blue gradient only, no lines */

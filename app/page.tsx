@@ -108,8 +108,9 @@ export default function HomePage() {
   return (
     <>
       {/* ───────────────────────── Hero ───────────────────────── */}
-      <section className="hero-background relative flex min-h-[88vh] items-center overflow-hidden pt-32 pb-24 sm:min-h-[92vh] sm:pt-40 sm:pb-32">
-        <div aria-hidden className="pointer-events-none absolute left-1/2 top-[38%] h-[28rem] w-[56rem] max-w-[140vw] -translate-x-1/2 -translate-y-1/2 rounded-full bg-yellow-500/10 blur-[110px]" />
+      <section className="hero-background relative flex min-h-[100svh] items-center overflow-hidden pt-28 pb-20 sm:pt-32 sm:pb-24">
+        {/* Hairline of gold light along the bottom edge */}
+        <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-yellow-500/50 to-transparent" />
         <div className="relative z-10 mx-auto max-w-4xl px-5 text-center sm:px-6 lg:px-8">
           <a
             href="https://www.ycombinator.com"
@@ -255,9 +256,9 @@ export default function HomePage() {
           <Reveal className="mt-14">
             <Link
               href={`/customers?t=${featured.index}#testimonial`}
-              className="group relative block overflow-hidden rounded-3xl bg-navy-900 p-8 text-white sm:p-12 lg:p-14"
+              className="group relative block overflow-hidden rounded-3xl bg-navy-900 p-8 text-white ring-1 ring-white/5 sm:p-12 lg:p-14"
             >
-              <div aria-hidden className="absolute -right-24 -top-24 h-72 w-72 rounded-full bg-yellow-500/15 blur-3xl" />
+              <div aria-hidden className="absolute -right-32 -top-32 h-96 w-96 rounded-full bg-[rgba(64,84,140,0.35)] blur-3xl" />
               <Quote className="h-9 w-9 text-yellow-400" />
               <blockquote className="relative mt-6 text-lg font-medium leading-relaxed tracking-tight text-white/90 sm:text-2xl sm:leading-[1.5]">
                 {featured.quote}
