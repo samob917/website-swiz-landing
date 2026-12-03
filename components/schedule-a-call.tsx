@@ -1,5 +1,6 @@
 "use client"
 
+import Image from "next/image"
 import Link from "next/link"
 import { usePathname } from "next/navigation"
 import { ArrowRight } from "lucide-react"
@@ -24,31 +25,30 @@ export function ScheduleACall() {
   if (pathname === BOOK_URL) return null
 
   return (
-    <section className="bg-white px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
-      <div className="hero-background relative mx-auto max-w-6xl overflow-hidden rounded-3xl px-6 py-14 text-center sm:px-12 sm:py-20">
-        <div aria-hidden className="absolute left-1/2 top-0 h-64 w-[36rem] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[rgba(64,84,140,0.45)] blur-3xl" />
-        <div className="relative z-10">
-          <h2 className="text-3xl font-semibold tracking-[-0.03em] text-white sm:text-5xl">
-            Want us to build your schedules?
-          </h2>
-          <p className="mx-auto mt-4 max-w-lg text-base leading-relaxed text-white/60 sm:text-lg">
-            Tell us how your schedules work and we will build them for you.
-          </p>
-          <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
-            <Link
-              href={BOOK_URL}
-              className="btn-gold group inline-flex w-full items-center justify-center gap-2 rounded-full px-7 py-3.5 text-sm font-semibold text-navy-950 sm:w-auto sm:text-base"
-            >
-              Schedule a call
-              <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
-            </Link>
-            <Link
-              href="/contact"
-              className="inline-flex w-full items-center justify-center rounded-full border border-white/15 bg-white/5 px-7 py-3.5 text-sm font-semibold text-white transition hover:border-white/30 hover:bg-white/10 sm:w-auto sm:text-base"
-            >
-              Send us a message
-            </Link>
-          </div>
+    <section className="hero-background relative overflow-hidden border-t border-yellow-500/20">
+      <Image src="/emblem.png" alt="" width={171} height={356} aria-hidden className="pointer-events-none absolute left-1/2 top-1/2 h-[26rem] w-auto -translate-x-1/2 -translate-y-1/2 opacity-[0.05]" />
+      <div className="relative z-10 mx-auto max-w-3xl px-5 py-24 text-center sm:px-6 sm:py-32 lg:px-8">
+        <Image src="/emblem.png" alt="" width={171} height={356} className="emblem-glow mx-auto h-14 w-auto" />
+        <h2 className="mt-8 text-3xl font-semibold tracking-[-0.035em] text-white sm:text-5xl">
+          Want us to build <span className="text-gradient-gold">your schedules?</span>
+        </h2>
+        <p className="mx-auto mt-5 max-w-lg text-base leading-relaxed text-white/55 sm:text-lg">
+          Tell us how your schedules work and we will build them for you.
+        </p>
+        <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
+          <Link
+            href={BOOK_URL}
+            className="btn-gold group inline-flex w-full items-center justify-center gap-2 rounded-full px-7 py-3.5 text-[15px] font-semibold text-navy-950 sm:w-auto"
+          >
+            Schedule a call
+            <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+          </Link>
+          <Link
+            href="/contact"
+            className="inline-flex w-full items-center justify-center rounded-full border border-white/10 bg-white/[0.04] px-7 py-3.5 text-[15px] font-semibold text-white transition hover:border-white/25 hover:bg-white/[0.08] sm:w-auto"
+          >
+            Send us a message
+          </Link>
         </div>
       </div>
     </section>

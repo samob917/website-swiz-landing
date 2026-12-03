@@ -1,6 +1,6 @@
 import Image from "next/image"
 import Link from "next/link"
-import { ArrowRight, ArrowUpRight, PlayCircle } from "lucide-react"
+import { ArrowRight, ArrowUpRight, Check, PlayCircle } from "lucide-react"
 import LogoCarousel from "@/components/logo-carousel"
 import { Reveal } from "@/components/reveal"
 
@@ -38,6 +38,14 @@ const testimonialLogos = [
   { src: "/logos/uw-medicine.png", alt: "UW Medicine" },
   { src: "/logos/mass-general-brigham.png", alt: "Mass General Brigham" },
   { src: "/logos/johns-hopkins.png", alt: "Johns Hopkins Medicine" },
+]
+
+// Neutral on purpose: describes how software works, never names or knocks anyone.
+const comparison = [
+  { them: "A new tool your team has to learn", us: "A call with our team to walk through how your schedules work" },
+  { them: "Your team sets up every rule and request", us: "We take your rules in whatever form they live today" },
+  { them: "Your team builds the schedule and fixes what breaks", us: "You review a finished schedule, in the format you already use" },
+  { them: "Mid-year changes land back on your desk", us: "Leave, swaps and new rotations, we handle them through the year" },
 ]
 
 const steps = [
@@ -117,7 +125,8 @@ export default function HomePage() {
       {/* ───────────────────────── Hero ───────────────────────── */}
       <section className="hero-background relative flex min-h-[100svh] flex-col overflow-hidden">
         <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-yellow-500/50 to-transparent" />
-        <div className="relative z-10 mx-auto flex w-full max-w-4xl flex-1 flex-col items-center justify-center px-5 pt-32 pb-12 text-center sm:px-6 lg:px-8">
+        <div className="relative z-10 mx-auto flex w-full max-w-4xl flex-1 flex-col items-center justify-center px-5 pt-28 pb-12 text-center sm:px-6 lg:px-8">
+          <Image src="/emblem.png" alt="" width={171} height={356} priority className="fade-up emblem-glow mb-8 h-20 w-auto sm:h-24" />
           <a
             href="https://www.ycombinator.com"
             target="_blank"
@@ -130,7 +139,7 @@ export default function HomePage() {
             Backed by Y Combinator
           </a>
 
-          <h1 className="fade-up mt-8 text-[2.9rem] font-semibold leading-[0.98] tracking-[-0.045em] text-white sm:text-7xl lg:text-[6.5rem]" style={{ animationDelay: "80ms" }}>
+          <h1 className="fade-up mt-7 text-[2.9rem] font-semibold leading-[0.98] tracking-[-0.045em] text-white sm:text-7xl lg:text-[6.5rem]" style={{ animationDelay: "80ms" }}>
             Never schedule <span className="text-gradient-gold">again.</span>
           </h1>
 
@@ -178,7 +187,7 @@ export default function HomePage() {
       </section>
 
       {/* ───────────────────────── Logos ───────────────────────── */}
-      <section className="border-b border-gray-100 bg-white py-14 sm:py-16">
+      <section className="border-b border-line bg-ivory py-14 sm:py-16">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <p className="mb-10 text-center text-xs font-semibold uppercase tracking-[0.18em] text-gray-400">
             Trusted by programs at leading medical institutions
@@ -187,8 +196,52 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* ───────────────────────── The difference ───────────────────────── */}
+      <section className="hero-background relative overflow-hidden py-24 sm:py-32">
+        <div className="relative z-10 mx-auto max-w-6xl px-5 sm:px-6 lg:px-8">
+          <Reveal className="mx-auto max-w-3xl text-center">
+            <p className="eyebrow on-dark">The difference</p>
+            <h2 className="mt-4 text-[2rem] font-semibold leading-[1.05] tracking-[-0.035em] text-white sm:text-5xl">
+              Not software. <span className="text-gradient-gold">Your schedule, built for you.</span>
+            </h2>
+            <p className="mx-auto mt-5 max-w-xl text-base leading-relaxed text-white/55 sm:text-lg">
+              Most options hand your team a tool. We hand you the finished schedule.
+            </p>
+          </Reveal>
+
+          <div className="mt-16 grid gap-5 lg:grid-cols-2">
+            <Reveal className="rounded-2xl border border-white/10 bg-white/[0.03] p-8 sm:p-10">
+              <p className="text-sm font-semibold uppercase tracking-[0.18em] text-white/40">Scheduling software</p>
+              <ul className="mt-8 space-y-5">
+                {comparison.map((row) => (
+                  <li key={row.them} className="flex items-start gap-4 text-[15px] leading-relaxed text-white/50 sm:text-base">
+                    <span aria-hidden className="mt-[0.7rem] h-px w-4 shrink-0 bg-white/25" />
+                    {row.them}
+                  </li>
+                ))}
+              </ul>
+            </Reveal>
+            <Reveal delay={120} className="relative overflow-hidden rounded-2xl border border-yellow-500/40 bg-gradient-to-b from-yellow-500/[0.09] to-yellow-500/[0.02] p-8 shadow-[0_0_80px_-20px_rgba(217,184,104,0.35)] sm:p-10">
+              <Image src="/emblem.png" alt="" width={171} height={356} aria-hidden className="pointer-events-none absolute -right-6 -top-6 h-44 w-auto opacity-[0.08]" />
+              <p className="flex items-center gap-2.5 text-sm font-semibold uppercase tracking-[0.18em] text-yellow-400">
+                <Image src="/emblem.png" alt="" width={171} height={356} className="h-6 w-auto" />
+                Scheduling Wizard
+              </p>
+              <ul className="mt-8 space-y-5">
+                {comparison.map((row) => (
+                  <li key={row.us} className="flex items-start gap-4 text-[15px] leading-relaxed text-white sm:text-base">
+                    <Check className="mt-1 h-4 w-4 shrink-0 text-yellow-400" strokeWidth={3} />
+                    {row.us}
+                  </li>
+                ))}
+              </ul>
+            </Reveal>
+          </div>
+        </div>
+      </section>
+
       {/* ───────────────────────── How it works ───────────────────────── */}
-      <section className="bg-white py-24 sm:py-32">
+      <section className="bg-ivory py-24 sm:py-32">
         <div className="mx-auto max-w-6xl px-5 sm:px-6 lg:px-8">
           <Reveal className="mx-auto max-w-2xl text-center">
             <p className="eyebrow">How it works</p>
@@ -203,7 +256,7 @@ export default function HomePage() {
             <li aria-hidden className="pointer-events-none absolute left-[calc(16.66%)] right-[calc(16.66%)] top-6 hidden h-px bg-gradient-to-r from-yellow-500/0 via-yellow-500/60 to-yellow-500/0 md:block" ></li>
             {steps.map((s, i) => (
               <Reveal as="li" key={s.title} delay={i * 140} className="relative text-center">
-                <span className="relative mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-navy-950 text-sm font-semibold text-yellow-400 ring-8 ring-white">
+                <span className="relative mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-navy-950 text-sm font-semibold text-yellow-400 ring-8 ring-ivory">
                   {String(i + 1).padStart(2, "0")}
                 </span>
                 <h3 className="mt-7 text-xl font-semibold tracking-tight text-navy-950">{s.title}</h3>
@@ -215,7 +268,7 @@ export default function HomePage() {
       </section>
 
       {/* ───────────────────────── Schedule types ───────────────────────── */}
-      <section className="bg-[#F5F6F9] py-24 sm:py-32">
+      <section className="border-t border-line bg-ivory py-24 sm:py-32">
         <div className="mx-auto max-w-6xl px-5 sm:px-6 lg:px-8">
           <Reveal className="mx-auto max-w-2xl text-center">
             <p className="eyebrow">What we build</p>
@@ -228,8 +281,8 @@ export default function HomePage() {
           <div className="mt-16 grid gap-6 md:grid-cols-3">
             {scheduleTypes.map((t, i) => (
               <Reveal key={t.name} delay={i * 110}>
-                <Link href={t.href} className="group flex h-full flex-col overflow-hidden rounded-[20px] bg-white ring-1 ring-navy-900/[0.06] transition duration-300 hover:-translate-y-1 hover:shadow-[0_30px_60px_-30px_rgba(15,22,40,0.35)] hover:ring-navy-900/10">
-                  <div className="relative m-2 flex h-60 items-center justify-center overflow-hidden rounded-2xl bg-gradient-to-b from-[#EEF0F5] to-[#F7F8FB]">
+                <Link href={t.href} className="group flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-white transition duration-300 hover:-translate-y-1 hover:border-yellow-500/50 hover:shadow-[0_30px_60px_-30px_rgba(15,22,40,0.25)]">
+                  <div className="relative m-2 flex h-60 items-center justify-center overflow-hidden rounded-xl bg-ivory">
                     <Image src={t.img} alt="" width={360} height={240} className="h-[88%] w-[88%] object-contain drop-shadow-[0_12px_24px_rgba(15,22,40,0.10)] transition duration-500 group-hover:scale-[1.04]" />
                   </div>
                   <div className="flex flex-1 flex-col px-6 pb-7 pt-5">
@@ -266,7 +319,7 @@ export default function HomePage() {
       </section>
 
       {/* ───────────────────────── Testimonials ───────────────────────── */}
-      <section className="bg-white py-24 sm:py-32">
+      <section className="bg-ivory py-24 sm:py-32">
         <div className="mx-auto max-w-6xl px-5 sm:px-6 lg:px-8">
           <Reveal className="mx-auto max-w-2xl text-center">
             <p className="eyebrow">Customers</p>
@@ -277,24 +330,24 @@ export default function HomePage() {
           <Reveal className="mt-16">
             <Link
               href={`/customers?t=${featured.index}#testimonial`}
-              className="hero-background group block overflow-hidden rounded-[24px] p-8 text-white sm:p-12 lg:px-16 lg:py-14"
+              className="group block overflow-hidden rounded-2xl border border-line bg-white p-8 transition duration-300 hover:border-yellow-500/50 sm:p-12 lg:px-16 lg:py-14"
             >
               <svg aria-hidden viewBox="0 0 32 24" className="h-6 w-8 text-yellow-500" fill="currentColor"><path d="M0 24V14.4C0 6.24 4.32 1.44 12.96 0l1.44 3.36C9.6 4.56 7.2 7.2 6.72 10.8H12V24H0zm18 0V14.4C18 6.24 22.32 1.44 30.96 0l1.44 3.36c-4.8 1.2-7.2 3.84-7.68 7.44H30V24H18z"/></svg>
-              <blockquote className="mt-7 max-w-4xl text-xl font-medium leading-[1.5] tracking-[-0.01em] text-white/90 sm:text-[1.65rem] sm:leading-[1.45]">
+              <blockquote className="mt-7 max-w-4xl text-xl font-medium leading-[1.5] tracking-[-0.015em] text-navy-950 sm:text-[1.65rem] sm:leading-[1.45]">
                 {featured.quote}
               </blockquote>
-              <div className="mt-12 flex flex-col gap-6 border-t border-white/10 pt-8 sm:flex-row sm:items-center sm:justify-between">
-                <div className="flex items-center gap-5">
-                  <Image src={featured.logo.src} alt={featured.logo.alt} width={180} height={62} className="h-10 w-auto opacity-90 brightness-0 invert" />
-                  <span aria-hidden className="h-10 w-px bg-white/15" />
+              <div className="mt-12 flex flex-col gap-6 border-t border-line pt-8 sm:flex-row sm:items-center sm:justify-between">
+                <div className="flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:gap-5">
+                  <Image src={featured.logo.src} alt={featured.logo.alt} width={180} height={62} className="h-10 w-auto" />
+                  <span aria-hidden className="hidden h-10 w-px bg-line sm:block" />
                   <div>
-                    <p className="font-semibold">{featured.author}</p>
-                    <p className="text-sm text-white/50">{featured.role}</p>
+                    <p className="font-semibold text-navy-950">{featured.author}</p>
+                    <p className="text-sm text-gray-500">{featured.role}</p>
                   </div>
                 </div>
-                <span className="inline-flex items-center gap-1.5 text-sm font-semibold text-yellow-400">
+                <span className="inline-flex items-center gap-1.5 text-sm font-semibold text-navy-950">
                   Read the full story
-                  <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+                  <ArrowRight className="h-4 w-4 text-yellow-600 transition-transform group-hover:translate-x-1" />
                 </span>
               </div>
             </Link>
@@ -306,13 +359,13 @@ export default function HomePage() {
               <Reveal key={t.author} delay={i * 100}>
                 <Link
                   href={`/customers?t=${t.index}#testimonial`}
-                  className="group flex h-full flex-col rounded-[20px] bg-[#F5F6F9] p-7 ring-1 ring-navy-900/[0.04] transition duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-[0_30px_60px_-30px_rgba(15,22,40,0.3)] hover:ring-navy-900/10"
+                  className="group flex h-full flex-col rounded-2xl border border-line bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-yellow-500/50 hover:shadow-[0_30px_60px_-30px_rgba(15,22,40,0.25)]"
                 >
                   <svg aria-hidden viewBox="0 0 32 24" className="h-4 w-5 text-yellow-500" fill="currentColor"><path d="M0 24V14.4C0 6.24 4.32 1.44 12.96 0l1.44 3.36C9.6 4.56 7.2 7.2 6.72 10.8H12V24H0zm18 0V14.4C18 6.24 22.32 1.44 30.96 0l1.44 3.36c-4.8 1.2-7.2 3.84-7.68 7.44H30V24H18z"/></svg>
                   <blockquote className="mt-5 line-clamp-6 flex-1 text-[15px] leading-relaxed text-gray-600">
                     {t.quote.replace(/\n+/g, " ")}
                   </blockquote>
-                  <div className="mt-7 flex items-end justify-between gap-4 border-t border-navy-900/[0.07] pt-5">
+                  <div className="mt-7 flex items-end justify-between gap-4 border-t border-line pt-5">
                     <div className="min-w-0">
                       <p className="text-sm font-semibold text-navy-950">{t.author}</p>
                       <p className="mt-0.5 text-xs leading-snug text-gray-500">{t.role}</p>
@@ -327,11 +380,11 @@ export default function HomePage() {
       </section>
 
       {/* ───────────────────────── Specialties ───────────────────────── */}
-      <section className="border-t border-gray-100 bg-gray-50/70 py-20 sm:py-24">
+      <section className="border-t border-line bg-ivory py-24 sm:py-32">
         <div className="mx-auto max-w-5xl px-5 text-center sm:px-6 lg:px-8">
           <Reveal>
             <p className="eyebrow">Specialties</p>
-            <h2 className="section-title mt-3">Serving any specialty.</h2>
+            <h2 className="section-title mt-4">Serving any specialty.</h2>
             <p className="mx-auto mt-4 max-w-xl text-[15px] leading-relaxed text-gray-500 sm:text-base">
               Residencies, fellowships, attending groups and private practices. If it has a schedule, we can build it.
             </p>
@@ -342,18 +395,18 @@ export default function HomePage() {
                 <Link
                   key={s.name}
                   href={`/uses/${s.slug}`}
-                  className="group inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-white px-4 py-2 text-sm font-medium text-gray-700 transition hover:border-navy-800 hover:text-navy-900"
+                  className="group inline-flex items-center gap-1.5 rounded-full border border-line bg-white px-4 py-2 text-sm font-medium text-navy-950 transition hover:border-yellow-500"
                 >
                   {s.name}
                   <ArrowUpRight className="h-3.5 w-3.5 text-gray-300 transition group-hover:text-yellow-500" />
                 </Link>
               ) : (
-                <span key={s.name} className="inline-flex items-center rounded-full border border-gray-200 bg-white px-4 py-2 text-sm font-medium text-gray-700">
+                <span key={s.name} className="inline-flex items-center rounded-full border border-line bg-white px-4 py-2 text-sm font-medium text-navy-950">
                   {s.name}
                 </span>
               ),
             )}
-            <span className="inline-flex items-center rounded-full border border-dashed border-gray-300 px-4 py-2 text-sm font-medium italic text-gray-400">
+            <span className="inline-flex items-center rounded-full border border-dashed border-line px-4 py-2 text-sm font-medium italic text-gray-400">
               &amp; many others
             </span>
           </Reveal>

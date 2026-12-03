@@ -11,6 +11,8 @@ const config: Config = {
   theme: {
   	extend: {
   		colors: {
+  			ivory: '#FAF8F3',
+  			line: '#E9E3D6',
   			// Brand gold from the Scheduling Wizard slides (#D9B868, #FFE599),
   			// replacing Tailwind's default yellow everywhere it is used.
   			yellow: {

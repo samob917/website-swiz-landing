@@ -59,13 +59,28 @@ html {
   box-shadow: 0 0 0 1px rgba(217, 184, 104, 0.7), 0 14px 34px -10px rgba(217, 184, 104, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.55);
 }
 
+/* Section label: a small gold diamond and the label in quiet navy. */
 .eyebrow {
-  font-size: 0.75rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.72rem;
   font-weight: 600;
-  letter-spacing: 0.18em;
+  letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: #B8963F;
+  color: rgba(15, 22, 40, 0.55);
 }
+.eyebrow::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  background: #D9B868;
+  transform: rotate(45deg);
+}
+.eyebrow.on-dark { color: rgba(255, 255, 255, 0.5); }
+
+/* Gold emblem glow */
+.emblem-glow { filter: drop-shadow(0 0 24px rgba(217, 184, 104, 0.35)) drop-shadow(0 0 2px rgba(217, 184, 104, 0.4)); }
 
 .section-title {
   font-size: clamp(2rem, 4.5vw, 3.25rem);
