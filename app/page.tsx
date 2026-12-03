@@ -211,7 +211,7 @@ export default function HomePage() {
         <div className="mx-auto max-w-6xl px-5 sm:px-6 lg:px-8">
           <Reveal className="mx-auto max-w-2xl text-center">
             <p className="eyebrow">Customers</p>
-            <h2 className="section-title mt-4">Programs that stopped scheduling.</h2>
+            <h2 className="section-title mt-4">People that stopped scheduling.</h2>
           </Reveal>
 
           {/* Featured */}
