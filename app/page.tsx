@@ -44,11 +44,7 @@ const testimonialLogos = [
   { src: "/logos/johns-hopkins.png", alt: "Johns Hopkins Medicine" },
 ]
 
-const scheduleTypes = [
-  { name: "Block", href: "/uses/block-schedule-software" },
-  { name: "Daily Call", href: "/uses/on-call-scheduling-software" },
-  { name: "Clinic", href: "/uses/residency-scheduling-software" },
-]
+const scheduleTypes = ["Block", "Daily Call", "Clinic"]
 
 const stats = [
   { value: "100s", label: "of hours saved for programs each year" },
@@ -154,15 +150,14 @@ export default function HomePage() {
             </p>
           </Reveal>
           <Reveal delay={100} className="mt-10 grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-4">
-            {scheduleTypes.map((t) => (
-              <Link
-                key={t.name}
-                href={t.href}
-                className="card-link group flex items-center justify-between gap-3 rounded-2xl border border-line bg-white px-5 py-5 text-left sm:px-6 sm:py-6"
+            {scheduleTypes.map((name) => (
+              <div
+                key={name}
+                className="flex items-center gap-3 rounded-2xl border border-line bg-white px-5 py-5 text-left sm:px-6 sm:py-6"
               >
-                <span className="text-lg font-semibold tracking-tight text-navy-950 sm:text-xl">{t.name}</span>
-                <ArrowRight className="h-4 w-4 shrink-0 text-yellow-600 transition-transform duration-300 group-hover:translate-x-1" />
-              </Link>
+                <span aria-hidden className="h-1.5 w-1.5 shrink-0 rotate-45 bg-yellow-500" />
+                <span className="text-lg font-semibold tracking-tight text-navy-950 sm:text-xl">{name}</span>
+              </div>
             ))}
             <span className="flex items-center rounded-2xl border border-dashed border-line px-5 py-5 text-left text-lg font-medium italic text-slate-500 sm:px-6 sm:py-6 sm:text-xl">
               &amp; others
