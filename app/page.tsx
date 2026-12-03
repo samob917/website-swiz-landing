@@ -167,7 +167,7 @@ export default function HomePage() {
               <Link
                 key={t.name}
                 href={t.href}
-                className="group flex items-center justify-between gap-3 rounded-2xl border border-line bg-white px-5 py-5 text-left transition duration-300 hover:-translate-y-0.5 hover:border-yellow-500 hover:shadow-[0_18px_40px_-24px_rgba(185,150,63,0.6)] sm:px-6 sm:py-6"
+                className="card-link group flex items-center justify-between gap-3 rounded-2xl border border-line bg-white px-5 py-5 text-left sm:px-6 sm:py-6"
               >
                 <span className="text-lg font-semibold tracking-tight text-navy-950 sm:text-xl">{t.name}</span>
                 <ArrowRight className="h-4 w-4 shrink-0 text-yellow-600 transition-transform duration-300 group-hover:translate-x-1" />
@@ -214,7 +214,7 @@ export default function HomePage() {
           <Reveal className="mt-12">
             <Link
               href={`/customers?t=${featured.index}#testimonial`}
-              className="group block overflow-hidden rounded-2xl border border-line bg-white p-7 transition duration-300 hover:border-yellow-500/50 sm:p-10 lg:px-12"
+              className="card-link group block overflow-hidden rounded-2xl border border-line bg-white p-7 sm:p-10 lg:px-12"
             >
               <svg aria-hidden viewBox="0 0 32 24" className="h-6 w-8 text-yellow-500" fill="currentColor"><path d="M0 24V14.4C0 6.24 4.32 1.44 12.96 0l1.44 3.36C9.6 4.56 7.2 7.2 6.72 10.8H12V24H0zm18 0V14.4C18 6.24 22.32 1.44 30.96 0l1.44 3.36c-4.8 1.2-7.2 3.84-7.68 7.44H30V24H18z"/></svg>
               <blockquote className="mt-5 max-w-4xl text-[17px] leading-[1.65] text-navy-950 sm:text-xl sm:leading-[1.6]">
@@ -229,8 +229,8 @@ export default function HomePage() {
                     <p className="text-[15px] text-slate-600">{featured.role}</p>
                   </div>
                 </div>
-                <span className="inline-flex items-center gap-1.5 text-sm font-semibold text-navy-950">
-                  Read the full story
+                <span className="inline-flex items-center gap-1.5 text-sm font-semibold text-navy-950 transition-colors group-hover:text-yellow-700">
+                  <span className="u-draw">Read the full story</span>
                   <ArrowRight className="h-4 w-4 text-yellow-600 transition-transform group-hover:translate-x-1" />
                 </span>
               </div>
@@ -243,7 +243,7 @@ export default function HomePage() {
               <Reveal key={t.author} delay={i * 100}>
                 <Link
                   href={`/customers?t=${t.index}#testimonial`}
-                  className="group flex h-full flex-col rounded-2xl border border-line bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-yellow-500/50 hover:shadow-[0_30px_60px_-30px_rgba(15,22,40,0.25)]"
+                  className="card-link group flex h-full flex-col rounded-2xl border border-line bg-white p-7"
                 >
                   <svg aria-hidden viewBox="0 0 32 24" className="h-4 w-5 text-yellow-500" fill="currentColor"><path d="M0 24V14.4C0 6.24 4.32 1.44 12.96 0l1.44 3.36C9.6 4.56 7.2 7.2 6.72 10.8H12V24H0zm18 0V14.4C18 6.24 22.32 1.44 30.96 0l1.44 3.36c-4.8 1.2-7.2 3.84-7.68 7.44H30V24H18z"/></svg>
                   <blockquote className="mt-4 line-clamp-5 flex-1 text-[15px] leading-relaxed text-slate-700">
@@ -279,10 +279,10 @@ export default function HomePage() {
                 <Link
                   key={s.name}
                   href={`/uses/${s.slug}`}
-                  className="group inline-flex items-center gap-1.5 rounded-full border border-line bg-white px-4 py-2 text-[15px] font-medium text-navy-950 transition hover:border-yellow-500"
+                  className="chip-link group inline-flex items-center gap-1.5 rounded-full border border-line bg-white px-4 py-2 text-[15px] font-medium text-navy-950"
                 >
                   {s.name}
-                  <ArrowUpRight className="h-3.5 w-3.5 text-gray-300 transition group-hover:text-yellow-500" />
+                  <ArrowUpRight className="h-3.5 w-3.5 text-gray-300 transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-yellow-600" />
                 </Link>
               ) : (
                 <span key={s.name} className="inline-flex items-center rounded-full border border-line bg-white px-4 py-2 text-[15px] font-medium text-navy-950">

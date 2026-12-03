@@ -28,7 +28,7 @@ export function RelatedUses({ items }: { items: RelatedUse[] }) {
             <Link
               key={item.slug}
               href={`/uses/${item.slug}`}
-              className="group rounded-2xl border border-gray-200 bg-white p-5 transition-all hover:border-yellow-400 hover:shadow-md"
+              className="group rounded-2xl border border-gray-200 bg-white p-5 card-link"
             >
               <span className="text-sm font-semibold tracking-tight text-gray-900 transition-colors group-hover:text-yellow-600">
                 {item.anchor ?? item.heroTitle}

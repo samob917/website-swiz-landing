@@ -67,7 +67,7 @@ export default async function Page({
               <Link
                 key={post.slug}
                 href={`/blog/${post.slug}`}
-                className="group flex flex-col overflow-hidden rounded-2xl border border-gray-200 bg-white transition-all hover:border-yellow-400 hover:shadow-md"
+                className="group flex flex-col overflow-hidden rounded-2xl border border-gray-200 bg-white card-link"
               >
                 {post.image ? (
                   <div className="relative aspect-[16/9] w-full overflow-hidden bg-gray-100">

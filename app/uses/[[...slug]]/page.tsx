@@ -120,7 +120,7 @@ export default async function UsesPage({
                     <Link
                       key={use.slug}
                       href={`/uses/${use.slug}`}
-                      className="group rounded-2xl border border-gray-200 bg-white p-6 transition-all hover:border-yellow-400 hover:shadow-md"
+                      className="group rounded-2xl border border-gray-200 bg-white p-6 card-link"
                     >
                       <h3 className="mb-2 text-base font-semibold tracking-tight text-gray-900 group-hover:text-yellow-600 transition-colors">
                         {use.anchor ?? use.data.hero.title}

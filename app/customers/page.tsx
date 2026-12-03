@@ -145,10 +145,10 @@ export default function CustomersPage() {
               <button
                 key={customer.id}
                 onClick={() => setSelected(index)}
-                className={`flex flex-col items-center gap-3 pb-4 border-b-2 transition-all duration-500 cursor-pointer ${
+                className={`flex flex-col items-center gap-3 pb-4 border-b-2 transition-all duration-300 cursor-pointer active:scale-95 ${
                   selected === index
                     ? "border-yellow-400 opacity-100"
-                    : "border-transparent opacity-30 hover:opacity-60"
+                    : "border-transparent opacity-30 hover:-translate-y-0.5 hover:border-yellow-400/40 hover:opacity-80"
                 }`}
               >
                 {customer.logo ? (

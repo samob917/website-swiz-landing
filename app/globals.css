@@ -307,8 +307,7 @@ html {
 }
 
 .glass-card.contact-card:hover {
-  background: rgba(17, 24, 39, 0.1);
-  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.08);
+  background: #fff;
 }
 
 .smooth-pill {
@@ -471,3 +470,50 @@ html.theme-light .hero-home > .pointer-events-none.absolute.bottom-0 { opacity: 
 html.theme-light body:has(.hero-home) header[data-solid="false"] .text-white,
 html.theme-light body:has(.hero-home) header[data-solid="false"] .text-white\/80 { color: #0f1628; }
 html.theme-light body:has(.hero-home) header[data-solid="false"] .text-white\/80:hover { color: #000; }
+
+
+/* ─────────────── Clear feedback on everything clickable ─────────────── */
+
+/* Keyboard focus: a gold ring on anything you can tab to. */
+a:focus-visible, button:focus-visible { outline: 2px solid #D9B868; outline-offset: 3px; border-radius: 8px; }
+
+/* The link just clicked breathes until its page arrives. */
+.link-pending { animation: link-pending 0.9s ease-in-out infinite; }
+@keyframes link-pending { 0%, 100% { opacity: 1; } 50% { opacity: 0.55; } }
+
+/* Cards that are links: lift and take a gold edge on hover, press in on click. */
+.card-link {
+  transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1), border-color 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+}
+.card-link:hover {
+  transform: translateY(-3px);
+  border-color: #D9B868;
+  box-shadow: 0 0 0 1px rgba(217, 184, 104, 0.35), 0 24px 48px -28px rgba(15, 22, 40, 0.35);
+}
+.card-link:active { transform: translateY(-1px) scale(0.985); transition-duration: 0.1s; }
+
+/* Small pills that are links. */
+.chip-link { transition: transform 0.25s ease, border-color 0.25s ease, background-color 0.25s ease, color 0.25s ease; }
+.chip-link:hover { transform: translateY(-2px); border-color: #D9B868; background-color: #FFF9EA; }
+.chip-link:active { transform: scale(0.96); transition-duration: 0.1s; }
+
+/* A gold underline that draws in from the left: on the element itself or when its card is hovered. */
+.u-draw {
+  background-image: linear-gradient(#D9B868, #D9B868);
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  background-size: 0% 1.5px;
+  padding-bottom: 2px;
+  transition: background-size 0.35s cubic-bezier(0.2, 0.8, 0.2, 1), color 0.25s ease;
+}
+.u-draw:hover, .group:hover .u-draw { background-size: 100% 1.5px; }
+
+/* Footer and other plain text links on navy. */
+.link-dark { display: inline-block; transition: color 0.25s ease, transform 0.25s ease; }
+.link-dark:hover { color: #E6C877; transform: translateX(3px); }
+.link-dark:active { transform: translateX(3px) scale(0.97); }
+
+@media (prefers-reduced-motion: reduce) {
+  .link-pending { animation: none; opacity: 0.7; }
+  .card-link:hover, .chip-link:hover, .link-dark:hover { transform: none; }
+}

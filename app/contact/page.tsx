@@ -234,7 +234,7 @@ export default function ContactPage() {
             {/* Contact Info */}
             <div className="space-y-6">
 
-              <a href="mailto:founders@schedulingwiz.com" className="group glass-card contact-card block rounded-2xl p-4 sm:p-6 cursor-pointer">
+              <a href="mailto:founders@schedulingwiz.com" className="card-link group glass-card contact-card block rounded-2xl p-4 sm:p-6 cursor-pointer">
                 <div className="flex items-center justify-between gap-3 min-w-0">
                   <div className="flex items-start gap-3 sm:gap-4 min-w-0">
                     <Mail className="w-5 h-5 text-gray-400 mt-0.5" />
@@ -255,7 +255,7 @@ export default function ContactPage() {
                 </div>
               </a>
 
-              <a href="tel:+13029321448" className="group glass-card contact-card block rounded-2xl p-4 sm:p-6 cursor-pointer">
+              <a href="tel:+13029321448" className="card-link group glass-card contact-card block rounded-2xl p-4 sm:p-6 cursor-pointer">
                 <div className="flex items-center justify-between gap-3 min-w-0">
                   <div className="flex items-start gap-3 sm:gap-4 min-w-0">
                     <Phone className="w-5 h-5 text-gray-400 mt-0.5" />
@@ -276,7 +276,7 @@ export default function ContactPage() {
                 </div>
               </a>
 
-              <Link href="/book" className="group glass-card contact-card block rounded-2xl p-4 sm:p-6">
+              <Link href="/book" className="card-link group glass-card contact-card block rounded-2xl p-4 sm:p-6">
                 <div className="flex items-center justify-between gap-3 min-w-0">
                   <div className="flex items-start gap-3 sm:gap-4 min-w-0">
                     <CalendarDays className="w-5 h-5 text-yellow-600 mt-0.5" />
