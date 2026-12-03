@@ -1,87 +1,111 @@
-
 "use client"
 
-import { useState } from "react"
+import { useEffect, useState } from "react"
 import Link from "next/link"
 import Image from "next/image"
-import { Menu, X } from "lucide-react"
-import { Button } from "@/components/ui/button"
+import { usePathname } from "next/navigation"
+import { ArrowRight, Menu, X } from "lucide-react"
 
+const LINKS = [
+  { href: "/uses", label: "Use Cases" },
+  { href: "/demo", label: "Demo" },
+  { href: "/customers", label: "Customers" },
+  { href: "/team", label: "Team" },
+  { href: "/contact", label: "Contact" },
+]
+
+/**
+ * Fixed header. Transparent over each page's dark hero, then a dark glass
+ * bar once the reader scrolls, so "Schedule a call" is always one click away.
+ */
 export function Navigation() {
   const [isOpen, setIsOpen] = useState(false)
+  const [scrolled, setScrolled] = useState(false)
+  const pathname = usePathname()
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 24)
+    onScroll()
+    window.addEventListener("scroll", onScroll, { passive: true })
+    return () => window.removeEventListener("scroll", onScroll)
+  }, [])
+
+  useEffect(() => setIsOpen(false), [pathname])
+
+  const solid = scrolled || isOpen
 
   return (
-    <nav className="absolute top-0 left-0 right-0 z-50 p-4 sm:p-6 md:p-8">
-      <div className="flex justify-between items-center gap-3 min-w-0">
-        {/* Logo */}
-        <Link href="/" className="flex items-center gap-2 sm:gap-3 group min-w-0">
-          <Image src="/logo.png" alt="Scheduling Wizard" width={48} height={60} className="w-8 h-10 sm:w-12 sm:h-14 shrink-0 transition-transform duration-300 group-hover:scale-105" />
-          <span className="text-[clamp(0.7rem,4vw,1rem)] sm:text-lg md:text-xl font-medium text-white tracking-[0.06em] sm:tracking-wide whitespace-nowrap truncate">SCHEDULING WIZARD</span>
+    <header className="fixed inset-x-0 top-0 z-50 px-3 pt-3 sm:px-5 sm:pt-4">
+      <nav
+        className={`mx-auto flex max-w-7xl items-center justify-between gap-3 rounded-2xl px-3 py-2.5 transition-all duration-500 sm:px-5 ${
+          solid
+            ? "border border-white/10 bg-gray-950/90 shadow-[0_12px_40px_-12px_rgba(0,0,0,0.6)] backdrop-blur-xl"
+            : "border border-transparent"
+        }`}
+      >
+        <Link href="/" className="group flex min-w-0 items-center gap-2.5">
+          <Image src="/logo.png" alt="Scheduling Wizard" width={36} height={45} className="h-10 w-8 shrink-0 transition-transform duration-300 group-hover:scale-105" />
+          <span className="truncate text-sm font-semibold tracking-[0.08em] text-white sm:text-[15px]">SCHEDULING WIZARD</span>
         </Link>
 
-        {/* Desktop Navigation */}
-        <div className="hidden lg:flex items-center space-x-8">
-          <Link href="/" className="nav-link font-medium">
-            Home
-          </Link>
-          <Link href="/uses" className="nav-link font-medium">
-            Use Cases
-          </Link>
-          <Link href="/demo" className="nav-link font-medium">
-            Demo
-          </Link>
-          <Link href="/customers" className="nav-link font-medium">
-            Customers
-          </Link>
-          <Link href="/team" className="nav-link font-medium">
-            Team
-          </Link>
-          <Link
-            href="/contact"
-            className="inline-flex items-center rounded-full bg-yellow-400 px-4 py-1.5 text-sm font-semibold text-black transition-colors hover:bg-yellow-300"
-          >
-            Contact us
-          </Link>
-        </div>
-
-        {/* Mobile menu button */}
-        <div className="lg:hidden">
-          <Button variant="ghost" size="icon" onClick={() => setIsOpen(!isOpen)} className="text-white hover:bg-white/10">
-            {isOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
-          </Button>
-        </div>
-      </div>
-
-      {/* Mobile Navigation */}
-      {isOpen && (
-        <div className="lg:hidden mt-3 sm:mt-4 bg-black/60 backdrop-blur-xl rounded-2xl p-4 sm:p-6 border border-white/10">
-          <div className="space-y-3 sm:space-y-4">
-            {[
-              { href: "/", label: "Home" },
-              { href: "/uses", label: "Use Cases" },
-              { href: "/demo", label: "Demo" },
-              { href: "/team", label: "Team" },
-              { href: "/customers", label: "Customers" },
-            ].map((link) => (
+        <div className="hidden items-center gap-1 lg:flex">
+          {LINKS.map((l) => {
+            const active = pathname === l.href || pathname.startsWith(l.href + "/")
+            return (
               <Link
-                key={link.href}
-                href={link.href}
-                className="block text-white/80 hover:text-white text-sm sm:text-base font-medium transition-colors duration-300"
-                onClick={() => setIsOpen(false)}
+                key={l.href}
+                href={l.href}
+                className={`rounded-full px-3.5 py-2 text-sm font-medium transition-colors ${
+                  active ? "text-white" : "text-white/60 hover:text-white"
+                }`}
               >
-                {link.label}
+                {l.label}
               </Link>
-            ))}
+            )
+          })}
+        </div>
+
+        <div className="flex items-center gap-2">
+          <Link
+            href="/book"
+            className="btn-gold group hidden items-center gap-1.5 rounded-full px-4 py-2 text-sm font-semibold text-gray-950 sm:inline-flex"
+          >
+            Schedule a call
+            <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
+          </Link>
+          <button
+            type="button"
+            aria-label={isOpen ? "Close menu" : "Open menu"}
+            onClick={() => setIsOpen((o) => !o)}
+            className="inline-flex h-9 w-9 items-center justify-center rounded-full text-white transition hover:bg-white/10 lg:hidden"
+          >
+            {isOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+          </button>
+        </div>
+      </nav>
+
+      {isOpen && (
+        <div className="mx-auto mt-2 max-w-7xl rounded-2xl border border-white/10 bg-gray-950/90 p-3 shadow-2xl backdrop-blur-xl lg:hidden">
+          {[{ href: "/", label: "Home" }, ...LINKS].map((l) => (
             <Link
-              href="/contact"
+              key={l.href}
+              href={l.href}
               onClick={() => setIsOpen(false)}
-              className="inline-flex items-center rounded-full bg-yellow-400 px-4 py-2 text-sm font-semibold text-black transition-colors hover:bg-yellow-300"
+              className="block rounded-xl px-4 py-3 text-[15px] font-medium text-white/80 transition hover:bg-white/5 hover:text-white"
             >
-              Contact us
+              {l.label}
             </Link>
-          </div>
+          ))}
+          <Link
+            href="/book"
+            onClick={() => setIsOpen(false)}
+            className="btn-gold mt-2 flex items-center justify-center gap-2 rounded-xl px-4 py-3 text-[15px] font-semibold text-gray-950"
+          >
+            Schedule a call
+            <ArrowRight className="h-4 w-4" />
+          </Link>
         </div>
       )}
-    </nav>
+    </header>
   )
 }

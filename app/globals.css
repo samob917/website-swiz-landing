@@ -15,12 +15,103 @@ html {
   -moz-osx-font-smoothing: grayscale;
 }
 
-/* Dark hero background */
+/* Dark hero background: deep ink with a warm gold glow top right and a cool
+   blue one bottom left. Used by every page's opening band, the stats band,
+   the closing call to action and the footer. */
 .hero-background {
-  background: linear-gradient(135deg, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0.5) 100%),
-    url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Ccircle cx='20' cy='20' r='3'/%3E%3Ccircle cx='40' cy='30' r='2'/%3E%3Ccircle cx='60' cy='15' r='2.5'/%3E%3Ccircle cx='80' cy='25' r='2'/%3E%3Ccircle cx='30' cy='50' r='3'/%3E%3Ccircle cx='70' cy='45' r='2.5'/%3E%3Ccircle cx='15' cy='70' r='2'/%3E%3Ccircle cx='45' cy='75' r='3'/%3E%3Ccircle cx='75' cy='80' r='2'/%3E%3Ccircle cx='85' cy='60' r='2.5'/%3E%3C/g%3E%3C/svg%3E"),
-    #1a1a1a;
+  background-color: #05070d;
+  background-image:
+    radial-gradient(55% 60% at 85% 0%, rgba(250, 204, 21, 0.13), transparent 70%),
+    radial-gradient(50% 60% at 0% 100%, rgba(59, 130, 246, 0.16), transparent 70%),
+    linear-gradient(180deg, #080b14 0%, #05070d 100%);
   position: relative;
+  isolation: isolate;
+}
+
+/* Fine grid that fades out toward the edges. */
+.hero-grid {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse 70% 60% at 50% 35%, black 30%, transparent 80%);
+  -webkit-mask-image: radial-gradient(ellipse 70% 60% at 50% 35%, black 30%, transparent 80%);
+}
+
+.text-gradient-gold {
+  background: linear-gradient(100deg, #fde68a 0%, #facc15 45%, #f59e0b 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.btn-gold {
+  background: linear-gradient(180deg, #fde047 0%, #facc15 100%);
+  box-shadow: 0 0 0 1px rgba(250, 204, 21, 0.5), 0 8px 24px -6px rgba(250, 204, 21, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+}
+.btn-gold:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.04);
+  box-shadow: 0 0 0 1px rgba(250, 204, 21, 0.6), 0 14px 34px -8px rgba(250, 204, 21, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+
+.eyebrow {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #ca8a04;
+}
+
+.section-title {
+  font-size: clamp(2rem, 4.5vw, 3.25rem);
+  line-height: 1.05;
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  color: #0b0d12;
+}
+
+/* Scroll reveal */
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.8s cubic-bezier(0.2, 0.7, 0.2, 1), transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.reveal.reveal-in { opacity: 1; transform: none; }
+
+/* Hero entrance */
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: none; }
+}
+.fade-up { animation: fade-up 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+
+/* Hero schedule card */
+.sched-card { transform: perspective(1600px) rotateY(-6deg) rotateX(3deg); transition: transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.sched-card:hover { transform: perspective(1600px) rotateY(0deg) rotateX(0deg); }
+@keyframes cell-in {
+  from { opacity: 0; transform: scale(0.85); }
+  to { opacity: 1; transform: none; }
+}
+.sched-cell { animation: cell-in 0.45s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.sched-vacation {
+  background-image: repeating-linear-gradient(135deg, rgba(0, 0, 0, 0.04) 0 4px, transparent 4px 8px);
+}
+@keyframes float-y {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+.sched-float { animation: float-y 6s ease-in-out infinite; }
+.sched-float-2 { animation-delay: -3s; }
+
+@media (prefers-reduced-motion: reduce) {
+  .fade-up, .sched-cell, .sched-float { animation: none; }
+  .reveal { opacity: 1; transform: none; transition: none; }
 }
 
 /* Typography */
@@ -64,12 +155,15 @@ html {
   width: 100%;
 }
 
-/* Background pattern with grid lines */
+/* Background pattern: the hero glow plus a faint grid. */
 .medical-pattern {
-  background-image: radial-gradient(circle at 25% 25%, rgba(59, 130, 246, 0.08) 0%, transparent 50%),
-    radial-gradient(circle at 75% 75%, rgba(147, 51, 234, 0.08) 0%, transparent 50%),
-    url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M30 5v50M5 30h50' stroke='%23ffffff' stroke-width='0.5' stroke-opacity='0.1'/%3E%3Ccircle cx='30' cy='30' r='1.5' fill-opacity='0.1'/%3E%3C/g%3E%3C/svg%3E");
-  background-attachment: scroll, scroll, fixed;
+  background-image:
+    radial-gradient(55% 60% at 85% 0%, rgba(250, 204, 21, 0.13), transparent 70%),
+    radial-gradient(50% 60% at 0% 100%, rgba(59, 130, 246, 0.16), transparent 70%),
+    linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(180deg, #080b14 0%, #05070d 100%);
+  background-size: auto, auto, 56px 56px, 56px 56px, auto;
 }
 
 /* Blue gradient only, no lines */
