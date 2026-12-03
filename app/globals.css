@@ -170,8 +170,10 @@ html {
 /* The wand cursor, on desktop pointers. The star tip is the hotspot. */
 @media (hover: hover) and (pointer: fine) {
   html, body { cursor: url("/cursors/wand.svg") 3 3, auto; }
-  a, button, [role="button"], summary, label, select { cursor: url("/cursors/wand-active.svg") 3 3, pointer; }
+  a, button, [role="button"], summary, label, select, a *, button * { cursor: pointer; }
   input, textarea { cursor: text; }
+  /* The owl keeps the wand, lit up. */
+  .owl-btn, .owl-btn * { cursor: url("/cursors/wand-active.svg") 3 3, pointer; }
 }
 
 /* Scroll reveal */
@@ -580,31 +582,39 @@ a:focus-visible, button:focus-visible { outline: 2px solid #D9B868; outline-offs
   .hero-logos-line, .hero-logos-incl, .hero-logos-row { transition: none; }
 }
 
-/* The owl's nudge: the hero "Schedule a call" button lifts slowly and glows. */
-.btn-gold.owl-cue { animation: owl-cue-float 2.8s ease-in-out infinite, owl-cue-glow 2.8s ease-in-out infinite; }
-@keyframes owl-cue-float {
-  0%, 100% { transform: translateY(0) scale(1); }
-  50% { transform: translateY(-4px) scale(1.025); }
-}
+/* The owl's nudge: a gold light glides to the hero button; the button glows softly while the bubble is open. */
+.btn-gold.owl-cue { animation: owl-cue-glow 3.6s ease-in-out infinite; }
 @keyframes owl-cue-glow {
-  0%, 100% { box-shadow: 0 0 0 1px rgba(255, 229, 153, 0.8), 0 0 18px 2px rgba(230, 200, 119, 0.18), 0 6px 14px -6px rgba(0, 0, 0, 0.45); }
-  50% { box-shadow: 0 0 0 1px rgba(255, 240, 190, 1), 0 0 34px 8px rgba(230, 200, 119, 0.38), 0 10px 18px -8px rgba(0, 0, 0, 0.45); }
+  0%, 100% { box-shadow: 0 0 0 1px rgba(255, 229, 153, 0.8), 0 0 16px 1px rgba(230, 200, 119, 0.16), 0 6px 14px -6px rgba(0, 0, 0, 0.45); }
+  50% { box-shadow: 0 0 0 1px rgba(255, 240, 190, 1), 0 0 28px 5px rgba(230, 200, 119, 0.3), 0 6px 14px -6px rgba(0, 0, 0, 0.45); }
 }
-.btn-gold.owl-cue::after { animation: btn-sheen-once 2.8s ease-in-out infinite; }
+/* The moment the light lands. */
+.btn-gold.owl-hit { animation: owl-cue-glow 3.6s ease-in-out infinite, owl-hit 0.9s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.btn-gold.owl-hit::after { animation: btn-sheen-once 0.9s ease-out; }
+@keyframes owl-hit { 0% { transform: scale(1); } 30% { transform: scale(1.05); } 100% { transform: scale(1); } }
 @media (prefers-reduced-motion: reduce) {
-  .btn-gold.owl-cue { animation: none; box-shadow: 0 0 0 1px #FFE599, 0 0 24px 4px rgba(230, 200, 119, 0.3); }
+  .btn-gold.owl-cue, .btn-gold.owl-hit { animation: none; box-shadow: 0 0 0 1px #FFE599, 0 0 24px 4px rgba(230, 200, 119, 0.3); }
 }
 
-/* Sparkles that twinkle around the button while the owl talks. */
+/* The light, its dust and the glint. */
+.owl-orb, .owl-dust, .owl-spark, .owl-glint { position: fixed; left: 0; top: 0; z-index: 60; pointer-events: none; }
+.owl-orb {
+  width: 9px; height: 9px; margin: -4.5px 0 0 -4.5px; border-radius: 9999px; opacity: 0;
+  background: radial-gradient(circle, #FFFFFF 0%, #FFF1C4 35%, #E6C877 70%, rgba(230, 200, 119, 0) 100%);
+  box-shadow: 0 0 10px 3px rgba(255, 229, 153, 0.75), 0 0 26px 8px rgba(230, 200, 119, 0.35);
+}
+.owl-dust {
+  margin: -1.5px 0 0 -1.5px; border-radius: 9999px;
+  background: #FFE9A8;
+  box-shadow: 0 0 6px 1px rgba(230, 200, 119, 0.8);
+}
+.owl-glint {
+  margin: -15px 0 0 -15px;
+  background: radial-gradient(circle, #FFFFFF 0%, #FFE9A8 30%, rgba(230, 200, 119, 0) 60%);
+  clip-path: polygon(50% 0%, 56% 44%, 100% 50%, 56% 56%, 50% 100%, 44% 56%, 0% 50%, 44% 44%);
+}
 .owl-spark {
-  position: fixed;
-  left: 0;
-  top: 0;
   margin: -6px 0 0 -6px;
-  z-index: 60;
-  width: 12px;
-  height: 12px;
-  pointer-events: none;
   background: radial-gradient(circle, #FFF6D6 0%, #E6C877 45%, rgba(230, 200, 119, 0) 70%);
   clip-path: polygon(50% 0%, 61% 39%, 100% 50%, 61% 61%, 50% 100%, 39% 61%, 0% 50%, 39% 39%);
   filter: drop-shadow(0 0 4px rgba(230, 200, 119, 0.9));

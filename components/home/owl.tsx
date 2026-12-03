@@ -1,6 +1,6 @@
 "use client"
 
-import { useEffect, useRef, useState } from "react"
+import { useEffect, useRef, useState, type MouseEvent as ReactMouseEvent } from "react"
 
 const ASK = "Psst. Can I tell you something?"
 const TELL = "Between you and me: these are the people you want building your schedules."
@@ -74,54 +74,124 @@ export function Owl() {
         g.setAttribute("transform", `translate(${((dx / d) * 3.4).toFixed(2)} ${((dy / d) * 3.4).toFixed(2)})`)
       }
     }
-    // Slow, quiet gold sparkles twinkle up from under and around the button.
+    // A soft gold light glides from the owl to the button, leaving a thin
+    // trail of fading dust, and lands with a small glint.
     let timer = 0
+    let raf = 0
+    const spawn = (cls: string, x: number, y: number, size: number, frames: Keyframe[], duration: number) => {
+      const sp = document.createElement("span")
+      sp.className = cls
+      sp.style.width = sp.style.height = `${size.toFixed(1)}px`
+      sp.style.transform = `translate(${x}px, ${y}px)`
+      document.body.appendChild(sp)
+      const anim = sp.animate(frames, { duration, easing: "ease-out", fill: "both" })
+      anim.onfinish = () => sp.remove()
+      anim.oncancel = () => sp.remove()
+    }
     if (cue && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      const sparkle = () => {
+      const fly = () => {
+        const el = wrap.current
+        if (!el) return
+        const a = el.getBoundingClientRect()
         const b = btn.getBoundingClientRect()
-        // Mostly under the button, some at the ends, a few above.
-        const r = Math.random()
-        let x: number, y: number
-        if (r < 0.55) {
-          x = b.left + 10 + Math.random() * (b.width - 20)
-          y = b.bottom + 4 + Math.random() * 16
-        } else if (r < 0.85) {
-          const left = Math.random() < 0.5
-          x = left ? b.left - 6 - Math.random() * 16 : b.right + 6 + Math.random() * 16
-          y = b.top + Math.random() * b.height
-        } else {
-          x = b.left + 14 + Math.random() * (b.width - 28)
-          y = b.top - 6 - Math.random() * 10
+        const x0 = a.left + a.width * 0.3
+        const y0 = a.bottom - a.height * 0.12
+        const x1 = b.right - 16
+        const y1 = b.top + b.height * 0.5
+        // Drop straight down from the owl first, clear of the bubble, then
+        // sweep across to the button.
+        const cx = x0
+        const cy = y0 + 240
+        const orb = document.createElement("span")
+        orb.className = "owl-orb"
+        document.body.appendChild(orb)
+        const dur = 1700
+        let t0 = 0
+        let lastDust = 0
+        const step = (now: number) => {
+          if (!t0) t0 = now
+          const k = Math.min(1, (now - t0) / dur)
+          const t = k < 0.5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2
+          const x = (1 - t) * (1 - t) * x0 + 2 * (1 - t) * t * cx + t * t * x1
+          const y = (1 - t) * (1 - t) * y0 + 2 * (1 - t) * t * cy + t * t * y1
+          const o = k < 0.12 ? k / 0.12 : 1
+          orb.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px)`
+          orb.style.opacity = String(o)
+          if (now - lastDust > 34) {
+            lastDust = now
+            const sx = x + (Math.random() - 0.5) * 6
+            const sy = y + (Math.random() - 0.5) * 6
+            spawn("owl-dust", sx, sy, 2 + Math.random() * 3, [
+              { transform: `translate(${sx}px, ${sy}px) scale(1)`, opacity: 0.85 },
+              { transform: `translate(${sx}px, ${sy + 8 + Math.random() * 8}px) scale(0.2)`, opacity: 0 },
+            ], 900 + Math.random() * 500)
+          }
+          if (k < 1) {
+            raf = requestAnimationFrame(step)
+            return
+          }
+          orb.remove()
+          // Arrival: a glint and a few slow twinkles on the button.
+          btn.classList.remove("owl-hit")
+          void btn.offsetWidth
+          btn.classList.add("owl-hit")
+          spawn("owl-glint", x1, y1, 30, [
+            { transform: `translate(${x1}px, ${y1}px) scale(0.2) rotate(0deg)`, opacity: 0 },
+            { transform: `translate(${x1}px, ${y1}px) scale(1) rotate(45deg)`, opacity: 1, offset: 0.3 },
+            { transform: `translate(${x1}px, ${y1}px) scale(0.4) rotate(90deg)`, opacity: 0 },
+          ], 900)
+          for (let n = 0; n < 5; n++) {
+            const ang = Math.random() * Math.PI * 2
+            const sx = x1 - 20 + Math.cos(ang) * 22
+            const sy = y1 + Math.sin(ang) * 16
+            spawn("owl-spark", sx, sy, 8 + Math.random() * 6, [
+              { transform: `translate(${sx}px, ${sy}px) scale(0)`, opacity: 0 },
+              { transform: `translate(${sx}px, ${sy - 6}px) scale(1) rotate(40deg)`, opacity: 1, offset: 0.4 },
+              { transform: `translate(${sx}px, ${sy - 14}px) scale(0) rotate(80deg)`, opacity: 0 },
+            ], 1300 + n * 120)
+          }
         }
-        const sp = document.createElement("span")
-        sp.className = "owl-spark"
-        const size = 9 + Math.random() * 8
-        sp.style.width = sp.style.height = `${size.toFixed(1)}px`
-        document.body.appendChild(sp)
-        const rise = 14 + Math.random() * 22
-        const drift = (Math.random() - 0.5) * 14
-        const spin = (Math.random() < 0.5 ? -1 : 1) * (40 + Math.random() * 60)
-        const anim = sp.animate(
-          [
-            { transform: `translate(${x}px, ${y}px) scale(0) rotate(0deg)`, opacity: 0 },
-            { transform: `translate(${x + drift * 0.4}px, ${y - rise * 0.35}px) scale(1) rotate(${spin * 0.4}deg)`, opacity: 1, offset: 0.35 },
-            { transform: `translate(${x + drift * 0.7}px, ${y - rise * 0.7}px) scale(0.7) rotate(${spin * 0.7}deg)`, opacity: 0.8, offset: 0.7 },
-            { transform: `translate(${x + drift}px, ${y - rise}px) scale(0) rotate(${spin}deg)`, opacity: 0 },
-          ],
-          { duration: 2200 + Math.random() * 1400, easing: "ease-in-out", fill: "both" },
-        )
-        anim.onfinish = () => sp.remove()
-        anim.oncancel = () => sp.remove()
+        raf = requestAnimationFrame(step)
       }
-      for (let k = 0; k < 4; k++) window.setTimeout(sparkle, k * 140)
-      timer = window.setInterval(sparkle, 190)
+      fly()
+      timer = window.setInterval(fly, 3600)
     }
 
     return () => {
-      btn.classList.remove("owl-cue")
+      btn.classList.remove("owl-cue", "owl-hit")
       window.clearInterval(timer)
+      cancelAnimationFrame(raf)
+      document.querySelectorAll(".owl-orb").forEach((n) => n.remove())
     }
   }, [cue])
+
+  // Over the owl the wand cursor sheds a little gold dust from its tip,
+  // so it is clear the owl can be clicked.
+  const lastDust = useRef(0)
+  const onWandMove = (e: ReactMouseEvent) => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return
+    const now = performance.now()
+    if (now - lastDust.current < 45) return
+    lastDust.current = now
+    for (let n = 0; n < 2; n++) {
+      const x = e.clientX + 2 + (Math.random() - 0.5) * 6
+      const y = e.clientY + 2 + (Math.random() - 0.5) * 6
+      const sp = document.createElement("span")
+      sp.className = n === 0 ? "owl-dust" : "owl-spark"
+      const size = n === 0 ? 2 + Math.random() * 3 : 7 + Math.random() * 5
+      sp.style.width = sp.style.height = `${size.toFixed(1)}px`
+      document.body.appendChild(sp)
+      const dx = (Math.random() - 0.5) * 18
+      const anim = sp.animate(
+        [
+          { transform: `translate(${x}px, ${y}px) scale(1)`, opacity: 0.95 },
+          { transform: `translate(${x + dx}px, ${y + 14 + Math.random() * 12}px) scale(0.1) rotate(90deg)`, opacity: 0 },
+        ],
+        { duration: 700 + Math.random() * 500, easing: "ease-out", fill: "both" },
+      )
+      anim.onfinish = () => sp.remove()
+    }
+  }
 
   // Eyes follow the cursor.
   useEffect(() => {
@@ -198,6 +268,7 @@ export function Owl() {
         aria-expanded={open}
         onClick={() => setOpen((o) => !o)}
         onMouseEnter={() => setHover(true)}
+        onMouseMove={onWandMove}
         onMouseLeave={() => setHover(false)}
         onFocus={() => setHover(true)}
         onBlur={() => setHover(false)}
