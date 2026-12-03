@@ -45,7 +45,7 @@ export function Navigation() {
       >
       <nav className="mx-auto flex max-w-[84rem] items-center justify-between gap-3 px-3 py-3 sm:px-5">
         <Link href="/" className="group flex min-w-0 items-center gap-2.5">
-          <Image src="/emblem.png" alt="Scheduling Wizard" width={171} height={356} priority className="h-10 w-auto shrink-0 -translate-y-[5px] transition-transform duration-300 group-hover:-translate-y-[5px] group-hover:scale-105" />
+          <Image src="/emblem.png" alt="Scheduling Wizard" width={171} height={356} priority className="h-[34px] w-auto shrink-0 -translate-y-[4px] transition-transform duration-300 group-hover:-translate-y-[4px] group-hover:scale-105" />
           <span className="truncate text-[15px] font-semibold tracking-[0.08em] text-white sm:text-base">SCHEDULING <span className="text-yellow-500">WIZARD</span></span>
         </Link>
 
