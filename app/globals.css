@@ -580,32 +580,30 @@ a:focus-visible, button:focus-visible { outline: 2px solid #D9B868; outline-offs
   .hero-logos-line, .hero-logos-incl, .hero-logos-row { transition: none; }
 }
 
-/* The owl's nudge: the hero "Schedule a call" button bounces and rings in gold. */
-.btn-gold.owl-cue { animation: owl-cue-bounce 1.3s cubic-bezier(0.3, 0.7, 0.3, 1) infinite, owl-cue-ring 1.3s ease-out infinite; }
-@keyframes owl-cue-bounce {
+/* The owl's nudge: the hero "Schedule a call" button lifts slowly and glows. */
+.btn-gold.owl-cue { animation: owl-cue-float 2.8s ease-in-out infinite, owl-cue-glow 2.8s ease-in-out infinite; }
+@keyframes owl-cue-float {
   0%, 100% { transform: translateY(0) scale(1); }
-  18% { transform: translateY(-7px) scale(1.05); }
-  34% { transform: translateY(0) scale(0.98); }
-  46% { transform: translateY(-3px) scale(1.02); }
-  60% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-4px) scale(1.025); }
 }
-@keyframes owl-cue-ring {
-  0% { box-shadow: 0 0 0 1px rgba(255, 229, 153, 0.9), 0 0 0 0 rgba(230, 200, 119, 0.55), 0 6px 14px -6px rgba(0, 0, 0, 0.45); }
-  100% { box-shadow: 0 0 0 1px rgba(255, 229, 153, 0.9), 0 0 0 16px rgba(230, 200, 119, 0), 0 6px 14px -6px rgba(0, 0, 0, 0.45); }
+@keyframes owl-cue-glow {
+  0%, 100% { box-shadow: 0 0 0 1px rgba(255, 229, 153, 0.8), 0 0 18px 2px rgba(230, 200, 119, 0.18), 0 6px 14px -6px rgba(0, 0, 0, 0.45); }
+  50% { box-shadow: 0 0 0 1px rgba(255, 240, 190, 1), 0 0 34px 8px rgba(230, 200, 119, 0.38), 0 10px 18px -8px rgba(0, 0, 0, 0.45); }
 }
-.btn-gold.owl-cue::after { animation: btn-sheen-once 1.3s ease-out infinite; }
+.btn-gold.owl-cue::after { animation: btn-sheen-once 2.8s ease-in-out infinite; }
 @media (prefers-reduced-motion: reduce) {
-  .btn-gold.owl-cue { animation: none; box-shadow: 0 0 0 1px #FFE599, 0 0 0 4px rgba(230, 200, 119, 0.35); }
+  .btn-gold.owl-cue { animation: none; box-shadow: 0 0 0 1px #FFE599, 0 0 24px 4px rgba(230, 200, 119, 0.3); }
 }
 
-/* Sparkles the owl sends toward the button. */
+/* Sparkles that twinkle around the button while the owl talks. */
 .owl-spark {
   position: fixed;
-  left: -7px;
-  top: -7px;
+  left: 0;
+  top: 0;
+  margin: -6px 0 0 -6px;
   z-index: 60;
-  width: 14px;
-  height: 14px;
+  width: 12px;
+  height: 12px;
   pointer-events: none;
   background: radial-gradient(circle, #FFF6D6 0%, #E6C877 45%, rgba(230, 200, 119, 0) 70%);
   clip-path: polygon(50% 0%, 61% 39%, 100% 50%, 61% 61%, 50% 100%, 39% 61%, 0% 50%, 39% 39%);

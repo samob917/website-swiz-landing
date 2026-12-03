@@ -74,41 +74,47 @@ export function Owl() {
         g.setAttribute("transform", `translate(${((dx / d) * 3.4).toFixed(2)} ${((dy / d) * 3.4).toFixed(2)})`)
       }
     }
-    // A trail of gold sparkles drifts from the owl down to the button.
+    // Slow, quiet gold sparkles twinkle up from under and around the button.
     let timer = 0
     if (cue && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      const shoot = () => {
-        const el = wrap.current
-        if (!el) return
-        const bubbleEl = el.querySelector(".owl-bubble") as HTMLElement | null
-        const a = (bubbleEl ?? el).getBoundingClientRect()
+      const sparkle = () => {
         const b = btn.getBoundingClientRect()
-        const x0 = a.left + 18
-        const y0 = a.bottom - 6
-        const x1 = b.right - 14
-        const y1 = b.top + b.height * 0.35
-        const cx = (x0 + x1) / 2
-        const cy = Math.max(y0, y1) + 30
-        for (let i = 0; i < 8; i++) {
-          const sp = document.createElement("span")
-          sp.className = "owl-spark"
-          document.body.appendChild(sp)
-          const jitter = (Math.random() - 0.5) * 24
-          const frames: Keyframe[] = []
-          for (let k = 0; k <= 10; k++) {
-            const t = k / 10
-            const x = (1 - t) * (1 - t) * x0 + 2 * (1 - t) * t * cx + t * t * x1
-            const y = (1 - t) * (1 - t) * y0 + 2 * (1 - t) * t * (cy + jitter) + t * t * y1
-            const o = t < 0.15 ? t / 0.15 : t > 0.8 ? (1 - t) / 0.2 : 1
-            frames.push({ transform: `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px) scale(${(0.5 + 0.7 * Math.sin(Math.PI * t)).toFixed(2)}) rotate(${(t * 180).toFixed(0)}deg)`, opacity: o })
-          }
-          const anim = sp.animate(frames, { duration: 1100, delay: i * 80, easing: "cubic-bezier(0.4, 0, 0.3, 1)", fill: "both" })
-          anim.onfinish = () => sp.remove()
-          anim.oncancel = () => sp.remove()
+        // Mostly under the button, some at the ends, a few above.
+        const r = Math.random()
+        let x: number, y: number
+        if (r < 0.55) {
+          x = b.left + 10 + Math.random() * (b.width - 20)
+          y = b.bottom + 4 + Math.random() * 16
+        } else if (r < 0.85) {
+          const left = Math.random() < 0.5
+          x = left ? b.left - 6 - Math.random() * 16 : b.right + 6 + Math.random() * 16
+          y = b.top + Math.random() * b.height
+        } else {
+          x = b.left + 14 + Math.random() * (b.width - 28)
+          y = b.top - 6 - Math.random() * 10
         }
+        const sp = document.createElement("span")
+        sp.className = "owl-spark"
+        const size = 9 + Math.random() * 8
+        sp.style.width = sp.style.height = `${size.toFixed(1)}px`
+        document.body.appendChild(sp)
+        const rise = 14 + Math.random() * 22
+        const drift = (Math.random() - 0.5) * 14
+        const spin = (Math.random() < 0.5 ? -1 : 1) * (40 + Math.random() * 60)
+        const anim = sp.animate(
+          [
+            { transform: `translate(${x}px, ${y}px) scale(0) rotate(0deg)`, opacity: 0 },
+            { transform: `translate(${x + drift * 0.4}px, ${y - rise * 0.35}px) scale(1) rotate(${spin * 0.4}deg)`, opacity: 1, offset: 0.35 },
+            { transform: `translate(${x + drift * 0.7}px, ${y - rise * 0.7}px) scale(0.7) rotate(${spin * 0.7}deg)`, opacity: 0.8, offset: 0.7 },
+            { transform: `translate(${x + drift}px, ${y - rise}px) scale(0) rotate(${spin}deg)`, opacity: 0 },
+          ],
+          { duration: 2200 + Math.random() * 1400, easing: "ease-in-out", fill: "both" },
+        )
+        anim.onfinish = () => sp.remove()
+        anim.oncancel = () => sp.remove()
       }
-      shoot()
-      timer = window.setInterval(shoot, 1700)
+      for (let k = 0; k < 4; k++) window.setTimeout(sparkle, k * 140)
+      timer = window.setInterval(sparkle, 190)
     }
 
     return () => {
