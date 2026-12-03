@@ -39,13 +39,13 @@ export function Navigation() {
       <nav
         className={`mx-auto flex max-w-7xl items-center justify-between gap-3 rounded-2xl px-3 py-2.5 transition-all duration-500 sm:px-5 ${
           solid
-            ? "border border-white/10 bg-gray-950/90 shadow-[0_12px_40px_-12px_rgba(0,0,0,0.6)] backdrop-blur-xl"
+            ? "border border-white/10 bg-navy-950/90 shadow-[0_12px_40px_-12px_rgba(0,0,0,0.6)] backdrop-blur-xl"
             : "border border-transparent"
         }`}
       >
         <Link href="/" className="group flex min-w-0 items-center gap-2.5">
           <Image src="/logo.png" alt="Scheduling Wizard" width={36} height={45} className="h-10 w-8 shrink-0 transition-transform duration-300 group-hover:scale-105" />
-          <span className="truncate text-sm font-semibold tracking-[0.08em] text-white sm:text-[15px]">SCHEDULING WIZARD</span>
+          <span className="truncate text-sm font-semibold tracking-[0.08em] text-white sm:text-[15px]">SCHEDULING <span className="text-yellow-500">WIZARD</span></span>
         </Link>
 
         <div className="hidden items-center gap-1 lg:flex">
@@ -68,7 +68,7 @@ export function Navigation() {
         <div className="flex items-center gap-2">
           <Link
             href="/book"
-            className="btn-gold group hidden items-center gap-1.5 rounded-full px-4 py-2 text-sm font-semibold text-gray-950 sm:inline-flex"
+            className="btn-gold group hidden items-center gap-1.5 rounded-full px-4 py-2 text-sm font-semibold text-navy-950 sm:inline-flex"
           >
             Schedule a call
             <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
@@ -85,7 +85,7 @@ export function Navigation() {
       </nav>
 
       {isOpen && (
-        <div className="mx-auto mt-2 max-w-7xl rounded-2xl border border-white/10 bg-gray-950/90 p-3 shadow-2xl backdrop-blur-xl lg:hidden">
+        <div className="mx-auto mt-2 max-w-7xl rounded-2xl border border-white/10 bg-navy-950/90 p-3 shadow-2xl backdrop-blur-xl lg:hidden">
           {[{ href: "/", label: "Home" }, ...LINKS].map((l) => (
             <Link
               key={l.href}
@@ -99,7 +99,7 @@ export function Navigation() {
           <Link
             href="/book"
             onClick={() => setIsOpen(false)}
-            className="btn-gold mt-2 flex items-center justify-center gap-2 rounded-xl px-4 py-3 text-[15px] font-semibold text-gray-950"
+            className="btn-gold mt-2 flex items-center justify-center gap-2 rounded-xl px-4 py-3 text-[15px] font-semibold text-navy-950"
           >
             Schedule a call
             <ArrowRight className="h-4 w-4" />

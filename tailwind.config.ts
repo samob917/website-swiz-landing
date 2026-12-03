@@ -11,6 +11,26 @@ const config: Config = {
   theme: {
   	extend: {
   		colors: {
+  			// Brand gold from the Scheduling Wizard slides (#D9B868, #FFE599),
+  			// replacing Tailwind's default yellow everywhere it is used.
+  			yellow: {
+  				50: '#FBF8EF',
+  				100: '#F7EED5',
+  				200: '#FFF0BF',
+  				300: '#FFE599',
+  				400: '#E6C877',
+  				500: '#D9B868',
+  				600: '#B8963F',
+  				700: '#8F722C',
+  				800: '#6B5521',
+  				900: '#4A3A17'
+  			},
+  			navy: {
+  				700: '#272E4D',
+  				800: '#1F263E',
+  				900: '#151C2C',
+  				950: '#0E1422'
+  			},
   			background: 'hsl(var(--background))',
   			foreground: 'hsl(var(--foreground))',
   			card: {

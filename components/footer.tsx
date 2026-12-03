@@ -33,7 +33,7 @@ export function Footer() {
           <div>
             <Link href="/" className="group inline-flex items-center gap-2.5">
               <Image src="/logo.png" alt="Scheduling Wizard" width={28} height={35} className="h-8 w-6 transition-transform duration-300 group-hover:scale-105" />
-              <span className="text-sm font-semibold tracking-[0.08em]">SCHEDULING WIZARD</span>
+              <span className="text-sm font-semibold tracking-[0.08em]">SCHEDULING <span className="text-yellow-500">WIZARD</span></span>
             </Link>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-white/50">
               Making your scheduling problems disappear. Call, clinic and block schedules, built for you.

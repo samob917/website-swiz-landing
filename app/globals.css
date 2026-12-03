@@ -19,11 +19,12 @@ html {
    blue one bottom left. Used by every page's opening band, the stats band,
    the closing call to action and the footer. */
 .hero-background {
-  background-color: #05070d;
+  background-color: #111826;
   background-image:
-    radial-gradient(55% 60% at 85% 0%, rgba(250, 204, 21, 0.13), transparent 70%),
-    radial-gradient(50% 60% at 0% 100%, rgba(59, 130, 246, 0.16), transparent 70%),
-    linear-gradient(180deg, #080b14 0%, #05070d 100%);
+    radial-gradient(70% 80% at 100% 0%, rgba(83, 85, 120, 0.55), transparent 65%),
+    radial-gradient(60% 70% at 85% 20%, rgba(39, 46, 77, 0.9), transparent 70%),
+    radial-gradient(40% 40% at 50% 0%, rgba(217, 184, 104, 0.08), transparent 70%),
+    linear-gradient(160deg, #111826 0%, #161d2e 45%, #1f263e 100%);
   position: relative;
   isolation: isolate;
 }
@@ -43,21 +44,21 @@ html {
 }
 
 .text-gradient-gold {
-  background: linear-gradient(100deg, #fde68a 0%, #facc15 45%, #f59e0b 100%);
+  background: linear-gradient(100deg, #FFE599 0%, #E6C877 50%, #D9B868 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
 }
 
 .btn-gold {
-  background: linear-gradient(180deg, #fde047 0%, #facc15 100%);
-  box-shadow: 0 0 0 1px rgba(250, 204, 21, 0.5), 0 8px 24px -6px rgba(250, 204, 21, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+  background: linear-gradient(180deg, #FFE599 0%, #D9B868 100%);
+  box-shadow: 0 0 0 1px rgba(217, 184, 104, 0.6), 0 8px 24px -8px rgba(217, 184, 104, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.55);
   transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
 }
 .btn-gold:hover {
   transform: translateY(-1px);
-  filter: brightness(1.04);
-  box-shadow: 0 0 0 1px rgba(250, 204, 21, 0.6), 0 14px 34px -8px rgba(250, 204, 21, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+  filter: brightness(1.05);
+  box-shadow: 0 0 0 1px rgba(217, 184, 104, 0.7), 0 14px 34px -10px rgba(217, 184, 104, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.55);
 }
 
 .eyebrow {
@@ -65,7 +66,7 @@ html {
   font-weight: 600;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: #ca8a04;
+  color: #B8963F;
 }
 
 .section-title {
@@ -73,7 +74,7 @@ html {
   line-height: 1.05;
   font-weight: 600;
   letter-spacing: -0.035em;
-  color: #0b0d12;
+  color: #111826;
 }
 
 /* Scroll reveal */
@@ -91,26 +92,8 @@ html {
 }
 .fade-up { animation: fade-up 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
 
-/* Hero schedule card */
-.sched-card { transform: perspective(1600px) rotateY(-6deg) rotateX(3deg); transition: transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1); }
-.sched-card:hover { transform: perspective(1600px) rotateY(0deg) rotateX(0deg); }
-@keyframes cell-in {
-  from { opacity: 0; transform: scale(0.85); }
-  to { opacity: 1; transform: none; }
-}
-.sched-cell { animation: cell-in 0.45s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
-.sched-vacation {
-  background-image: repeating-linear-gradient(135deg, rgba(0, 0, 0, 0.04) 0 4px, transparent 4px 8px);
-}
-@keyframes float-y {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-8px); }
-}
-.sched-float { animation: float-y 6s ease-in-out infinite; }
-.sched-float-2 { animation-delay: -3s; }
-
 @media (prefers-reduced-motion: reduce) {
-  .fade-up, .sched-cell, .sched-float { animation: none; }
+  .fade-up { animation: none; }
   .reveal { opacity: 1; transform: none; transition: none; }
 }
 
@@ -146,7 +129,7 @@ html {
   left: 50%;
   width: 0;
   height: 1.5px;
-  background: #fbbf24;
+  background: #D9B868;
   transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
   transform: translateX(-50%);
 }
@@ -158,11 +141,11 @@ html {
 /* Background pattern: the hero glow plus a faint grid. */
 .medical-pattern {
   background-image:
-    radial-gradient(55% 60% at 85% 0%, rgba(250, 204, 21, 0.13), transparent 70%),
-    radial-gradient(50% 60% at 0% 100%, rgba(59, 130, 246, 0.16), transparent 70%),
-    linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
-    linear-gradient(180deg, #080b14 0%, #05070d 100%);
+    radial-gradient(70% 80% at 100% 0%, rgba(83, 85, 120, 0.55), transparent 65%),
+    radial-gradient(60% 70% at 85% 20%, rgba(39, 46, 77, 0.9), transparent 70%),
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(160deg, #111826 0%, #161d2e 45%, #1f263e 100%);
   background-size: auto, auto, 56px 56px, 56px 56px, auto;
 }
 
@@ -187,10 +170,10 @@ html {
 }
 
 .hero-cursor {
-  color: #fbbf24;
+  color: #D9B868;
   font-weight: 300;
   animation: cursor-blink 0.8s ease-in-out infinite;
-  text-shadow: 0 0 8px rgba(251, 191, 36, 0.5);
+  text-shadow: 0 0 8px rgba(217, 184, 104, 0.5);
 }
 
 @keyframes cursor-blink {

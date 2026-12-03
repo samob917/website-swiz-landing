@@ -3,7 +3,6 @@ import Link from "next/link"
 import { ArrowRight, ArrowUpRight, CalendarCheck, Check, MessagesSquare, PlayCircle, Quote, RefreshCw } from "lucide-react"
 import LogoCarousel from "@/components/logo-carousel"
 import { Reveal } from "@/components/reveal"
-import { SchedulePreview } from "@/components/home/schedule-preview"
 
 const testimonials = [
   {
@@ -109,57 +108,50 @@ export default function HomePage() {
   return (
     <>
       {/* ───────────────────────── Hero ───────────────────────── */}
-      <section className="hero-background relative overflow-hidden pt-28 pb-20 sm:pt-36 sm:pb-28 lg:pt-40 lg:pb-32">
+      <section className="hero-background relative flex min-h-[88vh] items-center overflow-hidden pt-32 pb-24 sm:min-h-[92vh] sm:pt-40 sm:pb-32">
         <div aria-hidden className="hero-grid" />
-        <div className="relative z-10 mx-auto grid max-w-7xl items-center gap-14 px-5 sm:px-6 lg:grid-cols-[1.05fr_1fr] lg:gap-10 lg:px-8">
-          <div className="text-center lg:text-left">
-            <a
-              href="https://www.ycombinator.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="fade-up inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 py-1 pl-1 pr-3.5 text-xs font-medium text-white/80 backdrop-blur transition hover:border-white/30 hover:text-white sm:text-sm"
+        <div aria-hidden className="pointer-events-none absolute left-1/2 top-[38%] h-[28rem] w-[56rem] max-w-[140vw] -translate-x-1/2 -translate-y-1/2 rounded-full bg-yellow-500/10 blur-[110px]" />
+        <div className="relative z-10 mx-auto max-w-4xl px-5 text-center sm:px-6 lg:px-8">
+          <a
+            href="https://www.ycombinator.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="fade-up inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 py-1 pl-1 pr-3.5 text-xs font-medium text-white/80 backdrop-blur transition hover:border-white/30 hover:text-white sm:text-sm"
+          >
+            <span className="inline-flex h-5 w-5 items-center justify-center rounded-full bg-[#F26522] text-[11px] font-bold leading-none text-white" style={{ fontFamily: "Helvetica, Arial, sans-serif" }}>
+              Y
+            </span>
+            Backed by Y Combinator
+          </a>
+
+          <h1 className="fade-up mt-7 text-[2.75rem] font-semibold leading-[1.02] tracking-[-0.035em] text-white sm:text-7xl lg:text-8xl" style={{ animationDelay: "80ms" }}>
+            Never schedule <span className="text-gradient-gold">again.</span>
+          </h1>
+
+          <p className="fade-up mx-auto mt-7 max-w-2xl text-base leading-relaxed text-white/70 sm:text-xl" style={{ animationDelay: "160ms" }}>
+            We build your <span className="font-medium text-white">call, clinic and block schedules</span> for you. GME programs and provider groups send us their rules and get back a finished schedule, saving hundreds of hours a year.
+          </p>
+
+          <div className="fade-up mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row" style={{ animationDelay: "240ms" }}>
+            <Link
+              href="/book"
+              className="btn-gold group inline-flex w-full items-center justify-center gap-2 rounded-full px-8 py-3.5 text-sm font-semibold text-navy-950 sm:w-auto sm:text-base"
             >
-              <span className="inline-flex h-5 w-5 items-center justify-center rounded-full bg-[#F26522] text-[11px] font-bold leading-none text-white" style={{ fontFamily: "Helvetica, Arial, sans-serif" }}>
-                Y
-              </span>
-              Backed by Y Combinator
-            </a>
-
-            <h1 className="fade-up mt-6 text-[2.6rem] font-semibold leading-[1.02] tracking-[-0.035em] text-white sm:text-6xl lg:text-7xl" style={{ animationDelay: "80ms" }}>
-              Never schedule
-              <br />
-              <span className="text-gradient-gold">again.</span>
-            </h1>
-
-            <p className="fade-up mx-auto mt-6 max-w-xl text-base leading-relaxed text-white/70 sm:text-lg lg:mx-0" style={{ animationDelay: "160ms" }}>
-              We build your <span className="font-medium text-white">call, clinic and block schedules</span> for you. GME programs and provider groups send us their rules and get back a finished schedule, saving hundreds of hours a year.
-            </p>
-
-            <div className="fade-up mt-9 flex flex-col items-center gap-3 sm:flex-row sm:justify-center lg:justify-start" style={{ animationDelay: "240ms" }}>
-              <Link
-                href="/book"
-                className="btn-gold group inline-flex w-full items-center justify-center gap-2 rounded-full px-7 py-3.5 text-sm font-semibold text-gray-950 sm:w-auto sm:text-base"
-              >
-                Schedule a call
-                <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
-              </Link>
-              <Link
-                href="/demo"
-                className="group inline-flex w-full items-center justify-center gap-2 rounded-full border border-white/15 bg-white/5 px-7 py-3.5 text-sm font-semibold text-white backdrop-blur transition hover:border-white/30 hover:bg-white/10 sm:w-auto sm:text-base"
-              >
-                <PlayCircle className="h-4 w-4 text-yellow-400" />
-                Watch the demo
-              </Link>
-            </div>
-
-            <div className="fade-up mt-9 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs text-white/50 sm:text-sm lg:justify-start" style={{ animationDelay: "320ms" }}>
-              <span className="inline-flex items-center gap-2"><Check className="h-4 w-4 text-yellow-400" /> Serving 30+ departments</span>
-              <span className="inline-flex items-center gap-2"><Check className="h-4 w-4 text-yellow-400" /> Built by a dedicated team</span>
-            </div>
+              Schedule a call
+              <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+            </Link>
+            <Link
+              href="/demo"
+              className="group inline-flex w-full items-center justify-center gap-2 rounded-full border border-white/15 bg-white/5 px-8 py-3.5 text-sm font-semibold text-white backdrop-blur transition hover:border-white/30 hover:bg-white/10 sm:w-auto sm:text-base"
+            >
+              <PlayCircle className="h-4 w-4 text-yellow-400" />
+              Watch the demo
+            </Link>
           </div>
 
-          <div className="fade-up px-2 sm:px-6 lg:px-0" style={{ animationDelay: "200ms" }}>
-            <SchedulePreview />
+          <div className="fade-up mt-10 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs text-white/50 sm:text-sm" style={{ animationDelay: "320ms" }}>
+            <span className="inline-flex items-center gap-2"><Check className="h-4 w-4 text-yellow-400" /> Serving 30+ departments</span>
+            <span className="inline-flex items-center gap-2"><Check className="h-4 w-4 text-yellow-400" /> Built by a dedicated team</span>
           </div>
         </div>
       </section>
@@ -190,7 +182,7 @@ export default function HomePage() {
             {steps.map((s, i) => (
               <Reveal key={s.title} delay={i * 120} className="relative rounded-2xl border border-gray-100 bg-white p-7 shadow-[0_1px_2px_rgba(0,0,0,0.04)] transition hover:-translate-y-0.5 hover:shadow-[0_20px_50px_-20px_rgba(0,0,0,0.15)]">
                 <div className="flex items-center gap-3">
-                  <span className="relative flex h-11 w-11 items-center justify-center rounded-xl bg-gray-950 text-yellow-400 shadow-lg shadow-gray-900/20">
+                  <span className="relative flex h-11 w-11 items-center justify-center rounded-xl bg-navy-900 text-yellow-400 shadow-lg shadow-navy-900/20">
                     <s.icon className="h-5 w-5" />
                   </span>
                   <span className="text-xs font-semibold uppercase tracking-[0.16em] text-gray-400">Step {i + 1}</span>
@@ -265,9 +257,9 @@ export default function HomePage() {
           <Reveal className="mt-14">
             <Link
               href={`/customers?t=${featured.index}#testimonial`}
-              className="group relative block overflow-hidden rounded-3xl bg-gray-950 p-8 text-white sm:p-12 lg:p-14"
+              className="group relative block overflow-hidden rounded-3xl bg-navy-900 p-8 text-white sm:p-12 lg:p-14"
             >
-              <div aria-hidden className="absolute -right-24 -top-24 h-72 w-72 rounded-full bg-yellow-400/20 blur-3xl" />
+              <div aria-hidden className="absolute -right-24 -top-24 h-72 w-72 rounded-full bg-yellow-500/15 blur-3xl" />
               <Quote className="h-9 w-9 text-yellow-400" />
               <blockquote className="relative mt-6 text-lg font-medium leading-relaxed tracking-tight text-white/90 sm:text-2xl sm:leading-[1.5]">
                 {featured.quote}
@@ -334,7 +326,7 @@ export default function HomePage() {
                 <Link
                   key={s.name}
                   href={`/uses/${s.slug}`}
-                  className="group inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-white px-4 py-2 text-sm font-medium text-gray-700 transition hover:border-gray-900 hover:text-gray-900"
+                  className="group inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-white px-4 py-2 text-sm font-medium text-gray-700 transition hover:border-navy-800 hover:text-navy-900"
                 >
                   {s.name}
                   <ArrowUpRight className="h-3.5 w-3.5 text-gray-300 transition group-hover:text-yellow-500" />

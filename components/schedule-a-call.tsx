@@ -27,7 +27,7 @@ export function ScheduleACall() {
     <section className="bg-white px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
       <div className="hero-background relative mx-auto max-w-6xl overflow-hidden rounded-3xl px-6 py-14 text-center sm:px-12 sm:py-20">
         <div aria-hidden className="hero-grid opacity-70" />
-        <div aria-hidden className="absolute left-1/2 top-0 h-64 w-[36rem] -translate-x-1/2 -translate-y-1/2 rounded-full bg-yellow-400/25 blur-3xl" />
+        <div aria-hidden className="absolute left-1/2 top-0 h-64 w-[36rem] -translate-x-1/2 -translate-y-1/2 rounded-full bg-yellow-500/15 blur-3xl" />
         <div className="relative z-10">
           <h2 className="text-3xl font-semibold tracking-[-0.03em] text-white sm:text-5xl">
             Want us to build your schedules?
@@ -38,7 +38,7 @@ export function ScheduleACall() {
           <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
             <Link
               href={BOOK_URL}
-              className="btn-gold group inline-flex w-full items-center justify-center gap-2 rounded-full px-7 py-3.5 text-sm font-semibold text-gray-950 sm:w-auto sm:text-base"
+              className="btn-gold group inline-flex w-full items-center justify-center gap-2 rounded-full px-7 py-3.5 text-sm font-semibold text-navy-950 sm:w-auto sm:text-base"
             >
               Schedule a call
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
