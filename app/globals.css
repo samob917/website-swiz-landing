@@ -447,7 +447,7 @@ html.theme-royal .medical-pattern {
 html.theme-royal .bg-ivory { background-color: #F4F7FC; }
 html.theme-royal .border-line { border-color: #DFE6F2; }
 html.theme-royal footer { background-color: #0b183d; }
-html.theme-royal header[data-solid="true"] { background-color: rgba(11, 24, 61, 0.92); }
+html.theme-royal header[data-solid="true"] > div { background-color: rgba(11, 24, 61, 0.92); }
 
 /* Light: ivory hero with navy text; navy kept for the numbers, closing section and footer */
 html.theme-light .hero-home {
