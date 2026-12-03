@@ -6,6 +6,7 @@ import { Navigation } from "@/components/navigation"
 import { Footer } from "@/components/footer"
 import { PrivacyChoices } from "@/components/privacy-choices"
 import { ThemeSwitcher } from "@/components/theme-switcher"
+import { WandSparkles } from "@/components/wand-sparkles"
 import { ScheduleACall } from "@/components/schedule-a-call"
 
 const inter = Inter({ subsets: ["latin"] })
@@ -62,6 +63,7 @@ export default function RootLayout({
         <ScheduleACall />
         <Footer />
         <PrivacyChoices />
+        <WandSparkles />
         {process.env.NODE_ENV !== "production" && <ThemeSwitcher />}
       </body>
     </html>

@@ -5,7 +5,6 @@ import LogoCarousel from "@/components/logo-carousel"
 import { Reveal } from "@/components/reveal"
 import { TypedAgain } from "@/components/home/typed-again"
 import { CountUp } from "@/components/home/count-up"
-import { HeroSpotlight } from "@/components/home/hero-spotlight"
 
 const testimonials = [
   {
@@ -104,8 +103,6 @@ export default function HomePage() {
     <>
       {/* ───────────────────────── Hero ───────────────────────── */}
       <section className="hero-background hero-home relative flex min-h-[100svh] flex-col overflow-hidden">
-        <div aria-hidden className="hero-drift" />
-        <HeroSpotlight />
         <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-yellow-500/50 to-transparent" />
         <div className="relative z-10 mx-auto flex w-full max-w-4xl flex-1 flex-col items-center justify-center px-5 pt-28 pb-12 text-center sm:px-6 lg:px-8">
           <a
