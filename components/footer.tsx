@@ -8,9 +8,8 @@ const COLUMNS = [
     title: "Schedules",
     links: [
       { href: "/uses/block-schedule-software", label: "Block schedules" },
+      { href: "/uses/residency-scheduling-software", label: "Clinic schedules" },
       { href: "/uses/on-call-scheduling-software", label: "Call schedules" },
-      { href: "/uses/attending-physician-scheduling-software", label: "Attending schedules" },
-      { href: "/uses/fellowship-scheduling-software", label: "Fellowships" },
       { href: "/uses", label: "All use cases" },
     ],
   },
