@@ -3,6 +3,8 @@
 import { useEffect, useRef, useState } from "react"
 import { usePathname } from "next/navigation"
 
+import { loadCalendly } from "@/components/calendly-inline"
+
 /**
  * A thin gold bar across the top of the window the moment an internal link
  * is clicked, so every click is acknowledged at once, and it completes when
@@ -28,8 +30,20 @@ export function RouteProgress() {
       pending.current = a
       setState("loading")
     }
+    // Start fetching the booking calendar the moment someone reaches for a
+    // "Schedule a call" button, so it is ready when the page opens.
+    const onIntent = (e: Event) => {
+      const a = (e.target as Element | null)?.closest?.('a[href="/book"]')
+      if (a) loadCalendly().catch(() => {})
+    }
     document.addEventListener("click", onClick, true)
-    return () => document.removeEventListener("click", onClick, true)
+    document.addEventListener("pointerover", onIntent, { passive: true })
+    document.addEventListener("touchstart", onIntent, { passive: true })
+    return () => {
+      document.removeEventListener("click", onClick, true)
+      document.removeEventListener("pointerover", onIntent)
+      document.removeEventListener("touchstart", onIntent)
+    }
   }, [])
 
   useEffect(() => {
