@@ -146,12 +146,12 @@ export function Owl() {
         <svg viewBox="0 0 120 150" className="owl h-auto w-[76px]" aria-hidden>
           <defs>
             <linearGradient id="owl-body" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0" stopColor="#FFFBF1" />
-              <stop offset="1" stopColor="#EADCBB" />
+              <stop offset="0" stopColor="#E6DBC2" />
+              <stop offset="1" stopColor="#BFAA7C" />
             </linearGradient>
             <linearGradient id="owl-wing" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0" stopColor="#E9DAB6" />
-              <stop offset="1" stopColor="#CDB580" />
+              <stop offset="0" stopColor="#C9B486" />
+              <stop offset="1" stopColor="#9E8655" />
             </linearGradient>
             <linearGradient id="owl-gold" x1="0" y1="0" x2="1" y2="1">
               <stop offset="0" stopColor="#FFE9A8" />
@@ -176,8 +176,8 @@ export function Owl() {
             {/* Body: one soft egg shape */}
             <path d="M60 46 C82 46 93 62 93 86 C93 115 79 136 60 136 C41 136 27 115 27 86 C27 62 38 46 60 46 Z" fill="url(#owl-body)" />
             {/* Ear tufts */}
-            <path d="M37 60 L33 45 L47 54 Z" fill="#E4D3AB" />
-            <path d="M83 60 L87 45 L73 54 Z" fill="#E4D3AB" />
+            <path d="M37 60 L33 45 L47 54 Z" fill="#C8B488" />
+            <path d="M83 60 L87 45 L73 54 Z" fill="#C8B488" />
 
             {/* Snowy-owl speckles */}
             <g fill="#B8963F" opacity="0.55">
@@ -191,7 +191,7 @@ export function Owl() {
             </g>
 
             {/* Face disc */}
-            <path d="M60 58 C75 56 87 63 87 75 C87 86 76 90 60 86.5 C44 90 33 86 33 75 C33 63 45 56 60 58 Z" fill="#FFFDF7" />
+            <path d="M60 58 C75 56 87 63 87 75 C87 86 76 90 60 86.5 C44 90 33 86 33 75 C33 63 45 56 60 58 Z" fill="#EFE6D2" />
 
             {/* Eyes */}
             <circle cx="47.5" cy="74" r="10.5" fill="#0F1628" />
@@ -205,7 +205,7 @@ export function Owl() {
               <circle cx="74.2" cy="72.2" r="1.4" fill="#fff" />
             </g>
             {/* Eyelids */}
-            <g className="owl-lids" fill="#F3E8CF">
+            <g className="owl-lids" fill="#E3D7BC">
               <circle cx="47.5" cy="74" r="11.5" />
               <circle cx="72.5" cy="74" r="11.5" />
             </g>
