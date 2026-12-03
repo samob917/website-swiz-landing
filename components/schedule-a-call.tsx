@@ -25,11 +25,11 @@ export function ScheduleACall() {
 
   return (
     <section className="hero-background relative overflow-hidden border-t border-yellow-500/20">
-      <div className="relative z-10 mx-auto max-w-3xl px-5 py-24 text-center sm:px-6 sm:py-32 lg:px-8">
-        <h2 className="text-3xl font-semibold tracking-[-0.035em] text-white sm:text-5xl">
+      <div className="relative z-10 mx-auto max-w-3xl px-5 py-20 text-center sm:px-6 sm:py-24 lg:px-8">
+        <h2 className="text-[1.85rem] font-semibold tracking-[-0.03em] text-white sm:text-[2.5rem]">
           Want us to build <span className="text-gradient-gold">your schedules?</span>
         </h2>
-        <p className="mx-auto mt-5 max-w-lg text-lg leading-relaxed text-white/80 sm:text-xl">
+        <p className="mx-auto mt-4 max-w-lg text-[17px] leading-relaxed text-white/80">
           Tell us how your schedules work and we will build them for you.
         </p>
         <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">

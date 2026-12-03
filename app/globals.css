@@ -83,11 +83,33 @@ html {
 .emblem-glow { filter: drop-shadow(0 0 24px rgba(217, 184, 104, 0.35)) drop-shadow(0 0 2px rgba(217, 184, 104, 0.4)); }
 
 .section-title {
-  font-size: clamp(2rem, 4.5vw, 3.25rem);
-  line-height: 1.05;
+  font-size: clamp(1.85rem, 3.2vw, 2.5rem);
+  line-height: 1.1;
   font-weight: 600;
-  letter-spacing: -0.035em;
+  letter-spacing: -0.03em;
   color: #111826;
+}
+
+/* A soft blue light that drifts slowly behind the hero headline. */
+.hero-drift {
+  position: absolute;
+  z-index: 0;
+  left: 50%;
+  top: 30%;
+  width: 70rem;
+  height: 40rem;
+  max-width: 160vw;
+  margin-left: -35rem;
+  margin-top: -20rem;
+  pointer-events: none;
+  background: radial-gradient(closest-side, rgba(78, 102, 170, 0.32), rgba(78, 102, 170, 0.08) 60%, transparent);
+  filter: blur(20px);
+  animation: hero-drift 18s ease-in-out infinite alternate;
+}
+@keyframes hero-drift {
+  0% { transform: translate(-12%, -6%) scale(1); }
+  50% { transform: translate(8%, 4%) scale(1.12); }
+  100% { transform: translate(14%, -4%) scale(0.95); }
 }
 
 /* Scroll reveal */
@@ -106,7 +128,7 @@ html {
 .fade-up { animation: fade-up 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
 
 @media (prefers-reduced-motion: reduce) {
-  .fade-up { animation: none; }
+  .fade-up, .hero-drift { animation: none; }
   .reveal { opacity: 1; transform: none; transition: none; }
 }
 
