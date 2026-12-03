@@ -21,7 +21,7 @@ const logosRow2: Logo[] = [
   { src: "/logos/westchester-medical-center-logo.png", alt: "Westchester Medical Center", width: 160, height: 80 },
   { src: "/logos/harnett-health.png", alt: "Harnett Health Foundation", width: 160, height: 90 },
   { src: "/logos/texas-tech.png", alt: "Texas Tech", width: 100, height: 120 },
-  { src: "/logos/yale.jpg", alt: "Yale", width: 160, height: 80 },
+  { src: "/logos/yale-color.png", alt: "Yale Medicine", width: 202, height: 40, size: "max-h-7 sm:max-h-9" },
   { src: "/logos/texoma-medical.png", alt: "Texoma Medical Center", width: 160, height: 60 },
   { src: "/logos/university-of-iowa.png", alt: "University of Iowa", width: 110, height: 110 },
   { src: "/logos/washu-medicine.png", alt: "WashU Medicine", width: 217, height: 32, size: "max-h-6 sm:max-h-8" },
