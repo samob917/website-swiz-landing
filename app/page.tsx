@@ -104,9 +104,9 @@ const specialties = [
 const heroLogos = [
   { src: "/logos/ut-southwestern.png", alt: "UT Southwestern Medical Center", w: 145, h: 50 },
   { src: "/logos/mass-general-brigham.png", alt: "Mass General Brigham", w: 88, h: 44 },
-  { src: "/logos/ucsf.png", alt: "UCSF", w: 74, h: 36 },
+  { src: "/logos/usc-la-general.png", alt: "USC LA General Medical Center", w: 195, h: 40 },
   { src: "/logos/hca-healthcare.png", alt: "HCA Healthcare", w: 86, h: 40 },
-  { src: "/logos/washu-medicine.png", alt: "WashU Medicine", w: 168, h: 25 },
+  { src: "/logos/yale-medicine.png", alt: "Yale Medicine", w: 163, h: 26 },
 ]
 
 export default function HomePage() {
