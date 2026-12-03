@@ -72,24 +72,24 @@ export function WandSparkles() {
       if (trail.length > 2) {
         ctx.lineCap = "round"
         ctx.lineJoin = "round"
-        ctx.shadowColor = "rgba(255, 214, 120, 0.5)"
-        ctx.shadowBlur = 5
-        for (let i = 1; i < trail.length - 1; i++) {
-          const a = trail[i - 1], b = trail[i], c = trail[i + 1]
-          const age = 1 - (now - b.t) / TRAIL_MS
-          const pos = i / (trail.length - 1)
-          const k = Math.max(0, Math.min(1, age * pos))
-          ctx.strokeStyle = `rgba(222, 186, 96, ${0.5 * k})`
-          ctx.lineWidth = 0.4 + 1.8 * k
-          ctx.beginPath()
-          ctx.moveTo((a.x + b.x) / 2, (a.y + b.y) / 2)
-          ctx.quadraticCurveTo(b.x, b.y, (b.x + c.x) / 2, (b.y + c.y) / 2)
-          ctx.stroke()
+        // Two passes, a wide faint one for the glow and a thin bright core.
+        // (Canvas shadowBlur looked the same but cost far more per frame.)
+        for (const glow of [true, false]) {
+          for (let i = 1; i < trail.length - 1; i++) {
+            const a = trail[i - 1], b = trail[i], c = trail[i + 1]
+            const age = 1 - (now - b.t) / TRAIL_MS
+            const pos = i / (trail.length - 1)
+            const k = Math.max(0, Math.min(1, age * pos))
+            ctx.strokeStyle = glow ? `rgba(255, 214, 120, ${0.12 * k})` : `rgba(222, 186, 96, ${0.5 * k})`
+            ctx.lineWidth = glow ? 3 + 4 * k : 0.4 + 1.8 * k
+            ctx.beginPath()
+            ctx.moveTo((a.x + b.x) / 2, (a.y + b.y) / 2)
+            ctx.quadraticCurveTo(b.x, b.y, (b.x + c.x) / 2, (b.y + c.y) / 2)
+            ctx.stroke()
+          }
         }
       }
 
-      ctx.shadowColor = "rgba(255, 220, 140, 0.9)"
-      ctx.shadowBlur = 6
       for (let i = sparks.length - 1; i >= 0; i--) {
         const p = sparks[i]
         p.life += dt
@@ -97,12 +97,16 @@ export function WandSparkles() {
         p.x += p.vx * (dt / 16)
         p.y += p.vy * (dt / 16)
         const t = 1 - p.life / p.max
+        ctx.globalAlpha = t * 0.22
+        ctx.fillStyle = "#FFDB8A"
+        ctx.beginPath()
+        ctx.arc(p.x, p.y, p.size * t * 1.7, 0, Math.PI * 2)
+        ctx.fill()
         ctx.globalAlpha = t * 0.8
         ctx.fillStyle = "#FFE599"
         star(p.x, p.y, p.size * t)
       }
       ctx.globalAlpha = 1
-      ctx.shadowBlur = 0
 
       raf = trail.length || sparks.length ? requestAnimationFrame(tick) : 0
     }

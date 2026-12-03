@@ -8,6 +8,7 @@ import { PrivacyChoices } from "@/components/privacy-choices"
 import { ThemeSwitcher } from "@/components/theme-switcher"
 import { WandSparkles } from "@/components/wand-sparkles"
 import { RouteProgress } from "@/components/route-progress"
+import { CalendlyHost } from "@/components/calendly-host"
 import { ScheduleACall } from "@/components/schedule-a-call"
 
 const inter = Inter({ subsets: ["latin"] })
@@ -69,6 +70,7 @@ export default function RootLayout({
         <Footer />
         <PrivacyChoices />
         <WandSparkles />
+        <CalendlyHost />
         {process.env.NODE_ENV !== "production" && <ThemeSwitcher />}
       </body>
     </html>

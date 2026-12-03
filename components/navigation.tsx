@@ -39,7 +39,7 @@ export function Navigation() {
       <div
         className={`mx-auto max-w-[86rem] rounded-b-2xl border border-t-0 transition-all duration-500 ${
           solid
-            ? "border-white/10 bg-navy-950/95 shadow-[0_12px_32px_-14px_rgba(0,0,0,0.65)] backdrop-blur-xl"
+            ? "border-white/10 bg-navy-950/[0.97] shadow-[0_12px_32px_-14px_rgba(0,0,0,0.65)]"
             : "border-transparent"
         }`}
       >

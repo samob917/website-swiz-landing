@@ -7,7 +7,6 @@ body {
 }
 
 html {
-  scroll-behavior: smooth;
 }
 
 * {
@@ -48,7 +47,6 @@ html {
   pointer-events: none;
   background-image: url("/textures/paper-grain.jpg");
   background-size: 512px 512px;
-  mix-blend-mode: multiply;
   opacity: 0.06;
 }
 
@@ -120,10 +118,9 @@ html {
 }
 
 /* Gold words catch the light slowly, like metal. */
-.text-gradient-gold {
-  background-size: 220% 100% !important;
-  animation: gold-shimmer 7s ease-in-out infinite;
-}
+/* Gold text: a static gradient (a forever-running shimmer repainted the
+   headline on every frame). */
+.text-gradient-gold { background-size: 100% 100% !important; }
 @keyframes gold-shimmer {
   0%, 100% { background-position: 0% 50%; }
   50% { background-position: 100% 50%; }
@@ -179,8 +176,8 @@ html {
 /* Scroll reveal */
 .reveal {
   opacity: 0;
-  transform: translateY(18px);
-  transition: opacity 0.8s cubic-bezier(0.2, 0.7, 0.2, 1), transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1);
+  transform: translateY(12px);
+  transition: opacity 0.45s cubic-bezier(0.2, 0.7, 0.2, 1), transform 0.45s cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 .reveal.reveal-in { opacity: 1; transform: none; }
 
@@ -620,3 +617,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid #D9B868; outline-offs
   filter: drop-shadow(0 0 4px rgba(230, 200, 119, 0.9));
   opacity: 0;
 }
+
+/* Booking page: the loader under the calendar fades once the calendar is in place. */
+#calendar-slot .calendar-loader { transition: opacity 0.25s ease; }
+#calendar-slot[data-ready="true"] .calendar-loader { opacity: 0; }

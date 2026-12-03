@@ -34,7 +34,7 @@ export function Reveal({
           io.disconnect()
         }
       },
-      { rootMargin: "0px 0px -8% 0px", threshold: 0.12 },
+      { rootMargin: "0px 0px 12% 0px", threshold: 0 },
     )
     io.observe(el)
     return () => io.disconnect()

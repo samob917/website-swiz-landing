@@ -2,12 +2,11 @@ import type { Metadata } from "next"
 import Link from "next/link"
 import { Check } from "lucide-react"
 
-import { CalendlyInline } from "@/components/calendly-inline"
 import { RunDown } from "@/components/run-down"
 
 // Every "Schedule a call" button on the site points here rather than straight
 // at calendly.com, so the booking happens on our own page and Google Ads can
-// count it (see components/calendly-inline.tsx).
+// count it (see components/calendly-host.tsx).
 
 export const metadata: Metadata = {
   title: "Schedule a Call | Scheduling Wizard",
@@ -48,7 +47,14 @@ export default function BookPage() {
       <section className="bg-ivory pb-16 pt-6 sm:pb-20 sm:pt-10">
         <div className="mx-auto max-w-5xl px-2 sm:px-6 lg:px-8">
           <div id="calendar" className="overflow-hidden rounded-2xl border border-line bg-white shadow-[0_30px_70px_-40px_rgba(15,22,40,0.35)]">
-            <CalendlyInline />
+            {/* The calendar itself is laid over this slot by <CalendlyHost /> in the
+                root layout, already loaded, so it appears instantly. */}
+            <div id="calendar-slot" data-ready="false" className="relative" style={{ height: 760 }}>
+              <div className="calendar-loader absolute inset-0 flex flex-col items-center justify-center gap-4">
+                <span className="h-9 w-9 animate-spin rounded-full border-[3px] border-yellow-500/25 border-t-yellow-500" />
+                <p className="text-sm font-medium text-slate-500">Loading calendar…</p>
+              </div>
+            </div>
           </div>
           <p className="mt-6 text-center text-[15px] text-slate-600">
             No time that works?{" "}

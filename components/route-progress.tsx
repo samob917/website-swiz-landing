@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react"
 import { usePathname } from "next/navigation"
 
-import { loadCalendly } from "@/components/calendly-inline"
+import { armCalendly } from "@/components/calendly-host"
 
 /**
  * A thin gold bar across the top of the window the moment an internal link
@@ -34,7 +34,7 @@ export function RouteProgress() {
     // "Schedule a call" button, so it is ready when the page opens.
     const onIntent = (e: Event) => {
       const a = (e.target as Element | null)?.closest?.('a[href="/book"]')
-      if (a) loadCalendly().catch(() => {})
+      if (a) armCalendly()
     }
     document.addEventListener("click", onClick, true)
     document.addEventListener("pointerover", onIntent, { passive: true })
