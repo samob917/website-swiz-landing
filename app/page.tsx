@@ -149,17 +149,17 @@ export default function HomePage() {
               Equitable schedules built to your rules, delivered in the format you prefer.
             </p>
           </Reveal>
-          <Reveal delay={100} className="mt-10 grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-4">
+          <Reveal delay={100} className="mt-10 flex flex-wrap justify-center gap-3">
             {scheduleTypes.map((name) => (
               <div
                 key={name}
-                className="flex items-center gap-3 rounded-2xl border border-line bg-white px-5 py-5 text-left sm:px-6 sm:py-6"
+                className="flex items-center gap-2.5 rounded-xl border border-line bg-white px-5 py-3 sm:px-6 sm:py-3.5"
               >
                 <span aria-hidden className="h-1.5 w-1.5 shrink-0 rotate-45 bg-yellow-500" />
-                <span className="text-lg font-semibold tracking-tight text-navy-950 sm:text-xl">{name}</span>
+                <span className="text-base font-semibold tracking-tight text-navy-950 sm:text-lg">{name}</span>
               </div>
             ))}
-            <span className="flex items-center rounded-2xl border border-dashed border-line px-5 py-5 text-left text-lg font-medium italic text-slate-500 sm:px-6 sm:py-6 sm:text-xl">
+            <span className="flex items-center rounded-xl border border-dashed border-line px-5 py-3 text-base font-medium italic text-slate-500 sm:px-6 sm:py-3.5 sm:text-lg">
               &amp; others
             </span>
           </Reveal>
