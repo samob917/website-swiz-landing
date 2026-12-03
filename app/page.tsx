@@ -6,6 +6,7 @@ import { Reveal } from "@/components/reveal"
 import { TypedAgain } from "@/components/home/typed-again"
 import { Owl } from "@/components/home/owl"
 import { HeroLogos } from "@/components/home/hero-logos"
+import { IntroMarker } from "@/components/home/intro-marker"
 import { CountUp } from "@/components/home/count-up"
 
 const testimonials = [
@@ -85,6 +86,7 @@ export default function HomePage() {
     <>
       {/* ───────────────────────── Hero ───────────────────────── */}
       <section className="hero-background hero-home relative flex min-h-[100svh] flex-col overflow-hidden">
+        <IntroMarker />
         <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-0 h-px bg-yellow-500/25" />
         <div className="absolute right-[5%] top-[38%] z-20 hidden xl:block 2xl:right-[9%]">
           <Owl />

@@ -2,6 +2,8 @@
 
 import { useEffect, useState } from "react"
 
+import { introPlayed } from "@/lib/intro"
+
 const WORD = "Again."
 
 /**
@@ -10,7 +12,7 @@ const WORD = "Again."
  * the headline never shifts while it types.
  */
 export function TypedAgain() {
-  const [n, setN] = useState(0)
+  const [n, setN] = useState(() => (introPlayed() ? WORD.length : 0))
 
   useEffect(() => {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {

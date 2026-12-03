@@ -2,6 +2,8 @@
 
 import { useEffect, useRef, useState, type MouseEvent as ReactMouseEvent } from "react"
 
+import { introPlayed } from "@/lib/intro"
+
 const TELL = "Between you and me: these are the people you want building your schedules."
 const SIGN = "Trust me. I'm up all night."
 
@@ -11,7 +13,7 @@ const SIGN = "Trust me. I'm up all night."
  * and types out its message, then a gold light glides to the hero button.
  */
 export function Owl() {
-  const [phase, setPhase] = useState<"away" | "flying" | "perched">("away")
+  const [phase, setPhase] = useState<"away" | "flying" | "perched">(() => (introPlayed() ? "perched" : "away"))
   const [open, setOpen] = useState(false)
   const [hover, setHover] = useState(false)
   const [typed, setTyped] = useState(0)
@@ -20,7 +22,7 @@ export function Owl() {
 
   // Fly in once the headline has finished typing.
   useEffect(() => {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    if (introPlayed() || window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
       setPhase("perched")
       return
     }

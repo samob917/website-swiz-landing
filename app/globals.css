@@ -621,3 +621,13 @@ a:focus-visible, button:focus-visible { outline: 2px solid #D9B868; outline-offs
 /* Booking page: the loader under the calendar fades once the calendar is in place. */
 #calendar-slot .calendar-loader { transition: opacity 0.25s ease; }
 #calendar-slot[data-ready="true"] .calendar-loader { opacity: 0; }
+
+/* Page changes: a very short fade instead of a hard cut. */
+.page-in { animation: page-in 0.18s ease-out both; }
+@keyframes page-in { from { opacity: 0.55; } to { opacity: 1; } }
+
+/* Returning to the home page in the same visit: no replayed entrance. */
+html[data-intro="done"] .hero-home .fade-up,
+html[data-intro="done"] .hero-home .word-rise { animation: none; }
+
+@media (prefers-reduced-motion: reduce) { .page-in { animation: none; } }
