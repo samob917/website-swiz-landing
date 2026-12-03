@@ -7,6 +7,19 @@ import Image from "next/image"
 
 const customers = [
   {
+    id: "ut-southwestern",
+    name: "UT Southwestern Medical Center",
+    logo: "/logos/ut-southwestern.png",
+    width: 180,
+    height: 70,
+    testimonial: {
+      quote: "Scheduling Wizard has transformed the way we approach our scheduling process. What was once a very time-consuming and labor-intensive effort has become a much more efficient and manageable process. It has made a tremendous difference in how we allocate our time and resources, giving our chief residents valuable time back to focus their attention on what matters most: supporting our residents and, ultimately, the patients they care for. The impact has gone well beyond improving our scheduling process, and we couldn't be happier with the partnership.",
+      author: "Harvey Contreras",
+      role: "Senior Management Analyst, UT Southwestern Medical Center",
+      initials: "HC",
+    },
+  },
+  {
     id: "uw-urology",
     name: "UW Medicine",
     logo: "/logos/uw-medicine.png",
@@ -127,7 +140,7 @@ export default function CustomersPage() {
       <section id="content-section" className="bg-white py-24 scroll-mt-4">
         <div className="max-w-4xl mx-auto px-4 sm:px-8">
           {/* Logo Tabs */}
-          <div id="testimonial" className="flex justify-center gap-5 sm:gap-20 mb-10 sm:mb-14 scroll-mt-8">
+          <div id="testimonial" className="flex justify-center gap-3 sm:gap-12 mb-10 sm:mb-14 scroll-mt-8">
             {customers.map((customer, index) => (
               <button
                 key={customer.id}
@@ -144,7 +157,7 @@ export default function CustomersPage() {
                     alt={customer.name}
                     width={customer.width * 2}
                     height={customer.height * 2}
-                    className="max-h-12 sm:max-h-24 w-auto object-contain"
+                    className="max-h-9 sm:max-h-20 w-auto object-contain"
                   />
                 ) : (
                   <span className="flex max-h-12 sm:max-h-24 items-center px-1 sm:px-2 text-center text-xs sm:text-base font-medium leading-snug text-gray-700 sm:text-base">

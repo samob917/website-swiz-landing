@@ -7,6 +7,12 @@ import LogoCarousel from "@/components/logo-carousel"
 
 const testimonials = [
   {
+    quote: "Scheduling Wizard has transformed the way we approach our scheduling process. What was once a very time-consuming and labor-intensive effort has become a much more efficient and manageable process. It has made a tremendous difference in how we allocate our time and resources, giving our chief residents valuable time back to focus their attention on what matters most: supporting our residents and, ultimately, the patients they care for. The impact has gone well beyond improving our scheduling process, and we couldn't be happier with the partnership.",
+    author: "Harvey Contreras",
+    role: "Senior Management Analyst, UT Southwestern Medical Center",
+    initials: "HC",
+  },
+  {
     quote: "I first came across Scheduling Wizard through an email, and because the founders were from my alma mater, I decided to reach out. Building our residency rotation and call schedule is a complex, time-consuming task every year, with many rules to account for. The Wizards understood those rules quickly and delivered a schedule in the same format we had used in the past. When we needed several revisions, they were responsive and turned around each new version rapidly. They are also incredibly friendly and always happy to talk things through over a virtual meeting. I have nothing but positive things to say about working with them and recommend Scheduling Wizard highly.",
     author: "Judith C. Hagedorn, MD",
     role: "Residency Program Director, University of Washington Urology",
