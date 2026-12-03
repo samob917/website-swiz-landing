@@ -42,7 +42,7 @@ export function ScheduleACall() {
           </Link>
           <Link
             href="/contact"
-            className="inline-flex w-full items-center justify-center rounded-full border border-white/10 bg-white/[0.04] px-7 py-3.5 text-[15px] font-semibold text-white transition hover:border-white/25 hover:bg-white/[0.08] sm:w-auto"
+            className="btn-ghost inline-flex w-full items-center justify-center rounded-full px-7 py-3.5 text-[15px] font-semibold sm:w-auto"
           >
             Send us a message
           </Link>

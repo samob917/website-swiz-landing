@@ -5,11 +5,12 @@ import { useEffect, useRef } from "react"
 type Pt = { x: number; y: number; t: number }
 type Spark = { x: number; y: number; vx: number; vy: number; life: number; max: number; size: number }
 
-const TRAIL_MS = 480
+const TRAIL_MS = 360
 
 /**
  * A smooth gold trace that follows the wand cursor's tip and fades out, with
- * the odd tiny sparkle, plus a small burst on click. Desktop pointers only;
+ * the odd tiny sparkle, plus a small burst on click. Buttons answer the wand:
+ * sparkles burst from their edges and the gold button leans toward it. Desktop pointers only;
  * nothing on touch screens or with reduced motion.
  */
 export function WandSparkles() {
@@ -71,15 +72,15 @@ export function WandSparkles() {
       if (trail.length > 2) {
         ctx.lineCap = "round"
         ctx.lineJoin = "round"
-        ctx.shadowColor = "rgba(255, 214, 120, 0.8)"
-        ctx.shadowBlur = 8
+        ctx.shadowColor = "rgba(255, 214, 120, 0.5)"
+        ctx.shadowBlur = 5
         for (let i = 1; i < trail.length - 1; i++) {
           const a = trail[i - 1], b = trail[i], c = trail[i + 1]
           const age = 1 - (now - b.t) / TRAIL_MS
           const pos = i / (trail.length - 1)
           const k = Math.max(0, Math.min(1, age * pos))
-          ctx.strokeStyle = `rgba(222, 186, 96, ${0.95 * k})`
-          ctx.lineWidth = 0.6 + 3.4 * k
+          ctx.strokeStyle = `rgba(222, 186, 96, ${0.5 * k})`
+          ctx.lineWidth = 0.4 + 1.8 * k
           ctx.beginPath()
           ctx.moveTo((a.x + b.x) / 2, (a.y + b.y) / 2)
           ctx.quadraticCurveTo(b.x, b.y, (b.x + c.x) / 2, (b.y + c.y) / 2)
@@ -96,7 +97,7 @@ export function WandSparkles() {
         p.x += p.vx * (dt / 16)
         p.y += p.vy * (dt / 16)
         const t = 1 - p.life / p.max
-        ctx.globalAlpha = t
+        ctx.globalAlpha = t * 0.8
         ctx.fillStyle = "#FFE599"
         star(p.x, p.y, p.size * t)
       }
@@ -113,10 +114,46 @@ export function WandSparkles() {
       const now = performance.now()
       trail.push({ x, y, t: now })
       if (trail.length > 64) trail.shift()
-      if (now - lastSpark > 140 && Math.random() < 0.6) { spark(x, y, 1, 0.35); lastSpark = now }
+      if (now - lastSpark > 260 && Math.random() < 0.4) { spark(x, y, 1, 0.35); lastSpark = now }
       kick()
     }
-    const onDown = (e: MouseEvent) => spark(e.clientX + 1, e.clientY + 1, 12, 1.6)
+    const onDown = (e: MouseEvent) => spark(e.clientX + 1, e.clientY + 1, 8, 1.3)
+
+    // Buttons: sparkles burst from the edges when the wand arrives, and the
+    // gold button leans gently toward the wand while it is over it.
+    let hovered: HTMLElement | null = null
+    const burstAround = (el: HTMLElement) => {
+      const r = el.getBoundingClientRect()
+      const cx = r.left + r.width / 2, cy = r.top + r.height / 2
+      for (let i = 0; i < 10; i++) {
+        const side = Math.random() * 2 * (r.width + r.height)
+        let x: number, y: number
+        if (side < r.width) { x = r.left + side; y = r.top }
+        else if (side < r.width + r.height) { x = r.right; y = r.top + side - r.width }
+        else if (side < 2 * r.width + r.height) { x = r.right - (side - r.width - r.height); y = r.bottom }
+        else { x = r.left; y = r.bottom - (side - 2 * r.width - r.height) }
+        const a = Math.atan2(y - cy, x - cx)
+        const v = 0.6 + Math.random() * 1.1
+        sparks.push({ x, y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, life: 0, max: 380 + Math.random() * 320, size: 0.9 + Math.random() * 1.3 })
+      }
+      kick()
+    }
+    const onOver = (e: MouseEvent) => {
+      const el = (e.target as Element | null)?.closest?.(".btn-gold, .btn-ghost") as HTMLElement | null
+      if (el && el !== hovered) burstAround(el)
+      if (hovered && hovered !== el) { hovered.style.removeProperty("--bx"); hovered.style.removeProperty("--by") }
+      hovered = el
+    }
+    const onMagnet = (e: MouseEvent) => {
+      if (!hovered || !hovered.classList.contains("btn-gold")) return
+      const r = hovered.getBoundingClientRect()
+      const dx = (e.clientX - (r.left + r.width / 2)) * 0.18
+      const dy = (e.clientY - (r.top + r.height / 2)) * 0.3
+      hovered.style.setProperty("--bx", `${Math.max(-8, Math.min(8, dx))}px`)
+      hovered.style.setProperty("--by", `${Math.max(-5, Math.min(5, dy))}px`)
+    }
+    window.addEventListener("mouseover", onOver, { passive: true })
+    window.addEventListener("mousemove", onMagnet, { passive: true })
 
     window.addEventListener("mousemove", onMove, { passive: true })
     window.addEventListener("mousedown", onDown)
@@ -124,6 +161,8 @@ export function WandSparkles() {
       window.removeEventListener("resize", resize)
       window.removeEventListener("mousemove", onMove)
       window.removeEventListener("mousedown", onDown)
+      window.removeEventListener("mouseover", onOver)
+      window.removeEventListener("mousemove", onMagnet)
       cancelAnimationFrame(raf)
     }
   }, [])

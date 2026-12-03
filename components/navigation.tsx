@@ -55,11 +55,13 @@ export function Navigation() {
               <Link
                 key={l.href}
                 href={l.href}
-                className={`rounded-full px-3.5 py-2 text-[15px] font-medium transition-colors ${
-                  active ? "text-white" : "text-white/80 hover:text-white"
+                className={`nav-item relative rounded-full px-3.5 py-2 text-[15px] font-medium transition-all duration-200 active:scale-95 ${
+                  active ? "text-white" : "text-white/80 hover:bg-white/[0.06] hover:text-white"
                 }`}
+                aria-current={active ? "page" : undefined}
               >
                 {l.label}
+                <span aria-hidden className={`absolute inset-x-3.5 -bottom-0.5 h-[2px] rounded-full bg-yellow-500 transition-all duration-300 ${active ? "opacity-100" : "scale-x-0 opacity-0"}`} />
               </Link>
             )
           })}
@@ -91,7 +93,7 @@ export function Navigation() {
               key={l.href}
               href={l.href}
               onClick={() => setIsOpen(false)}
-              className="block rounded-xl px-4 py-3 text-[15px] font-medium text-white/80 transition hover:bg-white/5 hover:text-white"
+              className={`block rounded-xl px-4 py-3 text-[15px] font-medium transition active:scale-[0.98] active:bg-white/10 ${pathname === l.href ? "bg-white/[0.06] text-yellow-400" : "text-white/80 hover:bg-white/5 hover:text-white"}`}
             >
               {l.label}
             </Link>

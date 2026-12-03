@@ -65,7 +65,8 @@ html {
   isolation: isolate;
   background: linear-gradient(180deg, #FFE599 0%, #D9B868 100%);
   box-shadow: 0 0 0 1px rgba(217, 184, 104, 0.6), 0 8px 24px -8px rgba(217, 184, 104, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.55);
-  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  transform: translate(var(--bx, 0px), var(--by, 0px)) scale(var(--bs, 1));
+  transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.35s ease, background 0.35s ease;
 }
 /* A band of light that sweeps across every few seconds, and again on hover. */
 .btn-gold::after {
@@ -73,16 +74,42 @@ html {
   position: absolute;
   inset: -2px;
   z-index: -1;
-  background: linear-gradient(110deg, transparent 35%, rgba(255, 255, 255, 0.7) 50%, transparent 65%);
+  background: linear-gradient(110deg, transparent 35%, rgba(255, 255, 255, 0.75) 50%, transparent 65%);
   transform: translateX(-120%);
   animation: btn-sheen 5.5s ease-in-out 1.8s infinite;
 }
-.btn-gold:hover::after { animation: btn-sheen-once 0.9s ease-out; }
+.btn-gold:hover::after { animation: btn-sheen-once 0.8s ease-out; }
+/* On hover the button lifts toward the wand, brightens and glows. */
 .btn-gold:hover {
-  transform: translateY(-1px);
-  box-shadow: 0 0 0 1px rgba(217, 184, 104, 0.75), 0 16px 36px -10px rgba(217, 184, 104, 0.75), inset 0 1px 0 rgba(255, 255, 255, 0.6);
+  --bs: 1.05;
+  background: linear-gradient(180deg, #FFF3C4 0%, #E6C877 100%);
+  box-shadow: 0 0 0 1px rgba(255, 229, 153, 0.9), 0 0 0 6px rgba(217, 184, 104, 0.18), 0 18px 44px -10px rgba(217, 184, 104, 0.9), inset 0 1px 0 rgba(255, 255, 255, 0.7);
 }
-.btn-gold:active { transform: translateY(0) scale(0.98); }
+.btn-gold:active { --bs: 0.97; }
+
+/* Secondary button: a gold fill sweeps in from the left on hover. */
+.btn-ghost {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.04);
+  transition: color 0.35s ease, border-color 0.35s ease, transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.btn-ghost::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(180deg, #FFE599 0%, #D9B868 100%);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.btn-ghost:hover { color: #0a1020; border-color: #E6C877; transform: translateY(-1px); }
+.btn-ghost:hover::before { transform: scaleX(1); }
+
 @keyframes btn-sheen {
   0%, 70% { transform: translateX(-120%); }
   85%, 100% { transform: translateX(120%); }
@@ -142,8 +169,8 @@ html {
 
 /* The wand cursor, on desktop pointers. The star tip is the hotspot. */
 @media (hover: hover) and (pointer: fine) {
-  html, body { cursor: url("/cursors/wand.svg") 4 4, auto; }
-  a, button, [role="button"], summary, label, select { cursor: url("/cursors/wand-active.svg") 4 4, pointer; }
+  html, body { cursor: url("/cursors/wand.svg") 3 3, auto; }
+  a, button, [role="button"], summary, label, select { cursor: url("/cursors/wand-active.svg") 3 3, pointer; }
   input, textarea { cursor: text; }
 }
 

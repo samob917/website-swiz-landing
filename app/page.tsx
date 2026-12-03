@@ -43,24 +43,9 @@ const testimonialLogos = [
 ]
 
 const scheduleTypes = [
-  {
-    name: "Block schedules",
-    body: "Rotations for the whole academic year, balanced across every resident and class.",
-    href: "/uses/block-schedule-software",
-    img: "/micro-ui/block-scheduling.svg",
-  },
-  {
-    name: "Call schedules",
-    body: "Daily, night, weekend and holiday call, shared out evenly and within duty hours.",
-    href: "/uses/on-call-scheduling-software",
-    img: "/micro-ui/call-scheduling.svg",
-  },
-  {
-    name: "Clinic schedules",
-    body: "Continuity clinic and outpatient sessions that fit around rotations and call.",
-    href: "/uses/residency-scheduling-software",
-    img: "/micro-ui/clinic-scheduling.svg",
-  },
+  { name: "Block", href: "/uses/block-schedule-software" },
+  { name: "Daily Call", href: "/uses/on-call-scheduling-software" },
+  { name: "Clinic", href: "/uses/residency-scheduling-software" },
 ]
 
 const stats = [
@@ -104,7 +89,7 @@ export default function HomePage() {
       {/* ───────────────────────── Hero ───────────────────────── */}
       <section className="hero-background hero-home relative flex min-h-[100svh] flex-col overflow-hidden">
         <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-yellow-500/50 to-transparent" />
-        <div className="relative z-10 mx-auto flex w-full max-w-4xl flex-1 flex-col items-center justify-center px-5 pt-28 pb-12 text-center sm:px-6 lg:px-8">
+        <div className="relative z-10 mx-auto flex w-full max-w-5xl flex-1 flex-col items-center justify-center px-5 pt-28 pb-12 text-center sm:px-6 lg:px-8">
           <a
             href="https://www.ycombinator.com"
             target="_blank"
@@ -117,8 +102,8 @@ export default function HomePage() {
             Backed by Y Combinator
           </a>
 
-          <h1 className="mt-8 text-[2.9rem] font-semibold leading-[0.98] tracking-[-0.045em] text-white sm:text-7xl lg:text-[6.5rem]" style={{ animationDelay: "80ms" }}>
-            <span className="word-rise" style={{ animationDelay: "60ms" }}>Never</span>{" "}<span className="word-rise" style={{ animationDelay: "180ms" }}>schedule</span>{" "}<TypedAgain />
+          <h1 className="mt-8 text-[2.4rem] font-semibold leading-[1.02] tracking-[-0.04em] text-white sm:text-6xl lg:whitespace-nowrap lg:text-[4.75rem]" style={{ animationDelay: "80ms" }}>
+            <span className="word-rise" style={{ animationDelay: "60ms" }}>Never</span>{" "}<span className="word-rise" style={{ animationDelay: "180ms" }}>Schedule</span>{" "}<TypedAgain />
           </h1>
 
           <p className="fade-up mx-auto mt-7 max-w-[38rem] text-lg leading-relaxed text-white/80 sm:text-xl" style={{ animationDelay: "160ms" }}>
@@ -168,37 +153,30 @@ export default function HomePage() {
       </section>
 
       {/* ───────────────────────── What we build ───────────────────────── */}
-      <section className="bg-ivory py-20 sm:py-28">
-        <div className="mx-auto max-w-6xl px-5 sm:px-6 lg:px-8">
-          <Reveal className="grid gap-6 lg:grid-cols-2 lg:items-end lg:gap-16">
-            <div>
-              <p className="eyebrow">What we do</p>
-              <h2 className="section-title mt-4">We build schedules for you.</h2>
-            </div>
-            <p className="max-w-lg text-[17px] leading-relaxed text-slate-600">
-              Block, call and clinic schedules for GME programs and provider groups, built by our team and handed back finished.
+      <section className="bg-ivory py-20 sm:py-24">
+        <div className="mx-auto max-w-5xl px-5 text-center sm:px-6 lg:px-8">
+          <Reveal>
+            <p className="eyebrow">What we build</p>
+            <h2 className="section-title mt-4">Building every schedule.</h2>
+            <p className="mx-auto mt-4 max-w-xl text-[17px] leading-relaxed text-slate-600">
+              Equitable schedules built to your program&apos;s rules, delivered in the format you already use.
             </p>
           </Reveal>
-
-          <div className="mt-12 grid gap-5 md:grid-cols-3">
-            {scheduleTypes.map((t, i) => (
-              <Reveal key={t.name} delay={i * 100}>
-                <Link href={t.href} className="group flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-white transition duration-300 hover:-translate-y-0.5 hover:border-yellow-500/60 hover:shadow-[0_24px_50px_-28px_rgba(15,22,40,0.25)]">
-                  <div className="m-2 flex h-52 items-center justify-center overflow-hidden rounded-xl bg-ivory">
-                    <Image src={t.img} alt="" width={360} height={240} className="h-[86%] w-[86%] object-contain transition duration-500 group-hover:scale-[1.03]" />
-                  </div>
-                  <div className="flex flex-1 flex-col px-6 pb-6 pt-4">
-                    <h3 className="text-lg font-semibold tracking-tight text-navy-950">{t.name}</h3>
-                    <p className="mt-1.5 flex-1 text-[15px] leading-relaxed text-slate-600">{t.body}</p>
-                    <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-navy-950">
-                      Learn more
-                      <ArrowRight className="h-4 w-4 text-yellow-600 transition-transform group-hover:translate-x-1" />
-                    </span>
-                  </div>
-                </Link>
-              </Reveal>
+          <Reveal delay={100} className="mt-10 grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-4">
+            {scheduleTypes.map((t) => (
+              <Link
+                key={t.name}
+                href={t.href}
+                className="group flex items-center justify-between gap-3 rounded-2xl border border-line bg-white px-5 py-5 text-left transition duration-300 hover:-translate-y-0.5 hover:border-yellow-500 hover:shadow-[0_18px_40px_-24px_rgba(185,150,63,0.6)] sm:px-6 sm:py-6"
+              >
+                <span className="text-lg font-semibold tracking-tight text-navy-950 sm:text-xl">{t.name}</span>
+                <ArrowRight className="h-4 w-4 shrink-0 text-yellow-600 transition-transform duration-300 group-hover:translate-x-1" />
+              </Link>
             ))}
-          </div>
+            <span className="flex items-center rounded-2xl border border-dashed border-line px-5 py-5 text-left text-lg font-medium italic text-slate-500 sm:px-6 sm:py-6 sm:text-xl">
+              &amp; others
+            </span>
+          </Reveal>
         </div>
       </section>
 

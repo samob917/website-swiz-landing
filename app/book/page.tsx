@@ -1,7 +1,9 @@
 import type { Metadata } from "next"
 import Link from "next/link"
+import { Check } from "lucide-react"
 
 import { CalendlyInline } from "@/components/calendly-inline"
+import { RunDown } from "@/components/run-down"
 
 // Every "Schedule a call" button on the site points here rather than straight
 // at calendly.com, so the booking happens on our own page and Google Ads can
@@ -23,27 +25,36 @@ export const metadata: Metadata = {
 export default function BookPage() {
   return (
     <>
-      <section className="hero-background medical-pattern pt-32 pb-12 sm:pt-40 sm:pb-16">
-        <div className="mx-auto max-w-3xl px-4 text-center sm:px-6 lg:px-8">
-          <h1 className="hero-text text-4xl text-white sm:text-5xl">
-            <span className="hero-text-bold hero-glow">Schedule a </span>
-            <span className="hero-text-bold text-yellow-400">Call</span>
+      <RunDown to="calendar" offset={88} />
+      <section className="hero-background pt-28 pb-10 sm:pt-32 sm:pb-12">
+        <div className="relative z-10 mx-auto max-w-3xl px-5 text-center sm:px-6 lg:px-8">
+          <h1 className="text-[2.1rem] font-semibold tracking-[-0.035em] text-white sm:text-5xl">
+            Schedule a <span className="text-gradient-gold">Call</span>
           </h1>
-          <p className="mx-auto mt-4 max-w-xl text-base text-white/60 sm:text-lg">
-            Pick a time that suits you. Tell us how your schedules work and we
-            will build them for you.
+          <p className="mx-auto mt-3 max-w-lg text-[17px] leading-relaxed text-white/80">
+            Pick a time that suits you. Tell us how your schedules work and we will build them for you.
           </p>
+          <ul className="mt-6 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm text-white/75">
+            {["30 minutes", "Video call"].map((t) => (
+              <li key={t} className="inline-flex items-center gap-2">
+                <Check className="h-4 w-4 text-yellow-400" strokeWidth={3} />
+                {t}
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
-      <section className="bg-white py-8 sm:py-12">
+      <section className="bg-ivory pb-16 pt-6 sm:pb-20 sm:pt-10">
         <div className="mx-auto max-w-5xl px-2 sm:px-6 lg:px-8">
-          <CalendlyInline />
-          <p className="mt-6 text-center text-sm text-gray-500">
+          <div id="calendar" className="overflow-hidden rounded-2xl border border-line bg-white shadow-[0_30px_70px_-40px_rgba(15,22,40,0.35)]">
+            <CalendlyInline />
+          </div>
+          <p className="mt-6 text-center text-[15px] text-slate-600">
             No time that works?{" "}
             <Link
               href="/contact"
-              className="underline underline-offset-2 transition-colors hover:text-gray-700"
+              className="font-medium text-navy-950 underline decoration-yellow-500 underline-offset-4 transition-colors hover:text-yellow-700"
             >
               Send us a message
             </Link>{" "}

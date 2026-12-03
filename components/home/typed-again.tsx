@@ -2,10 +2,10 @@
 
 import { useEffect, useState } from "react"
 
-const WORD = "again."
+const WORD = "Again."
 
 /**
- * "again." typed out letter by letter with a blinking gold cursor, the way
+ * "Again." typed out letter by letter with a blinking gold cursor, the way
  * the original homepage did it. The full word sits invisibly underneath so
  * the headline never shifts while it types.
  */
