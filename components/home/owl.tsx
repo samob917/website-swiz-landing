@@ -2,14 +2,13 @@
 
 import { useEffect, useRef, useState, type MouseEvent as ReactMouseEvent } from "react"
 
-const ASK = "Psst. Can I tell you something?"
 const TELL = "Between you and me: these are the people you want building your schedules."
 const SIGN = "Trust me. I'm up all night."
 
 /**
  * The hero's owl. Flies in and lands, then idles: breathes, blinks, follows
- * the cursor with its eyes. Hovering lifts it into a flutter and asks a
- * question; clicking types out the answer.
+ * the cursor with its eyes. Hovering (or tapping) lifts it into a flutter
+ * and types out its message, then a gold light glides to the hero button.
  */
 export function Owl() {
   const [phase, setPhase] = useState<"away" | "flying" | "perched">("away")
@@ -35,7 +34,7 @@ export function Owl() {
 
   // Type the message out when opened.
   useEffect(() => {
-    if (!open) {
+    if (!open || phase !== "perched") {
       setTyped(0)
       return
     }
@@ -51,7 +50,7 @@ export function Owl() {
       if (n >= total) window.clearInterval(id)
     }, 22)
     return () => window.clearInterval(id)
-  }, [open])
+  }, [open, phase])
 
   // Once the message is out, the hero's "Schedule a call" button starts
   // bouncing and the owl looks at it.
@@ -234,7 +233,7 @@ export function Owl() {
     }
   }, [open])
 
-  const showBubble = phase === "perched" && (open || hover)
+  const showBubble = phase === "perched" && open
   const tell = TELL.slice(0, Math.min(typed, TELL.length))
   const sign = SIGN.slice(0, Math.max(0, typed - TELL.length))
   const done = typed >= TELL.length + SIGN.length
@@ -250,24 +249,21 @@ export function Owl() {
         }`}
       >
         <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-yellow-400/90">The owl</p>
-        {open ? (
-          <>
-            <p className="mt-1.5 min-h-[3.9em] text-[14px] leading-snug text-white">
-              {tell}
-              {sign && <span className="mt-1.5 block italic text-white/60">{sign}</span>}
-            </p>
-          </>
-        ) : (
-          <p className="mt-1.5 text-[14px] font-medium leading-snug text-white">{ASK}</p>
-        )}
+        <p className="mt-1.5 min-h-[3.9em] text-[14px] leading-snug text-white">
+          {tell}
+          {sign && <span className="mt-1.5 block italic text-white/60">{sign}</span>}
+        </p>
       </div>
 
       <button
         type="button"
-        aria-label={open ? "Close the owl's message" : "The owl has something to tell you"}
+        aria-label="The owl has something to tell you"
         aria-expanded={open}
-        onClick={() => setOpen((o) => !o)}
-        onMouseEnter={() => setHover(true)}
+        onClick={() => setOpen(true)}
+        onMouseEnter={() => {
+          setHover(true)
+          setOpen(true)
+        }}
         onMouseMove={onWandMove}
         onMouseLeave={() => setHover(false)}
         onFocus={() => setHover(true)}
