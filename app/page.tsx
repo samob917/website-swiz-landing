@@ -66,7 +66,7 @@ const scheduleTypes = [
 const stats = [
   { value: "100s", label: "of hours saved for programs each year" },
   { value: "95%+", label: "less time spent on scheduling" },
-  { value: "30+", label: "departments served" },
+  { value: "35+", label: "departments served" },
   { value: "20+", label: "hospitals and practices" },
 ]
 
@@ -139,7 +139,7 @@ export default function HomePage() {
         {/* Client logos in white along the bottom of the first screen. */}
         <div className="fade-up relative z-10 mx-auto w-full max-w-6xl px-5 pb-10 sm:px-6 sm:pb-14 lg:px-8" style={{ animationDelay: "360ms" }}>
           <p className="text-center text-[13px] font-medium uppercase tracking-[0.16em] text-white/60">
-            Serving 30+ departments, including
+            Serving 35+ departments, including
           </p>
           <div className="mt-6 flex flex-wrap items-center justify-center gap-x-10 gap-y-6 sm:gap-x-14">
             {heroLogos.map((l) => (
