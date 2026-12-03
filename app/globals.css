@@ -64,7 +64,7 @@ html {
   overflow: hidden;
   isolation: isolate;
   background: linear-gradient(180deg, #FFE599 0%, #D9B868 100%);
-  box-shadow: 0 0 0 1px rgba(217, 184, 104, 0.6), 0 8px 24px -8px rgba(217, 184, 104, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.55);
+  box-shadow: 0 0 0 1px rgba(217, 184, 104, 0.6), 0 6px 14px -6px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.55);
   transform: translate(var(--bx, 0px), var(--by, 0px)) scale(var(--bs, 1));
   transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.35s ease, background 0.35s ease;
 }
@@ -83,7 +83,7 @@ html {
 .btn-gold:hover {
   --bs: 1.05;
   background: linear-gradient(180deg, #FFF3C4 0%, #E6C877 100%);
-  box-shadow: 0 0 0 1px rgba(255, 229, 153, 0.9), 0 0 0 6px rgba(217, 184, 104, 0.18), 0 18px 44px -10px rgba(217, 184, 104, 0.9), inset 0 1px 0 rgba(255, 255, 255, 0.7);
+  box-shadow: 0 0 0 1px rgba(255, 229, 153, 0.9), 0 8px 18px -8px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.7);
 }
 .btn-gold:active { --bs: 0.97; }
 

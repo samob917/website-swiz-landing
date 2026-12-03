@@ -22,6 +22,8 @@ export function ScheduleACall() {
   if (pathname && /^\/uses\/[^/]+/.test(pathname)) return null
   // On the booking page itself, the calendar is the call to action.
   if (pathname === BOOK_URL) return null
+  // The contact page already offers email, phone and booking side by side.
+  if (pathname === "/contact") return null
 
   return (
     <section className="hero-background relative overflow-hidden border-t border-yellow-500/20">

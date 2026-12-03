@@ -5,7 +5,8 @@ import { useState, useRef } from "react"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Textarea } from "@/components/ui/textarea"
-import { Mail, Phone, Copy, Check } from "lucide-react"
+import Link from "next/link"
+import { Mail, Phone, Copy, Check, CalendarDays, ArrowRight } from "lucide-react"
 import emailjs from "@emailjs/browser"
 import { useRunDownTo } from "@/lib/use-run-down"
 
@@ -274,6 +275,19 @@ export default function ContactPage() {
                   </button>
                 </div>
               </a>
+
+              <Link href="/book" className="group glass-card contact-card block rounded-2xl p-4 sm:p-6">
+                <div className="flex items-center justify-between gap-3 min-w-0">
+                  <div className="flex items-start gap-3 sm:gap-4 min-w-0">
+                    <CalendarDays className="w-5 h-5 text-yellow-600 mt-0.5" />
+                    <div>
+                      <h3 className="font-semibold text-gray-900 text-sm mb-1">Schedule a Call</h3>
+                      <p className="text-gray-500 text-sm group-hover:text-gray-900 transition-colors duration-300">Pick a time that works for you</p>
+                    </div>
+                  </div>
+                  <ArrowRight className="w-4 h-4 mr-2 text-yellow-600 transition-transform duration-300 group-hover:translate-x-1" />
+                </div>
+              </Link>
             </div>
           </div>
         </div>
