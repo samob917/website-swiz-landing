@@ -142,8 +142,8 @@ html {
 
 /* The wand cursor, on desktop pointers. The star tip is the hotspot. */
 @media (hover: hover) and (pointer: fine) {
-  html, body { cursor: url("/cursors/wand.svg") 6 6, auto; }
-  a, button, [role="button"], summary, label, select { cursor: url("/cursors/wand-active.svg") 6 6, pointer; }
+  html, body { cursor: url("/cursors/wand.svg") 4 4, auto; }
+  a, button, [role="button"], summary, label, select { cursor: url("/cursors/wand-active.svg") 4 4, pointer; }
   input, textarea { cursor: text; }
 }
 
