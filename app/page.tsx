@@ -117,6 +117,7 @@ export default function HomePage() {
 
           <div className="fade-up mt-10 flex w-full flex-col items-center justify-center gap-3 sm:w-auto sm:flex-row" style={{ animationDelay: "240ms" }}>
             <Link
+              id="hero-cta"
               href="/book"
               className="btn-gold group inline-flex w-full items-center justify-center gap-2 rounded-full px-7 py-3.5 text-[15px] font-semibold text-navy-950 sm:w-auto"
             >

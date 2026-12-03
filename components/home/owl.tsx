@@ -1,8 +1,6 @@
 "use client"
 
 import { useEffect, useRef, useState } from "react"
-import Link from "next/link"
-import { ArrowRight } from "lucide-react"
 
 const ASK = "Psst. Can I tell you something?"
 const TELL = "Between you and me: these are the people you want building your schedules."
@@ -55,6 +53,30 @@ export function Owl() {
     return () => window.clearInterval(id)
   }, [open])
 
+  // Once the message is out, the hero's "Schedule a call" button starts
+  // bouncing and the owl looks at it.
+  const cue = open && typed >= TELL.length + SIGN.length
+  const cueRef = useRef(false)
+  useEffect(() => {
+    cueRef.current = cue
+    const btn = document.getElementById("hero-cta")
+    if (!btn) return
+    btn.classList.toggle("owl-cue", cue)
+    if (cue) {
+      const g = pupils.current
+      const el = wrap.current
+      if (g && el) {
+        const a = el.getBoundingClientRect()
+        const b = btn.getBoundingClientRect()
+        const dx = b.left + b.width / 2 - (a.left + a.width / 2)
+        const dy = b.top + b.height / 2 - (a.top + a.height * 0.4)
+        const d = Math.hypot(dx, dy) || 1
+        g.setAttribute("transform", `translate(${((dx / d) * 3.4).toFixed(2)} ${((dy / d) * 3.4).toFixed(2)})`)
+      }
+    }
+    return () => btn.classList.remove("owl-cue")
+  }, [cue])
+
   // Eyes follow the cursor.
   useEffect(() => {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return
@@ -62,6 +84,7 @@ export function Owl() {
     const onMove = (e: MouseEvent) => {
       cancelAnimationFrame(raf)
       raf = requestAnimationFrame(() => {
+        if (cueRef.current) return
         const el = wrap.current
         const g = pupils.current
         if (!el || !g) return
@@ -117,15 +140,11 @@ export function Owl() {
               {tell}
               {sign && <span className="mt-1.5 block italic text-white/60">{sign}</span>}
             </p>
-            <Link
-              href="/book"
-              className={`mt-3 inline-flex items-center gap-1.5 text-[13px] font-semibold text-yellow-400 transition-all duration-300 hover:text-yellow-300 ${
-                done ? "opacity-100" : "pointer-events-none opacity-0"
-              }`}
+            <p
+              className={`mt-3 text-[13px] font-semibold text-yellow-400 transition-opacity duration-500 ${done ? "opacity-100" : "opacity-0"}`}
             >
-              <span className="u-draw">Schedule a call</span>
-              <ArrowRight className="h-3.5 w-3.5" />
-            </Link>
+              That gold button. Go on.
+            </p>
           </>
         ) : (
           <p className="mt-1.5 text-[14px] font-medium leading-snug text-white">{ASK}</p>
