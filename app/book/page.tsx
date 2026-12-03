@@ -3,6 +3,7 @@ import Link from "next/link"
 import { Check } from "lucide-react"
 
 import { RunDown } from "@/components/run-down"
+import { CalendarSkeleton } from "@/components/calendar-skeleton"
 
 // Every "Schedule a call" button on the site points here rather than straight
 // at calendly.com, so the booking happens on our own page and Google Ads can
@@ -49,11 +50,8 @@ export default function BookPage() {
           <div id="calendar" className="overflow-hidden rounded-2xl border border-line bg-white shadow-[0_30px_70px_-40px_rgba(15,22,40,0.35)]">
             {/* The calendar itself is laid over this slot by <CalendlyHost /> in the
                 root layout, already loaded, so it appears instantly. */}
-            <div id="calendar-slot" data-ready="false" className="relative" style={{ height: 760 }}>
-              <div className="calendar-loader absolute inset-0 flex flex-col items-center justify-center gap-4">
-                <span className="h-9 w-9 animate-spin rounded-full border-[3px] border-yellow-500/25 border-t-yellow-500" />
-                <p className="text-sm font-medium text-slate-500">Loading calendar…</p>
-              </div>
+            <div id="calendar-slot" data-ready="false" className="relative h-[832px] sm:h-[880px]">
+              <CalendarSkeleton />
             </div>
           </div>
           <p className="mt-6 text-center text-[15px] text-slate-600">

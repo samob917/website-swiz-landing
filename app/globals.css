@@ -619,7 +619,10 @@ a:focus-visible, button:focus-visible { outline: 2px solid #D9B868; outline-offs
 }
 
 /* Booking page: the loader under the calendar fades once the calendar is in place. */
-#calendar-slot .calendar-loader { transition: opacity 0.25s ease; }
+#calendar-slot .calendar-loader { transition: opacity 0.3s ease; }
+#calendar-slot .calendar-days > span { animation: cal-breathe 1.6s ease-in-out infinite; }
+@keyframes cal-breathe { 50% { opacity: 0.45; } }
+@media (prefers-reduced-motion: reduce) { #calendar-slot .calendar-days > span { animation: none; } }
 #calendar-slot[data-ready="true"] .calendar-loader { opacity: 0; }
 
 /* Page changes: a very short fade instead of a hard cut. */
