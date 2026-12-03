@@ -4,6 +4,7 @@ import { ArrowRight, ArrowUpRight } from "lucide-react"
 import LogoCarousel from "@/components/logo-carousel"
 import { Reveal } from "@/components/reveal"
 import { TypedAgain } from "@/components/home/typed-again"
+import { Owl } from "@/components/home/owl"
 import { CountUp } from "@/components/home/count-up"
 
 const testimonials = [
@@ -89,6 +90,9 @@ export default function HomePage() {
       {/* ───────────────────────── Hero ───────────────────────── */}
       <section className="hero-background hero-home relative flex min-h-[100svh] flex-col overflow-hidden">
         <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-0 h-px bg-yellow-500/25" />
+        <div className="fade-up absolute right-[4%] top-[50%] z-20 hidden xl:block 2xl:right-[8%]" style={{ animationDelay: "1.4s" }}>
+          <Owl />
+        </div>
         <div className="relative z-10 mx-auto flex w-full max-w-5xl flex-1 flex-col items-center justify-center px-5 pt-28 pb-12 text-center sm:px-6 lg:px-8">
           <a
             href="https://www.ycombinator.com"
@@ -157,7 +161,7 @@ export default function HomePage() {
         <div className="mx-auto max-w-5xl px-5 text-center sm:px-6 lg:px-8">
           <Reveal>
             <p className="eyebrow">What we build</p>
-            <h2 className="section-title mt-4">Building every schedule.</h2>
+            <h2 className="section-title mt-4">Building every schedule as an outsourced service.</h2>
             <p className="mx-auto mt-4 max-w-xl text-[17px] leading-relaxed text-slate-600">
               Equitable schedules built to your program&apos;s rules, delivered in the format you already use.
             </p>

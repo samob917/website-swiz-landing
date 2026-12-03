@@ -37,13 +37,13 @@ export function Navigation() {
   return (
     <header data-solid={solid ? "true" : "false"} className="fixed inset-x-0 top-0 z-50 px-2 sm:px-4">
       <div
-        className={`mx-auto max-w-[84rem] rounded-b-2xl border border-t-0 transition-all duration-500 ${
+        className={`mx-auto max-w-[86rem] rounded-b-2xl border border-t-0 transition-all duration-500 ${
           solid
             ? "border-white/10 bg-navy-950/95 shadow-[0_12px_32px_-14px_rgba(0,0,0,0.65)] backdrop-blur-xl"
             : "border-transparent"
         }`}
       >
-      <nav className="flex items-center justify-between gap-3 px-3 py-3 sm:px-5">
+      <nav className="mx-auto flex max-w-[84rem] items-center justify-between gap-3 px-3 py-3 sm:px-5">
         <Link href="/" className="group flex min-w-0 items-center gap-2.5">
           <Image src="/emblem.png" alt="Scheduling Wizard" width={171} height={356} priority className="h-10 w-auto shrink-0 transition-transform duration-300 group-hover:scale-105" />
           <span className="truncate text-[15px] font-semibold tracking-[0.08em] text-white sm:text-base">SCHEDULING <span className="text-yellow-500">WIZARD</span></span>
