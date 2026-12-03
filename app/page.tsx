@@ -90,7 +90,7 @@ export default function HomePage() {
       {/* ───────────────────────── Hero ───────────────────────── */}
       <section className="hero-background hero-home relative flex min-h-[100svh] flex-col overflow-hidden">
         <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-0 h-px bg-yellow-500/25" />
-        <div className="fade-up absolute right-[4%] top-[50%] z-20 hidden xl:block 2xl:right-[8%]" style={{ animationDelay: "1.4s" }}>
+        <div className="absolute right-[5%] top-[38%] z-20 hidden xl:block 2xl:right-[9%]">
           <Owl />
         </div>
         <div className="relative z-10 mx-auto flex w-full max-w-5xl flex-1 flex-col items-center justify-center px-5 pt-28 pb-12 text-center sm:px-6 lg:px-8">

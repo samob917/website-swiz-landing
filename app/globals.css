@@ -519,34 +519,45 @@ a:focus-visible, button:focus-visible { outline: 2px solid #D9B868; outline-offs
 }
 
 /* ─────────────── Hero owl ─────────────── */
-.owl-btn { animation: owl-float 4.2s ease-in-out infinite; transition: transform 0.3s ease; }
-.owl-btn:active .owl { transform: scale(0.95); }
-.owl { overflow: visible; transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1); }
-.owl-btn:hover .owl { transform: rotate(-5deg) scale(1.05); }
-.owl-body { animation: owl-hop 9s ease-in-out infinite; transform-box: view-box; }
-.owl-wing { transform-box: fill-box; animation: owl-flap 9s ease-in-out infinite; }
-.owl-wing-l { transform-origin: 100% 10%; }
-.owl-wing-r { transform-origin: 0% 10%; --dir: -1; }
-.owl-lids { transform-box: fill-box; transform-origin: 50% 0%; transform: scaleY(0); animation: owl-blink 5.5s infinite; }
-.owl-shadow { transform-box: fill-box; transform-origin: center; animation: owl-shadow 4.2s ease-in-out infinite; }
-.owl-btn:hover .owl-wing { animation: owl-wave 0.5s ease-in-out infinite; }
+/* Phases (data-owl): away → flying (arcs in from the top right) → perched. */
+[data-owl] { will-change: transform; }
+[data-owl="away"] { opacity: 0; transform: translate(240px, -170px) rotate(-10deg) scale(0.8); }
+[data-owl="flying"] { animation: owl-fly-in 1.5s cubic-bezier(0.25, 0.7, 0.3, 1) both; }
+@keyframes owl-fly-in {
+  0%   { opacity: 0; transform: translate(240px, -170px) rotate(-10deg) scale(0.8); }
+  15%  { opacity: 1; }
+  60%  { transform: translate(30px, -40px) rotate(-6deg) scale(0.96); }
+  85%  { transform: translate(0, -10px) rotate(2deg) scale(1); }
+  100% { transform: translate(0, 0) rotate(0) scale(1); }
+}
 
-@keyframes owl-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
-@keyframes owl-shadow { 0%, 100% { transform: scaleX(1); opacity: 1; } 50% { transform: scaleX(0.8); opacity: 0.6; } }
-@keyframes owl-hop {
-  0%, 80%, 100% { transform: translateY(0); }
-  85% { transform: translateY(-18px); }
-  90% { transform: translateY(-12px); }
-  95% { transform: translateY(-4px); }
-}
-@keyframes owl-flap {
-  0%, 79%, 97%, 100% { transform: rotate(0deg); }
-  81%, 85%, 89%, 93% { transform: rotate(calc(28deg * var(--dir, 1))); }
-  83%, 87%, 91%, 95% { transform: rotate(calc(-6deg * var(--dir, 1))); }
-}
-@keyframes owl-wave { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(calc(16deg * var(--dir, 1))); } }
-@keyframes owl-blink { 0%, 46%, 50%, 100% { transform: scaleY(0); } 48% { transform: scaleY(1); } }
+.owl { overflow: visible; display: block; }
+.owl-btn { transition: transform 0.2s ease; }
+.owl-btn:active { transform: scale(0.94); }
+
+/* Perched: slow breathing, a blink, the hat star twinkles. */
+.owl-body { transform-box: view-box; transform-origin: 60px 140px; animation: owl-breathe 3.6s ease-in-out infinite; transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.owl-lids { transform-box: fill-box; transform-origin: 50% 0%; transform: scaleY(0); animation: owl-blink 5s infinite; }
+.owl-star { transform-box: fill-box; transform-origin: center; animation: owl-twinkle 2.8s ease-in-out infinite; }
+.owl-wing { transform-box: fill-box; transition: transform 0.3s ease; }
+.owl-wing-l { transform-origin: 90% 12%; }
+.owl-wing-r { transform-origin: 10% 12%; --dir: -1; }
+.owl-shadow { transform-box: fill-box; transform-origin: center; transition: transform 0.4s ease, opacity 0.4s ease; }
+
+/* Flying in, or hovered: lifts off and flutters. */
+[data-owl="flying"] .owl-wing,
+[data-owl="perched"][data-hover="true"] .owl-wing { animation: owl-flap 0.22s ease-in-out infinite; }
+[data-owl="perched"][data-hover="true"] .owl-body { animation: owl-hover 1.1s ease-in-out infinite; }
+[data-owl="perched"][data-hover="true"] .owl-shadow { transform: scaleX(0.6); opacity: 0.45; }
+[data-owl="flying"] .owl-shadow { opacity: 0; }
+
+@keyframes owl-breathe { 0%, 100% { transform: scale(1, 1); } 50% { transform: scale(1.015, 0.985); } }
+@keyframes owl-hover { 0%, 100% { transform: translateY(-10px) rotate(-3deg); } 50% { transform: translateY(-15px) rotate(-3deg); } }
+@keyframes owl-flap { 0%, 100% { transform: rotate(calc(-4deg * var(--dir, 1))); } 50% { transform: rotate(calc(34deg * var(--dir, 1))); } }
+@keyframes owl-blink { 0%, 44%, 48%, 100% { transform: scaleY(0); } 46% { transform: scaleY(1); } }
+@keyframes owl-twinkle { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.35) rotate(20deg); opacity: 0.8; } }
 
 @media (prefers-reduced-motion: reduce) {
-  .owl-btn, .owl-body, .owl-wing, .owl-lids, .owl-shadow { animation: none !important; }
+  [data-owl] { animation: none !important; opacity: 1 !important; transform: none !important; }
+  .owl-body, .owl-wing, .owl-lids, .owl-star { animation: none !important; }
 }
