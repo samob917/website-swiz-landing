@@ -106,7 +106,7 @@ export function Owl() {
       <div
         role="status"
         aria-live="polite"
-        className={`owl-bubble absolute right-[calc(100%+10px)] top-12 w-[250px] origin-right rounded-2xl rounded-tr-sm border border-yellow-500/30 bg-navy-950/95 px-4 py-3.5 text-left shadow-[0_24px_50px_-20px_rgba(0,0,0,0.8)] backdrop-blur-md transition-all duration-300 ${
+        className={`owl-bubble absolute right-[calc(100%+10px)] top-10 w-[250px] origin-right rounded-2xl rounded-tr-sm border border-yellow-500/30 bg-navy-950/95 px-4 py-3.5 text-left shadow-[0_24px_50px_-20px_rgba(0,0,0,0.8)] backdrop-blur-md transition-all duration-300 ${
           showBubble ? "translate-x-0 scale-100 opacity-100" : "pointer-events-none translate-x-2 scale-95 opacity-0"
         }`}
       >
@@ -143,95 +143,88 @@ export function Owl() {
         onBlur={() => setHover(false)}
         className="owl-btn block rounded-full"
       >
-        <svg viewBox="0 0 120 150" className="owl h-auto w-[92px]" aria-hidden>
+        <svg viewBox="0 0 120 150" className="owl h-auto w-[76px]" aria-hidden>
           <defs>
             <linearGradient id="owl-body" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0" stopColor="#40548F" />
-              <stop offset="1" stopColor="#1D2949" />
+              <stop offset="0" stopColor="#FFFBF1" />
+              <stop offset="1" stopColor="#EADCBB" />
             </linearGradient>
             <linearGradient id="owl-wing" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0" stopColor="#2A3A68" />
-              <stop offset="1" stopColor="#151E38" />
+              <stop offset="0" stopColor="#E9DAB6" />
+              <stop offset="1" stopColor="#CDB580" />
             </linearGradient>
             <linearGradient id="owl-gold" x1="0" y1="0" x2="1" y2="1">
               <stop offset="0" stopColor="#FFE9A8" />
               <stop offset="1" stopColor="#C9A24E" />
             </linearGradient>
-            <radialGradient id="owl-glow" cx="0.5" cy="0.5" r="0.5">
-              <stop offset="0" stopColor="rgba(230,200,119,0.28)" />
-              <stop offset="1" stopColor="rgba(230,200,119,0)" />
-            </radialGradient>
           </defs>
 
-          {/* Faint warm glow behind, so the owl reads on navy */}
-          <circle cx="60" cy="86" r="58" fill="url(#owl-glow)" />
-
           {/* Shadow on the "perch", shrinks while hovering */}
-          <ellipse className="owl-shadow" cx="60" cy="146" rx="24" ry="2.6" fill="rgba(0,0,0,0.4)" />
+          <ellipse className="owl-shadow" cx="60" cy="146" rx="22" ry="2.6" fill="rgba(0,0,0,0.45)" />
 
           <g className="owl-body">
             {/* Wings, behind the body */}
             <g className="owl-wing owl-wing-l">
-              <path d="M34 80 C16 84 10 106 20 126 C30 122 38 108 40 92 Z" fill="url(#owl-wing)" />
-              <path d="M22 112 C26 110 30 106 33 100 M20 120 C25 118 30 112 34 106" stroke="#D9B868" strokeOpacity="0.35" strokeWidth="1.2" fill="none" strokeLinecap="round" />
+              <path d="M33 82 C17 88 14 110 24 126 C32 120 38 106 39 92 Z" fill="url(#owl-wing)" />
+              <path d="M25 114 q4 -2 8 -9 M24 121 q5 -2 9 -10" stroke="#A88A45" strokeOpacity="0.55" strokeWidth="1.3" fill="none" strokeLinecap="round" />
             </g>
             <g className="owl-wing owl-wing-r">
-              <path d="M86 80 C104 84 110 106 100 126 C90 122 82 108 80 92 Z" fill="url(#owl-wing)" />
-              <path d="M98 112 C94 110 90 106 87 100 M100 120 C95 118 90 112 86 106" stroke="#D9B868" strokeOpacity="0.35" strokeWidth="1.2" fill="none" strokeLinecap="round" />
+              <path d="M87 82 C103 88 106 110 96 126 C88 120 82 106 81 92 Z" fill="url(#owl-wing)" />
+              <path d="M95 114 q-4 -2 -8 -9 M96 121 q-5 -2 -9 -10" stroke="#A88A45" strokeOpacity="0.55" strokeWidth="1.3" fill="none" strokeLinecap="round" />
             </g>
 
-            {/* Body */}
-            <path d="M60 44 C83 44 94 60 94 84 C94 114 80 136 60 136 C40 136 26 114 26 84 C26 60 37 44 60 44 Z" fill="url(#owl-body)" />
+            {/* Body: one soft egg shape */}
+            <path d="M60 46 C82 46 93 62 93 86 C93 115 79 136 60 136 C41 136 27 115 27 86 C27 62 38 46 60 46 Z" fill="url(#owl-body)" />
             {/* Ear tufts */}
-            <path d="M35 58 L31 42 L46 52 Z" fill="#2B3B6A" />
-            <path d="M85 58 L89 42 L74 52 Z" fill="#2B3B6A" />
+            <path d="M37 60 L33 45 L47 54 Z" fill="#E4D3AB" />
+            <path d="M83 60 L87 45 L73 54 Z" fill="#E4D3AB" />
 
-            {/* Belly */}
-            <path d="M60 92 C74 92 82 103 82 116 C82 128 72 134 60 134 C48 134 38 128 38 116 C38 103 46 92 60 92 Z" fill="#F4ECD8" />
-            <g fill="none" stroke="#C9A24E" strokeWidth="1.5" strokeLinecap="round" opacity="0.85">
-              <path d="M51 106 l3 2.5 3 -2.5" />
-              <path d="M63 106 l3 2.5 3 -2.5" />
-              <path d="M45 116 l3 2.5 3 -2.5" />
-              <path d="M57 116 l3 2.5 3 -2.5" />
-              <path d="M69 116 l3 2.5 3 -2.5" />
-              <path d="M57 125 l3 2.5 3 -2.5" />
+            {/* Snowy-owl speckles */}
+            <g fill="#B8963F" opacity="0.55">
+              <path d="M48 104 q3 2.4 6 0" stroke="#B8963F" strokeWidth="1.6" fill="none" strokeLinecap="round" />
+              <path d="M66 104 q3 2.4 6 0" stroke="#B8963F" strokeWidth="1.6" fill="none" strokeLinecap="round" />
+              <path d="M57 114 q3 2.4 6 0" stroke="#B8963F" strokeWidth="1.6" fill="none" strokeLinecap="round" />
+              <path d="M42 117 q3 2.4 6 0" stroke="#B8963F" strokeWidth="1.6" fill="none" strokeLinecap="round" />
+              <path d="M72 117 q3 2.4 6 0" stroke="#B8963F" strokeWidth="1.6" fill="none" strokeLinecap="round" />
+              <path d="M50 125 q3 2.4 6 0" stroke="#B8963F" strokeWidth="1.6" fill="none" strokeLinecap="round" />
+              <path d="M64 125 q3 2.4 6 0" stroke="#B8963F" strokeWidth="1.6" fill="none" strokeLinecap="round" />
             </g>
 
-            {/* Face mask */}
-            <path d="M60 56 C76 54 88 62 88 74 C88 86 76 90 60 86 C44 90 32 86 32 74 C32 62 44 54 60 56 Z" fill="#33467A" />
+            {/* Face disc */}
+            <path d="M60 58 C75 56 87 63 87 75 C87 86 76 90 60 86.5 C44 90 33 86 33 75 C33 63 45 56 60 58 Z" fill="#FFFDF7" />
 
             {/* Eyes */}
-            <circle cx="47" cy="73" r="11" fill="#0B1222" stroke="url(#owl-gold)" strokeWidth="1.8" />
-            <circle cx="73" cy="73" r="11" fill="#0B1222" stroke="url(#owl-gold)" strokeWidth="1.8" />
+            <circle cx="47.5" cy="74" r="10.5" fill="#0F1628" />
+            <circle cx="72.5" cy="74" r="10.5" fill="#0F1628" />
             <g ref={pupils}>
-              <circle cx="47" cy="73" r="6.2" fill="url(#owl-gold)" />
-              <circle cx="73" cy="73" r="6.2" fill="url(#owl-gold)" />
-              <circle cx="47" cy="73" r="3" fill="#0A1020" />
-              <circle cx="73" cy="73" r="3" fill="#0A1020" />
-              <circle cx="48.6" cy="71.3" r="1.3" fill="#fff" />
-              <circle cx="74.6" cy="71.3" r="1.3" fill="#fff" />
+              <circle cx="47.5" cy="74" r="6.4" fill="url(#owl-gold)" />
+              <circle cx="72.5" cy="74" r="6.4" fill="url(#owl-gold)" />
+              <circle cx="47.5" cy="74" r="3.1" fill="#0A1020" />
+              <circle cx="72.5" cy="74" r="3.1" fill="#0A1020" />
+              <circle cx="49.2" cy="72.2" r="1.4" fill="#fff" />
+              <circle cx="74.2" cy="72.2" r="1.4" fill="#fff" />
             </g>
             {/* Eyelids */}
-            <g className="owl-lids" fill="#33467A">
-              <circle cx="47" cy="73" r="12" />
-              <circle cx="73" cy="73" r="12" />
+            <g className="owl-lids" fill="#F3E8CF">
+              <circle cx="47.5" cy="74" r="11.5" />
+              <circle cx="72.5" cy="74" r="11.5" />
             </g>
 
             {/* Beak */}
-            <path d="M56.5 81 L63.5 81 L60 89 Z" fill="url(#owl-gold)" />
+            <path d="M56.8 82 L63.2 82 L60 89.5 Z" fill="#C9A24E" />
 
             {/* Feet */}
-            <g className="owl-feet" fill="#D9B868">
-              <path d="M49 134 l-3 6 h3.6 l1 -2.6 1 2.6 h3.6 l-3 -6 Z" />
-              <path d="M67 134 l-3 6 h3.6 l1 -2.6 1 2.6 h3.6 l-3 -6 Z" />
+            <g className="owl-feet" fill="#C9A24E">
+              <path d="M50 134 l-3 6 h3.6 l1 -2.6 1 2.6 h3.6 l-3 -6 Z" />
+              <path d="M66 134 l-3 6 h3.6 l1 -2.6 1 2.6 h3.6 l-3 -6 Z" />
             </g>
 
-            {/* Wizard hat */}
-            <g transform="rotate(-14 60 48)">
-              <ellipse cx="60" cy="49" rx="20" ry="3.4" fill="#0E1527" />
-              <path d="M46 49 L61 14 L74 49 Z" fill="#162042" />
-              <path d="M47.5 44 C55 42 65 42 72.5 44 L73.6 47.6 C65 45.6 55 45.6 46.4 47.6 Z" fill="url(#owl-gold)" />
-              <path className="owl-star" d="M61 9.5 l1.5 3.2 3.4 .4 -2.5 2.3 .7 3.4 -3.1 -1.7 -3.1 1.7 .7 -3.4 -2.5 -2.3 3.4 -.4 Z" fill="#FFE599" />
+            {/* Wizard hat, navy so it reads against the cream */}
+            <g transform="rotate(-14 60 50)">
+              <ellipse cx="60" cy="51" rx="19" ry="3.4" fill="#1B2647" stroke="#E6C877" strokeWidth="1.2" />
+              <path d="M46.5 51 L61 17 L73.5 51 Z" fill="#1B2647" stroke="#E6C877" strokeWidth="1.2" strokeLinejoin="round" />
+              <path d="M48 46 C55 44 65 44 72 46 L73 49.6 C65 47.6 55 47.6 47 49.6 Z" fill="url(#owl-gold)" />
+              <path className="owl-star" d="M61 12 l1.5 3.2 3.4 .4 -2.5 2.3 .7 3.4 -3.1 -1.7 -3.1 1.7 .7 -3.4 -2.5 -2.3 3.4 -.4 Z" fill="#FFE599" />
             </g>
           </g>
         </svg>
