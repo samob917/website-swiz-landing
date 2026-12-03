@@ -118,7 +118,12 @@ export default function HomePage() {
               href="/book"
               className="btn-gold group inline-flex w-full items-center justify-center gap-2 rounded-full px-7 py-3.5 text-[15px] font-semibold text-navy-950 sm:w-auto"
             >
-              Schedule a call
+              {/* Google Ads counts clicks on this button by its exact text,
+                  "Schedule a call to learn more" (a Tag Manager trigger), so the
+                  rest of that phrase is kept for screen readers and the tag. */}
+              <span>
+                Schedule a call<span className="sr-only"> to learn more</span>
+              </span>
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
             </Link>
           </div>
