@@ -135,7 +135,8 @@ export default function HomePage() {
       {/* ───────────────────────── Logos ───────────────────────── */}
       <section className="border-b border-line bg-ivory py-14 sm:py-16">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-          <p className="mb-10 text-center text-[13px] font-semibold uppercase tracking-[0.16em] text-slate-500">
+          <h2 className="section-title text-center">The First Effective GME &amp; Physician Scheduling Service</h2>
+          <p className="mb-10 mt-4 text-center text-[13px] font-semibold uppercase tracking-[0.16em] text-slate-500">
             Trusted by programs at leading medical institutions
           </p>
           <LogoCarousel />
@@ -147,9 +148,9 @@ export default function HomePage() {
         <div className="mx-auto max-w-5xl px-5 text-center sm:px-6 lg:px-8">
           <Reveal>
             <p className="eyebrow">What we build</p>
-            <h2 className="section-title mt-4">Building every schedule as an outsourced service.</h2>
-            <p className="mx-auto mt-4 max-w-xl text-[17px] leading-relaxed text-slate-600">
-              Equitable schedules built to your program&apos;s rules, delivered in the format you already use.
+            <h2 className="section-title mt-4">Building Every Schedule as a Service.</h2>
+            <p className="mx-auto mt-4 max-w-2xl text-[17px] leading-relaxed text-slate-600">
+              Equitable schedules built to your rules, delivered in the format you prefer.
             </p>
           </Reveal>
           <Reveal delay={100} className="mt-10 grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-4">
