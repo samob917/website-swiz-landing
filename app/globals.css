@@ -29,20 +29,6 @@ html {
   isolation: isolate;
 }
 
-/* Fine grid that fades out toward the edges. */
-.hero-grid {
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-  pointer-events: none;
-  background-image:
-    linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
-  background-size: 56px 56px;
-  mask-image: radial-gradient(ellipse 70% 60% at 50% 35%, black 30%, transparent 80%);
-  -webkit-mask-image: radial-gradient(ellipse 70% 60% at 50% 35%, black 30%, transparent 80%);
-}
-
 .text-gradient-gold {
   background: linear-gradient(100deg, #FFE599 0%, #E6C877 50%, #D9B868 100%);
   -webkit-background-clip: text;
@@ -138,15 +124,12 @@ html {
   width: 100%;
 }
 
-/* Background pattern: the hero glow plus a faint grid. */
+/* Same navy gradient as .hero-background; kept so existing pages need no change. */
 .medical-pattern {
   background-image:
     radial-gradient(70% 80% at 100% 0%, rgba(83, 85, 120, 0.55), transparent 65%),
     radial-gradient(60% 70% at 85% 20%, rgba(39, 46, 77, 0.9), transparent 70%),
-    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
     linear-gradient(160deg, #111826 0%, #161d2e 45%, #1f263e 100%);
-  background-size: auto, auto, 56px 56px, 56px 56px, auto;
 }
 
 /* Blue gradient only, no lines */

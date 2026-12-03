@@ -109,7 +109,6 @@ export default function HomePage() {
     <>
       {/* ───────────────────────── Hero ───────────────────────── */}
       <section className="hero-background relative flex min-h-[88vh] items-center overflow-hidden pt-32 pb-24 sm:min-h-[92vh] sm:pt-40 sm:pb-32">
-        <div aria-hidden className="hero-grid" />
         <div aria-hidden className="pointer-events-none absolute left-1/2 top-[38%] h-[28rem] w-[56rem] max-w-[140vw] -translate-x-1/2 -translate-y-1/2 rounded-full bg-yellow-500/10 blur-[110px]" />
         <div className="relative z-10 mx-auto max-w-4xl px-5 text-center sm:px-6 lg:px-8">
           <a
@@ -232,7 +231,6 @@ export default function HomePage() {
 
       {/* ───────────────────────── Results ───────────────────────── */}
       <section className="hero-background relative overflow-hidden py-20 sm:py-24">
-        <div aria-hidden className="hero-grid opacity-60" />
         <div className="relative z-10 mx-auto max-w-6xl px-5 sm:px-6 lg:px-8">
           <div className="grid grid-cols-2 gap-y-12 lg:grid-cols-4">
             {stats.map((s, i) => (
