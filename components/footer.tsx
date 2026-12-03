@@ -32,7 +32,7 @@ export function Footer() {
         <div className="grid gap-12 md:grid-cols-[1.4fr_1fr_1fr]">
           <div>
             <Link href="/" className="group inline-flex items-center gap-2.5">
-              <Image src="/emblem.png" alt="Scheduling Wizard" width={171} height={356} className="h-9 w-auto transition-transform duration-300 group-hover:scale-105" />
+              <Image src="/emblem.png" alt="Scheduling Wizard" width={171} height={356} className="h-9 w-auto -translate-y-[4px] transition-transform duration-300 group-hover:-translate-y-[4px] group-hover:scale-105" />
               <span className="text-sm font-semibold tracking-[0.08em]">SCHEDULING <span className="text-yellow-500">WIZARD</span></span>
             </Link>
             <p className="mt-4 max-w-xs text-[15px] leading-relaxed text-white/70">
