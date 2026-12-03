@@ -68,9 +68,8 @@ const specialties = [
   { name: "Urology" },
   { name: "Neurocritical Care" },
   { name: "Pediatrics" },
-  { name: "Fellowships", slug: "fellowship-scheduling-software" },
-  { name: "Attending groups", slug: "attending-physician-scheduling-software" },
-  { name: "Private practices", slug: "private-practice-physician-scheduling" },
+  { name: "Orthopedic Surgery" },
+  { name: "Radiology" },
 ]
 
 // White versions of a few client logos for the first screen. Only current,

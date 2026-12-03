@@ -35,7 +35,9 @@ export function CountUp({ value }: { value: string }) {
   return (
     <span ref={ref} className="tabular-nums">
       {shown}
-      <span className="text-yellow-500">{suffix}</span>
+      {/* A "%" reads as part of the number, so it stays white; "+" and "s" are gold. */}
+      {suffix.startsWith("%") && <span>%</span>}
+      <span className="text-yellow-500">{suffix.replace(/^%/, "")}</span>
     </span>
   )
 }
