@@ -18,6 +18,7 @@ const logosRow2 = [
   { src: "/logos/texas-tech.png", alt: "Texas Tech", width: 100, height: 120 },
   { src: "/logos/yale.jpg", alt: "Yale", width: 160, height: 80 },
   { src: "/logos/texoma-medical.png", alt: "Texoma Medical Center", width: 160, height: 60 },
+  { src: "/logos/university-of-iowa.png", alt: "University of Iowa", width: 110, height: 110 },
 ]
 
 export default function LogoCarousel() {
