@@ -55,6 +55,9 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
         />
+        {/* The booking calendar comes from Calendly; connect early so it opens fast. */}
+        <link rel="preconnect" href="https://assets.calendly.com" crossOrigin="anonymous" />
+        <link rel="preconnect" href="https://calendly.com" />
         </head>
       <body className={`${inter.className} min-h-screen flex flex-col`}>
         <Navigation />
