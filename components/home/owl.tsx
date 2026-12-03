@@ -74,7 +74,47 @@ export function Owl() {
         g.setAttribute("transform", `translate(${((dx / d) * 3.4).toFixed(2)} ${((dy / d) * 3.4).toFixed(2)})`)
       }
     }
-    return () => btn.classList.remove("owl-cue")
+    // A trail of gold sparkles drifts from the owl down to the button.
+    let timer = 0
+    if (cue && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      const shoot = () => {
+        const el = wrap.current
+        if (!el) return
+        const bubbleEl = el.querySelector(".owl-bubble") as HTMLElement | null
+        const a = (bubbleEl ?? el).getBoundingClientRect()
+        const b = btn.getBoundingClientRect()
+        const x0 = a.left + 18
+        const y0 = a.bottom - 6
+        const x1 = b.right - 14
+        const y1 = b.top + b.height * 0.35
+        const cx = (x0 + x1) / 2
+        const cy = Math.max(y0, y1) + 30
+        for (let i = 0; i < 8; i++) {
+          const sp = document.createElement("span")
+          sp.className = "owl-spark"
+          document.body.appendChild(sp)
+          const jitter = (Math.random() - 0.5) * 24
+          const frames: Keyframe[] = []
+          for (let k = 0; k <= 10; k++) {
+            const t = k / 10
+            const x = (1 - t) * (1 - t) * x0 + 2 * (1 - t) * t * cx + t * t * x1
+            const y = (1 - t) * (1 - t) * y0 + 2 * (1 - t) * t * (cy + jitter) + t * t * y1
+            const o = t < 0.15 ? t / 0.15 : t > 0.8 ? (1 - t) / 0.2 : 1
+            frames.push({ transform: `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px) scale(${(0.5 + 0.7 * Math.sin(Math.PI * t)).toFixed(2)}) rotate(${(t * 180).toFixed(0)}deg)`, opacity: o })
+          }
+          const anim = sp.animate(frames, { duration: 1100, delay: i * 80, easing: "cubic-bezier(0.4, 0, 0.3, 1)", fill: "both" })
+          anim.onfinish = () => sp.remove()
+          anim.oncancel = () => sp.remove()
+        }
+      }
+      shoot()
+      timer = window.setInterval(shoot, 1700)
+    }
+
+    return () => {
+      btn.classList.remove("owl-cue")
+      window.clearInterval(timer)
+    }
   }, [cue])
 
   // Eyes follow the cursor.
@@ -139,11 +179,6 @@ export function Owl() {
             <p className="mt-1.5 min-h-[3.9em] text-[14px] leading-snug text-white">
               {tell}
               {sign && <span className="mt-1.5 block italic text-white/60">{sign}</span>}
-            </p>
-            <p
-              className={`mt-3 text-[13px] font-semibold text-yellow-400 transition-opacity duration-500 ${done ? "opacity-100" : "opacity-0"}`}
-            >
-              That gold button. Go on.
             </p>
           </>
         ) : (

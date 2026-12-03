@@ -597,3 +597,18 @@ a:focus-visible, button:focus-visible { outline: 2px solid #D9B868; outline-offs
 @media (prefers-reduced-motion: reduce) {
   .btn-gold.owl-cue { animation: none; box-shadow: 0 0 0 1px #FFE599, 0 0 0 4px rgba(230, 200, 119, 0.35); }
 }
+
+/* Sparkles the owl sends toward the button. */
+.owl-spark {
+  position: fixed;
+  left: -7px;
+  top: -7px;
+  z-index: 60;
+  width: 14px;
+  height: 14px;
+  pointer-events: none;
+  background: radial-gradient(circle, #FFF6D6 0%, #E6C877 45%, rgba(230, 200, 119, 0) 70%);
+  clip-path: polygon(50% 0%, 61% 39%, 100% 50%, 61% 61%, 50% 100%, 39% 61%, 0% 50%, 39% 39%);
+  filter: drop-shadow(0 0 4px rgba(230, 200, 119, 0.9));
+  opacity: 0;
+}
