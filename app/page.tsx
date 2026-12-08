@@ -75,7 +75,7 @@ const heroLogos = [
   { src: "/logos/ut-southwestern.png", alt: "UT Southwestern Medical Center", w: 145, h: 50 },
   { src: "/logos/mass-general-brigham.png", alt: "Mass General Brigham", w: 88, h: 44 },
   { src: "/logos/usc-la-general.png", alt: "USC LA General Medical Center", w: 195, h: 40 },
-  { src: "/logos/hca-healthcare.png", alt: "HCA Healthcare", w: 86, h: 40 },
+  { src: "/logos/ucla-health-white.png", alt: "UCLA Health", w: 140, h: 31 },
   { src: "/logos/yale-medicine.png", alt: "Yale Medicine", w: 163, h: 26 },
 ]
 

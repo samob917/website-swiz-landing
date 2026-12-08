@@ -11,7 +11,7 @@ const logosRow1: Logo[] = [
   { src: "/logos/boston-childrens.png", alt: "Boston Children's Hospital", width: 180, height: 100 },
   { src: "/logos/uw-medicine.png", alt: "UW Medicine", width: 160, height: 110 },
   { src: "/logos/ut-southwestern.png", alt: "UT Southwestern Medical Center", width: 180, height: 70 },
-  { src: "/logos/hca-healthcare.png", alt: "HCA Healthcare", width: 160, height: 80 },
+  { src: "/logos/ucf-health.png", alt: "UCF Health", width: 166, height: 80, size: "max-h-8 sm:max-h-10" },
   { src: "/logos/mass-general-brigham.png", alt: "Mass General Brigham", width: 160, height: 80 },
   { src: "/logos/ucla-health.png", alt: "UCLA Health", width: 189, height: 42, size: "max-h-7 sm:max-h-10" },
 ]
