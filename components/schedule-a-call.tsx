@@ -24,6 +24,8 @@ export function ScheduleACall() {
   if (pathname === BOOK_URL) return null
   // The contact page already offers email, phone and booking side by side.
   if (pathname === "/contact") return null
+  // The savings quiz ends in its own "Schedule a call".
+  if (pathname === "/savings") return null
 
   return (
     <section className="hero-background relative overflow-hidden border-t border-yellow-500/20">
