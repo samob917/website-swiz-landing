@@ -1,8 +1,7 @@
 import type { Metadata } from "next"
 import Link from "next/link"
-import { Check } from "lucide-react"
+import { Check, ChevronDown } from "lucide-react"
 
-import { RunDown } from "@/components/run-down"
 import { CalendarSkeleton } from "@/components/calendar-skeleton"
 
 // Every "Schedule a call" button on the site points here rather than straight
@@ -25,7 +24,6 @@ export const metadata: Metadata = {
 export default function BookPage() {
   return (
     <>
-      <RunDown to="calendar" offset={88} />
       <section className="hero-background pt-28 pb-10 sm:pt-32 sm:pb-12">
         <div className="relative z-10 mx-auto max-w-3xl px-5 text-center sm:px-6 lg:px-8">
           <h1 className="text-[2.1rem] font-semibold tracking-[-0.035em] text-white sm:text-5xl">
@@ -34,6 +32,18 @@ export default function BookPage() {
           <p className="mx-auto mt-3 max-w-lg text-[17px] leading-relaxed text-white/80">
             Pick a time that suits you. Tell us how your schedules work and we will build them for you.
           </p>
+          <ul className="mx-auto mt-7 inline-flex flex-col gap-3 text-left text-[16px] leading-snug text-white/90 sm:text-[17px]">
+            {[
+              "About half the price of the big vendors",
+              "Call, clinic and block schedules built to your rules",
+              "Trusted by Yale, Mass General, LA and 35+ departments",
+            ].map((t) => (
+              <li key={t} className="flex items-start gap-3">
+                <Check className="mt-0.5 h-5 w-5 shrink-0 text-yellow-400" strokeWidth={3} />
+                <span>{t}</span>
+              </li>
+            ))}
+          </ul>
           <ul className="mt-6 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm text-white/75">
             {["30 minutes", "Video call"].map((t) => (
               <li key={t} className="inline-flex items-center gap-2">
@@ -42,12 +52,19 @@ export default function BookPage() {
               </li>
             ))}
           </ul>
+          <a
+            href="#calendar"
+            className="group mt-7 inline-flex flex-col items-center gap-1 text-sm font-medium text-yellow-400 transition-colors hover:text-yellow-300"
+          >
+            Pick a time below
+            <ChevronDown className="h-5 w-5 motion-safe:animate-bounce" strokeWidth={2.5} />
+          </a>
         </div>
       </section>
 
       <section className="bg-ivory pb-16 pt-6 sm:pb-20 sm:pt-10">
         <div className="mx-auto max-w-5xl px-2 sm:px-6 lg:px-8">
-          <div id="calendar" className="overflow-hidden rounded-2xl border border-line bg-white shadow-[0_30px_70px_-40px_rgba(15,22,40,0.35)]">
+          <div id="calendar" className="scroll-mt-24 overflow-hidden rounded-2xl border border-line bg-white shadow-[0_30px_70px_-40px_rgba(15,22,40,0.35)]">
             {/* The calendar itself is laid over this slot by <CalendlyHost /> in the
                 root layout, already loaded, so it appears instantly. */}
             <div id="calendar-slot" data-ready="false" className="relative h-[832px] sm:h-[880px]">
