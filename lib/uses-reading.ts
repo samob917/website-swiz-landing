@@ -3,15 +3,15 @@
 // the use-case pages are where it converts. Before this, the equity flowed one way.
 export const USES_READING: Record<string, string[]> = {
   "acgme-compliant-scheduling-software": ["acgme-compliant-schedule-tips", "acgme-residency-scheduling", "best-scheduling-tools-acgme", "compare-acgme-scheduling-tools"],
-  "acgme-duty-hour-rules": ["acgme-duty-hour-compliance", "acgme-duty-hours-call-rules", "best-tools-residency-scheduling", "specialty-hour-rules-acgme"],
+  "acgme-duty-hour-rules": ["acgme-duty-hour-compliance", "acgme-duty-hours-call-rules", "best-tools-residency-scheduling"],
   "acgme-duty-hour-violations": ["acgme-duty-hour-violations"],
   "amion-alternative": ["amion-vs-qgenda-vs-scheduling-wizard", "compare-acgme-call-scheduling-tools"],
-  "attending-physician-scheduling-software": ["best-physician-scheduling-tools-2023"],
+  "attending-physician-scheduling-software": ["attending-physician-scheduling-tools-compared"],
   "automated-physician-scheduling": ["best-scheduling-tools-residency"],
   "block-schedule-software": ["residency-block-schedule-tools"],
   "chief-resident-scheduling": ["chief-resident-scheduling-guide"],
   "doctor-scheduling-software": ["best-doctor-scheduling-software"],
-  "emergency-medicine-scheduling-software": ["acgme-duty-hour-violations", "best-on-call-scheduling-software", "specialty-hour-rules-acgme"],
+  "emergency-medicine-scheduling-software": ["acgme-duty-hour-violations", "best-on-call-scheduling-software", "acgme-duty-hour-compliance"],
   "fellowship-scheduling-software": ["acgme-fellowship-scheduling", "best-gme-scheduling-tools", "cardiology-fellowship-scheduling", "compare-cardiology-scheduling-tools"],
   "gme-scheduling-software": ["residency-scheduling-tools-review"],
   "healthcare-staff-scheduling-software": ["healthcare-staff-scheduling-tools"],
@@ -27,6 +27,6 @@ export const USES_READING: Record<string, string[]> = {
   "residency-call-scheduling-software": ["best-residency-scheduling-tools", "building-acgme-call-schedules", "residency-call-scheduling-software"],
   "residency-management-software": ["best-gme-residency-tools"],
   "residency-schedule-mid-year-changes": ["unplanned-residency-schedule-changes"],
-  "residency-scheduling-software": ["acgme-family-medicine-scheduling-rules", "anesthesiology-residency-scheduling-tools", "best-residency-scheduling-tools-2026", "family-medicine-residency-scheduling-tools"],
+  "residency-scheduling-software": ["acgme-family-medicine-scheduling-rules", "anesthesiology-residency-scheduling-tools", "residency-clinic-scheduling-software", "family-medicine-residency-scheduling-tools"],
   "surgery-residency-scheduling": ["acgme-surgery-residency-scheduling", "residency-scheduling-tools-comparison"],
 }
