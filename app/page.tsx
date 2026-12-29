@@ -47,30 +47,31 @@ const testimonialLogos = [
 
 const scheduleTypes = ["Block", "Daily Call", "Clinic"]
 
-const steps = [
+// Real programs we build for, from the smallest to the largest, so a
+// visitor sees their own size somewhere on the range.
+const scale = [
   {
-    title: "Send us your rules",
-    body: "Rotation requirements, call rules, the ACGME requirements that apply to you, vacation and clinic requests. Written down, or still in last year's chief's head.",
+    figure: "4",
+    unit: "fellows",
+    body: "A small fellowship's block, clinic and call schedules, built together so they never clash.",
+    href: "/uses/fellowship-scheduling-software",
   },
   {
-    title: "We build every schedule",
-    body: "Our team builds your block, call and clinic schedules so they fit each other and your rules, with nights, weekends and holidays shared fairly.",
+    figure: "60",
+    unit: "physicians",
+    body: "A physician group's call and clinic coverage across multiple sites, shared fairly.",
+    href: "/uses/attending-physician-scheduling-software",
   },
   {
-    title: "You review and approve",
-    body: "The finished schedule arrives in Excel, Google Sheets or a live view we build for you. Want something changed? Tell us and we send a new version.",
+    figure: "350+",
+    unit: "residents & rotators",
+    body: "A full residency block schedule, with every rotator from other departments placed in it.",
+    href: "/uses/residency-scheduling-software",
   },
-]
-
-const audiences = [
-  { role: "Chief residents & chief fellows", body: "Lead your residents, not a spreadsheet. Hand us the build and keep the final say.", href: "/uses/chief-resident-scheduling" },
-  { role: "Program directors", body: "Fair, consistent schedules every year, with the rules written down when chiefs rotate out.", href: "/uses/gme-scheduling-software" },
-  { role: "Program coordinators", body: "Fewer fire drills. When leave or a rotation change hits mid-year, we rebuild around it.", href: "/uses/residency-schedule-mid-year-changes" },
-  { role: "Provider groups & practices", body: "Attending call and clinic coverage shared fairly, built to your group's rules.", href: "/uses/attending-physician-scheduling-software" },
 ]
 
 const faqs = [
-  { q: "Do we need to learn new software?", a: "No. You send us your rules and requests, and we send back the finished schedule in Excel, Google Sheets or a live view we build for you. If you already publish schedules in a tool like Amion or QGenda, you can keep doing that." },
+  { q: "Is Scheduling Wizard software?", a: "No, we are a team. You send us your rules and requests, and we send back the finished schedule in Excel, Google Sheets or a live view we build for you. If you already publish schedules in a tool like Amion or QGenda, you can keep doing that." },
   { q: "Which schedules do you build?", a: "Block, call and clinic schedules, plus others such as attending and holiday schedules, for residencies, fellowships, attending groups and private practices." },
   { q: "How do you handle the ACGME rules?", a: "We build the ACGME requirements that apply to your program into the schedule from the start, alongside your program's own rules, and you review everything before it goes live." },
   { q: "What happens when something changes mid-year?", a: "Tell us. Leave, swaps, a new rotation or a change in coverage: we rebuild the schedule around it and send you the new version." },
@@ -153,7 +154,7 @@ export default function HomePage() {
           </h1>
 
           <p className="fade-up mt-6 text-xl font-medium tracking-[-0.01em] text-white sm:text-2xl" style={{ animationDelay: "140ms" }}>
-            Stop building schedules. <span className="text-yellow-400">Just review them.</span>
+            From 4 fellows to 350+ residents. <span className="text-yellow-400">No complexity ceiling.</span>
           </p>
 
           <p className="fade-up mx-auto mt-4 max-w-[38rem] text-[17px] leading-relaxed text-white/75 sm:text-lg" style={{ animationDelay: "200ms" }}>
@@ -191,30 +192,6 @@ export default function HomePage() {
             Trusted by programs at leading medical institutions
           </p>
           <LogoCarousel />
-        </div>
-      </section>
-
-      {/* ───────────────────────── How it works ───────────────────────── */}
-      <section className="border-b border-line bg-white py-20 sm:py-24">
-        <div className="mx-auto max-w-6xl px-5 sm:px-6 lg:px-8">
-          <Reveal className="mx-auto max-w-2xl text-center">
-            <p className="eyebrow">How it works</p>
-            <h2 className="section-title mt-4">You review. We build.</h2>
-            <p className="mx-auto mt-4 max-w-xl text-[17px] leading-relaxed text-slate-600">
-              Three steps, and only the first and last are yours.
-            </p>
-          </Reveal>
-          <ol className="mt-14 grid gap-5 md:grid-cols-3">
-            {steps.map((st, i) => (
-              <Reveal key={st.title} delay={i * 100} className="h-full">
-                <li className="h-full list-none rounded-2xl border border-line bg-ivory p-7">
-                  <span className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-navy-950 text-sm font-semibold text-yellow-400">{i + 1}</span>
-                  <h3 className="mt-5 text-lg font-semibold tracking-tight text-navy-950">{st.title}</h3>
-                  <p className="mt-2 text-[15px] leading-relaxed text-slate-600">{st.body}</p>
-                </li>
-              </Reveal>
-            ))}
-          </ol>
         </div>
       </section>
 
@@ -267,21 +244,27 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ───────────────────────── Who it's for ───────────────────────── */}
+      {/* ───────────────────────── No complexity ceiling ───────────────────────── */}
       <section className="border-b border-line bg-white py-20 sm:py-24">
         <div className="mx-auto max-w-6xl px-5 sm:px-6 lg:px-8">
           <Reveal className="mx-auto max-w-2xl text-center">
-            <p className="eyebrow">Who it&apos;s for</p>
-            <h2 className="section-title mt-4">Built for whoever owns the schedule.</h2>
+            <p className="eyebrow">Any size, any rules</p>
+            <h2 className="section-title mt-4">No complexity ceiling.</h2>
+            <p className="mx-auto mt-4 max-w-xl text-[17px] leading-relaxed text-slate-600">
+              The smallest fellowship and the largest residency get the same thing: a finished schedule, built to every one of their rules.
+            </p>
           </Reveal>
-          <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {audiences.map((a, i) => (
-              <Reveal key={a.role} delay={i * 80} className="h-full">
-                <Link href={a.href} className="card-link group flex h-full flex-col rounded-2xl border border-line bg-ivory p-6">
-                  <h3 className="text-[17px] font-semibold tracking-tight text-navy-950">{a.role}</h3>
-                  <p className="mt-2 flex-1 text-[15px] leading-relaxed text-slate-600">{a.body}</p>
-                  <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-navy-950 transition-colors group-hover:text-yellow-700">
-                    <span className="u-draw">Learn more</span>
+          <div className="mt-12 grid gap-5 md:grid-cols-3">
+            {scale.map((x, i) => (
+              <Reveal key={x.unit} delay={i * 90} className="h-full">
+                <Link href={x.href} className="card-link group flex h-full flex-col rounded-2xl border border-line bg-ivory p-7">
+                  <p className="flex items-baseline gap-2.5">
+                    <span className="text-5xl font-semibold tracking-[-0.04em] text-navy-950">{x.figure}</span>
+                    <span className="text-[15px] font-semibold uppercase tracking-[0.12em] text-yellow-700">{x.unit}</span>
+                  </p>
+                  <p className="mt-4 flex-1 text-[15px] leading-relaxed text-slate-600">{x.body}</p>
+                  <span className="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-navy-950 transition-colors group-hover:text-yellow-700">
+                    <span className="u-draw">See how</span>
                     <ArrowRight className="h-4 w-4 text-yellow-600 transition-transform group-hover:translate-x-1" />
                   </span>
                 </Link>
