@@ -52,21 +52,21 @@ const scheduleTypes = ["Block", "Daily Call", "Clinic"]
 const scale = [
   {
     figure: "4",
-    unit: "fellows",
-    body: "A small fellowship's block, clinic and call schedules, built together so they never clash.",
-    href: "/uses/fellowship-scheduling-software",
+    unit: "residents",
+    body: "A small residency's block, clinic and call schedules, built together so they never clash.",
+    href: "/uses/residency-scheduling-software",
   },
   {
     figure: "60",
     unit: "physicians",
-    body: "A physician group's call and clinic coverage across multiple sites, shared fairly.",
-    href: "/uses/attending-physician-scheduling-software",
+    body: "A physician practice's call and clinic coverage across multiple sites, shared fairly.",
+    href: "/uses/private-practice-physician-scheduling",
   },
   {
     figure: "350+",
     unit: "residents & rotators",
     body: "A full residency block schedule, with every rotator from other departments placed in it.",
-    href: "/uses/residency-scheduling-software",
+    href: "/uses/internal-medicine-residency-scheduling",
   },
 ]
 
@@ -251,7 +251,7 @@ export default function HomePage() {
             <p className="eyebrow">Any size, any rules</p>
             <h2 className="section-title mt-4">No complexity ceiling.</h2>
             <p className="mx-auto mt-4 max-w-xl text-[17px] leading-relaxed text-slate-600">
-              The smallest fellowship and the largest residency get the same thing: a finished schedule, built to every one of their rules.
+              The smallest program and the largest residency get the same thing: a finished schedule, built to every one of their rules.
             </p>
           </Reveal>
           <div className="mt-12 grid gap-5 md:grid-cols-3">
