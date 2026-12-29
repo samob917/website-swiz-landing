@@ -41,15 +41,19 @@ const nextConfig = {
             // best-physician-scheduling-tools: same title, same description, 98%
             // the same body. Two URLs were competing for one query, so the copy
             // is held back and its traffic goes to the one we kept.
-            { source: "/blog/best-physician-scheduling-tools-2026", destination: "/blog/best-physician-scheduling-tools", permanent: true },
+            { source: "/blog/best-physician-scheduling-tools-2026", destination: "/blog/compare-physician-scheduling-tools", permanent: true },
             // The post that listed "checker tools" is gone; see below.
             { source: "/blog/acgme-compliance-tools", destination: "/blog/acgme-duty-hour-compliance", permanent: true },
             // Two slugs carried a year ("-2023", "-2026") that the posts no longer
             // reflect; a dated URL reads as stale in search results.
-            { source: "/blog/best-physician-scheduling-tools-2023", destination: "/blog/attending-physician-scheduling-tools-compared", permanent: true },
-            { source: "/blog/best-residency-scheduling-tools-2026", destination: "/blog/residency-clinic-scheduling-software", permanent: true },
+            { source: "/blog/best-physician-scheduling-tools-2023", destination: "/blog/compare-physician-scheduling-tools", permanent: true },
+            { source: "/blog/best-residency-scheduling-tools-2026", destination: "/blog/residency-scheduling-tools-review", permanent: true },
             // The specialty quick reference overlapped the six-rules post and is held back.
             { source: "/blog/specialty-hour-rules-acgme", destination: "/blog/acgme-duty-hour-compliance", permanent: true },
+            // Held back in the Dec 2026 review: each repeated another list.
+            { source: "/blog/best-doctor-scheduling-software", destination: "/blog/residency-scheduling-tools-review", permanent: true },
+            { source: "/blog/healthcare-staff-scheduling-tools", destination: "/blog/compare-physician-scheduling-tools", permanent: true },
+            { source: "/blog/best-software-hospital-scheduling", destination: "/blog/compare-physician-scheduling-tools", permanent: true },
           ]
         : [
             // Blog hidden: every blog URL lands on the homepage, as before.
