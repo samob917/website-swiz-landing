@@ -154,11 +154,11 @@ export default function HomePage() {
           </h1>
 
           <p className="fade-up mt-6 text-xl font-medium tracking-[-0.01em] text-white sm:text-2xl" style={{ animationDelay: "140ms" }}>
-            From 4 fellows to 350+ residents. <span className="text-yellow-400">No complexity ceiling.</span>
+            Send us your rules. <span className="text-yellow-400">Just review the schedule we send back.</span>
           </p>
 
           <p className="fade-up mx-auto mt-4 max-w-[38rem] text-[17px] leading-relaxed text-white/75 sm:text-lg" style={{ animationDelay: "200ms" }}>
-            Send us your rules and requests. Our team builds your <span className="text-white">call, clinic and block schedules</span> and sends them back finished, saving GME programs and provider groups hundreds of hours a year.
+            Our team builds your <span className="text-white">call, clinic and block schedules</span> to every rule and request, saving GME programs and provider groups hundreds of hours a year.
           </p>
 
           <div className="fade-up mt-9 flex w-full flex-col items-center justify-center gap-3 sm:w-auto sm:flex-row" style={{ animationDelay: "260ms" }}>
