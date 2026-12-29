@@ -5,7 +5,7 @@
   "blogLaunchDate": null,
   "globalSeo": {
     "titleTemplate": "%s | Scheduling Wizard",
-    "defaultDescription": "Custom scheduling automation for medical residencies and fellowships. Save hundreds of hours with automated Block, Clinic, and Call schedules.",
+    "defaultDescription": "A team that builds block, clinic and call schedules for residencies, fellowships and physician groups. Send us your rules, get back the finished schedule.",
     "ogImage": "/logo.png",
     "jsonLd": []
   },

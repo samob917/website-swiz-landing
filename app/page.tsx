@@ -47,6 +47,43 @@ const testimonialLogos = [
 
 const scheduleTypes = ["Block", "Daily Call", "Clinic"]
 
+const steps = [
+  {
+    title: "Send us your rules",
+    body: "Rotation requirements, call rules, the ACGME requirements that apply to you, vacation and clinic requests. Written down, or still in last year's chief's head.",
+  },
+  {
+    title: "We build every schedule",
+    body: "Our team builds your block, call and clinic schedules so they fit each other and your rules, with nights, weekends and holidays shared fairly.",
+  },
+  {
+    title: "You review and approve",
+    body: "The finished schedule arrives in Excel, Google Sheets or a live view we build for you. Want something changed? Tell us and we send a new version.",
+  },
+]
+
+const audiences = [
+  { role: "Chief residents & chief fellows", body: "Lead your residents, not a spreadsheet. Hand us the build and keep the final say.", href: "/uses/chief-resident-scheduling" },
+  { role: "Program directors", body: "Fair, consistent schedules every year, with the rules written down when chiefs rotate out.", href: "/uses/gme-scheduling-software" },
+  { role: "Program coordinators", body: "Fewer fire drills. When leave or a rotation change hits mid-year, we rebuild around it.", href: "/uses/residency-schedule-mid-year-changes" },
+  { role: "Provider groups & practices", body: "Attending call and clinic coverage shared fairly, built to your group's rules.", href: "/uses/attending-physician-scheduling-software" },
+]
+
+const faqs = [
+  { q: "Do we need to learn new software?", a: "No. You send us your rules and requests, and we send back the finished schedule in Excel, Google Sheets or a live view we build for you. If you already publish schedules in a tool like Amion or QGenda, you can keep doing that." },
+  { q: "Which schedules do you build?", a: "Block, call and clinic schedules, plus others such as attending and holiday schedules, for residencies, fellowships, attending groups and private practices." },
+  { q: "How do you handle the ACGME rules?", a: "We build the ACGME requirements that apply to your program into the schedule from the start, alongside your program's own rules, and you review everything before it goes live." },
+  { q: "What happens when something changes mid-year?", a: "Tell us. Leave, swaps, a new rotation or a change in coverage: we rebuild the schedule around it and send you the new version." },
+  { q: "Which specialties do you work with?", a: "Any specialty. We serve 35+ departments across 20+ hospitals and practices, including internal medicine, emergency medicine, surgery, neurology, psychiatry, urology and pediatrics." },
+  { q: "How do we get started?", a: "Book a 30-minute call and tell us how your schedules work today. We take it from there." },
+]
+
+const faqJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+}
+
 const stats = [
   { value: "100s", label: "of hours saved for programs each year" },
   { value: "95%+", label: "less time spent on scheduling" },
@@ -104,15 +141,26 @@ export default function HomePage() {
             Backed by Y Combinator
           </a>
 
-          <h1 className="mt-8 text-[2.4rem] font-semibold leading-[1.02] tracking-[-0.04em] text-white sm:text-6xl lg:whitespace-nowrap lg:text-[4.75rem]" style={{ animationDelay: "80ms" }}>
-            <span className="word-rise" style={{ animationDelay: "60ms" }}>Never</span>{" "}<span className="word-rise" style={{ animationDelay: "180ms" }}>Schedule</span>{" "}<TypedAgain />
+          {/* The small line is part of the H1 so the page's main heading says
+              what we do in the words people search for. */}
+          <h1 className="mt-7">
+            <span className="fade-up block text-[12px] font-semibold uppercase tracking-[0.2em] text-yellow-400/90 sm:text-[13px]" style={{ animationDelay: "40ms" }}>
+              Residency &amp; physician scheduling, done for you
+            </span>
+            <span className="mt-4 block text-[2.4rem] font-semibold leading-[1.02] tracking-[-0.04em] text-white sm:text-6xl lg:whitespace-nowrap lg:text-[4.75rem]">
+              <span className="word-rise" style={{ animationDelay: "60ms" }}>Never</span>{" "}<span className="word-rise" style={{ animationDelay: "180ms" }}>Schedule</span>{" "}<TypedAgain />
+            </span>
           </h1>
 
-          <p className="fade-up mx-auto mt-7 max-w-[38rem] text-lg leading-relaxed text-white/80 sm:text-xl" style={{ animationDelay: "160ms" }}>
-            We build your <span className="text-white">call, clinic and block schedules</span> for you. GME programs and provider groups send us their rules and get back a finished schedule, saving hundreds of hours a year.
+          <p className="fade-up mt-6 text-xl font-medium tracking-[-0.01em] text-white sm:text-2xl" style={{ animationDelay: "140ms" }}>
+            Stop building schedules. <span className="text-yellow-400">Just review them.</span>
           </p>
 
-          <div className="fade-up mt-10 flex w-full flex-col items-center justify-center gap-3 sm:w-auto sm:flex-row" style={{ animationDelay: "240ms" }}>
+          <p className="fade-up mx-auto mt-4 max-w-[38rem] text-[17px] leading-relaxed text-white/75 sm:text-lg" style={{ animationDelay: "200ms" }}>
+            Send us your rules and requests. Our team builds your <span className="text-white">call, clinic and block schedules</span> and sends them back finished, saving GME programs and provider groups hundreds of hours a year.
+          </p>
+
+          <div className="fade-up mt-9 flex w-full flex-col items-center justify-center gap-3 sm:w-auto sm:flex-row" style={{ animationDelay: "260ms" }}>
             <Link
               id="hero-cta"
               href="/book"
@@ -143,6 +191,30 @@ export default function HomePage() {
             Trusted by programs at leading medical institutions
           </p>
           <LogoCarousel />
+        </div>
+      </section>
+
+      {/* ───────────────────────── How it works ───────────────────────── */}
+      <section className="border-b border-line bg-white py-20 sm:py-24">
+        <div className="mx-auto max-w-6xl px-5 sm:px-6 lg:px-8">
+          <Reveal className="mx-auto max-w-2xl text-center">
+            <p className="eyebrow">How it works</p>
+            <h2 className="section-title mt-4">You review. We build.</h2>
+            <p className="mx-auto mt-4 max-w-xl text-[17px] leading-relaxed text-slate-600">
+              Three steps, and only the first and last are yours.
+            </p>
+          </Reveal>
+          <ol className="mt-14 grid gap-5 md:grid-cols-3">
+            {steps.map((st, i) => (
+              <Reveal key={st.title} delay={i * 100} className="h-full">
+                <li className="h-full list-none rounded-2xl border border-line bg-ivory p-7">
+                  <span className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-navy-950 text-sm font-semibold text-yellow-400">{i + 1}</span>
+                  <h3 className="mt-5 text-lg font-semibold tracking-tight text-navy-950">{st.title}</h3>
+                  <p className="mt-2 text-[15px] leading-relaxed text-slate-600">{st.body}</p>
+                </li>
+              </Reveal>
+            ))}
+          </ol>
         </div>
       </section>
 
@@ -189,6 +261,30 @@ export default function HomePage() {
                   <CountUp value={st.value} />
                 </p>
                 <p className="mx-auto mt-2 max-w-[13rem] text-[15px] leading-snug text-white/75">{st.label}</p>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ───────────────────────── Who it's for ───────────────────────── */}
+      <section className="border-b border-line bg-white py-20 sm:py-24">
+        <div className="mx-auto max-w-6xl px-5 sm:px-6 lg:px-8">
+          <Reveal className="mx-auto max-w-2xl text-center">
+            <p className="eyebrow">Who it&apos;s for</p>
+            <h2 className="section-title mt-4">Built for whoever owns the schedule.</h2>
+          </Reveal>
+          <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            {audiences.map((a, i) => (
+              <Reveal key={a.role} delay={i * 80} className="h-full">
+                <Link href={a.href} className="card-link group flex h-full flex-col rounded-2xl border border-line bg-ivory p-6">
+                  <h3 className="text-[17px] font-semibold tracking-tight text-navy-950">{a.role}</h3>
+                  <p className="mt-2 flex-1 text-[15px] leading-relaxed text-slate-600">{a.body}</p>
+                  <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-navy-950 transition-colors group-hover:text-yellow-700">
+                    <span className="u-draw">Learn more</span>
+                    <ArrowRight className="h-4 w-4 text-yellow-600 transition-transform group-hover:translate-x-1" />
+                  </span>
+                </Link>
               </Reveal>
             ))}
           </div>
@@ -287,6 +383,27 @@ export default function HomePage() {
               &amp; many others
             </span>
           </Reveal>
+        </div>
+      </section>
+      {/* ───────────────────────── FAQ ───────────────────────── */}
+      <section className="border-t border-line bg-white py-20 sm:py-24">
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
+        <div className="mx-auto max-w-3xl px-5 sm:px-6 lg:px-8">
+          <Reveal className="text-center">
+            <p className="eyebrow">Questions</p>
+            <h2 className="section-title mt-4">Frequently asked.</h2>
+          </Reveal>
+          <div className="mt-10 divide-y divide-line border-y border-line">
+            {faqs.map((f) => (
+              <details key={f.q} className="group py-5">
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-6 text-left text-[17px] font-semibold text-navy-950 transition-colors hover:text-yellow-700 [&::-webkit-details-marker]:hidden">
+                  <h3>{f.q}</h3>
+                  <span aria-hidden className="text-2xl font-light leading-none text-yellow-600 transition-transform duration-200 group-open:rotate-45">+</span>
+                </summary>
+                <p className="mt-3 pr-8 text-[15px] leading-relaxed text-slate-600">{f.a}</p>
+              </details>
+            ))}
+          </div>
         </div>
       </section>
     </>

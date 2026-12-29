@@ -24,12 +24,15 @@ export function TypedAgain() {
     return () => clearTimeout(t)
   }, [n])
 
+  // The letters and cursor are drawn with CSS (attr() content) rather than as
+  // text, so the headline's text is exactly "Never Schedule Again." for
+  // search engines and screen readers, however far the typing has got.
   return (
     <span className="relative inline-grid whitespace-nowrap">
-      <span aria-hidden className="invisible [grid-area:1/1]">{WORD}</span>
-      <span className="[grid-area:1/1]">
-        <span className="text-gradient-gold">{WORD.slice(0, n)}</span>
-        <span aria-hidden className="hero-cursor -ml-[0.04em] font-light">|</span>
+      <span aria-hidden data-w={WORD} className="invisible [grid-area:1/1] before:content-[attr(data-w)]" />
+      <span aria-hidden className="[grid-area:1/1]">
+        <span data-t={WORD.slice(0, n)} className="text-gradient-gold before:content-[attr(data-t)]" />
+        <span className="hero-cursor -ml-[0.04em] font-light before:content-['|']" />
       </span>
       <span className="sr-only">{WORD}</span>
     </span>
