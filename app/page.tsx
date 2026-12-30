@@ -67,7 +67,7 @@ const scale = [
     href: "/uses/private-practice-physician-scheduling",
   },
   {
-    figure: "350",
+    figure: "390",
     unit: "residents & rotators",
     lead: "A full ",
     highlight: "internal medicine year",
