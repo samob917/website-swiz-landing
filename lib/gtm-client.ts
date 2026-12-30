@@ -77,8 +77,8 @@ export function stopGTM() {
  * it (e.g. the Google Ads "Booked call" conversion on `calendly_booked`).
  * Does nothing for a visitor who has opted out.
  */
-export function gtmEvent(event: string) {
+export function gtmEvent(event: string, params: Record<string, unknown> = {}) {
   if (!active || typeof window === "undefined") return
   window.dataLayer = window.dataLayer || []
-  window.dataLayer.push({ event })
+  window.dataLayer.push({ ...params, event })
 }
