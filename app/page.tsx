@@ -158,7 +158,7 @@ export default function HomePage() {
           </p>
 
           <p className="fade-up mx-auto mt-4 max-w-[38rem] text-[17px] leading-relaxed text-white/75 sm:text-lg" style={{ animationDelay: "200ms" }}>
-            Our team builds your call, clinic and block schedules, saving GME programs and provider groups hundreds of hours a year.
+            Our team builds your call, clinic and block schedules, saving provider groups and GME programs hundreds of hours a year.
           </p>
 
           <div className="fade-up mt-9 flex w-full flex-col items-center justify-center gap-3 sm:w-auto sm:flex-row" style={{ animationDelay: "260ms" }}>
