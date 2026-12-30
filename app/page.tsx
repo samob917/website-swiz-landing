@@ -145,20 +145,20 @@ export default function HomePage() {
           {/* The small line is part of the H1 so the page's main heading says
               what we do in the words people search for. */}
           <h1 className="mt-7">
-            <span className="fade-up block text-[12px] font-semibold uppercase tracking-[0.2em] text-yellow-400/90 sm:text-[13px]" style={{ animationDelay: "40ms" }}>
+            <span className="fade-up block text-[12px] font-semibold uppercase tracking-[0.2em] text-white/50 sm:text-[13px]" style={{ animationDelay: "40ms" }}>
               Residency &amp; physician scheduling, done for you
             </span>
-            <span className="mt-4 block text-[2.4rem] font-semibold leading-[1.02] tracking-[-0.04em] text-white sm:text-6xl lg:whitespace-nowrap lg:text-[4.75rem]">
+            <span className="mt-4 block text-[clamp(2.4rem,7vw,4.75rem)] font-semibold leading-[1.02] tracking-[-0.04em] text-white lg:whitespace-nowrap">
               <span className="word-rise" style={{ animationDelay: "60ms" }}>Never</span>{" "}<span className="word-rise" style={{ animationDelay: "180ms" }}>Schedule</span>{" "}<TypedAgain />
             </span>
           </h1>
 
           <p className="fade-up mt-6 text-xl font-medium tracking-[-0.01em] text-white sm:text-2xl" style={{ animationDelay: "140ms" }}>
-            Send us your rules. <span className="text-yellow-400">Just review the schedule we send back.</span>
+            Send us your rules. Just review the schedule we send back.
           </p>
 
           <p className="fade-up mx-auto mt-4 max-w-[38rem] text-[17px] leading-relaxed text-white/75 sm:text-lg" style={{ animationDelay: "200ms" }}>
-            Our team builds your <span className="text-white">call, clinic and block schedules</span> to every rule and request, saving GME programs and provider groups hundreds of hours a year.
+            Our team builds your call, clinic and block schedules, saving GME programs and provider groups hundreds of hours a year.
           </p>
 
           <div className="fade-up mt-9 flex w-full flex-col items-center justify-center gap-3 sm:w-auto sm:flex-row" style={{ animationDelay: "260ms" }}>
