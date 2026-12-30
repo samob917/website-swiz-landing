@@ -27,48 +27,50 @@ const logosRow2: Logo[] = [
   { src: "/logos/washu-medicine.png", alt: "WashU Medicine", width: 217, height: 32, size: "max-h-6 sm:max-h-8" },
 ]
 
+// Each row is drawn twice and slides by exactly one copy, so the loop is
+// seamless. The second copy is hidden from screen readers.
+//
+// Logos load eagerly: the row is wider than the screen, so most logos start
+// off to the side, where lazy loading never fetches them until they slide in,
+// which on phones left blank gaps. They are small, and both copies share one
+// download.
+function Row({ logos, direction }: { logos: Logo[]; direction: "left" | "right" }) {
+  return (
+    <div className="logo-carousel-track">
+      <div className={`logo-carousel-slide ${direction === "right" ? "animate-scroll-right" : "animate-scroll-left"}`}>
+        {[0, 1].map((copy) =>
+          logos.map((logo) => (
+            <div
+              key={`${copy}-${logo.src}`}
+              aria-hidden={copy === 1 || undefined}
+              className="logo-carousel-item flex shrink-0 items-center justify-center px-4 sm:px-8"
+            >
+              <Image
+                src={logo.src}
+                alt={copy === 1 ? "" : logo.alt}
+                width={logo.width}
+                height={logo.height}
+                loading="eager"
+                sizes="220px"
+                draggable={false}
+                className={`${logo.size ?? "max-h-10 sm:max-h-16"} w-auto select-none object-contain`}
+              />
+            </div>
+          )),
+        )}
+      </div>
+    </div>
+  )
+}
+
 export default function LogoCarousel() {
   return (
     <div className="space-y-8 overflow-hidden">
       {/* Row 1 - scrolls right */}
-      <div className="logo-carousel-track">
-        <div className="logo-carousel-slide animate-scroll-right">
-          {[...logosRow1, ...logosRow1].map((logo, i) => (
-            <div
-              key={i}
-              className="flex items-center justify-center px-4 sm:px-8 shrink-0 group"
-            >
-              <Image
-                src={logo.src}
-                alt={logo.alt}
-                width={logo.width}
-                height={logo.height}
-                className={`${logo.size ?? "max-h-10 sm:max-h-16"} w-auto object-contain transition-transform duration-300 group-hover:scale-105`}
-              />
-            </div>
-          ))}
-        </div>
-      </div>
+      <Row logos={logosRow1} direction="right" />
 
       {/* Row 2 - scrolls left */}
-      <div className="logo-carousel-track">
-        <div className="logo-carousel-slide animate-scroll-left">
-          {[...logosRow2, ...logosRow2].map((logo, i) => (
-            <div
-              key={i}
-              className="flex items-center justify-center px-4 sm:px-8 shrink-0 group"
-            >
-              <Image
-                src={logo.src}
-                alt={logo.alt}
-                width={logo.width}
-                height={logo.height}
-                className={`${logo.size ?? "max-h-10 sm:max-h-16"} w-auto object-contain transition-transform duration-300 group-hover:scale-105`}
-              />
-            </div>
-          ))}
-        </div>
-      </div>
+      <Row logos={logosRow2} direction="left" />
     </div>
   )
 }

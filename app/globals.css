@@ -354,19 +354,24 @@ html {
   -webkit-mask-image: linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%);
 }
 
+/* Its own compositor layer, so the slide stays smooth and keeps painting
+   under the fade mask (iOS Safari could otherwise drop it to blank). */
 .logo-carousel-slide {
   display: flex;
   width: max-content;
+  will-change: transform;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
 }
 
 @keyframes scroll-right {
-  0% { transform: translateX(0); }
-  100% { transform: translateX(-50%); }
+  0% { transform: translate3d(0, 0, 0); }
+  100% { transform: translate3d(-50%, 0, 0); }
 }
 
 @keyframes scroll-left {
-  0% { transform: translateX(-50%); }
-  100% { transform: translateX(0); }
+  0% { transform: translate3d(-50%, 0, 0); }
+  100% { transform: translate3d(0, 0, 0); }
 }
 
 .animate-scroll-right {
@@ -377,8 +382,35 @@ html {
   animation: scroll-left 30s linear infinite;
 }
 
-.logo-carousel-track:hover .logo-carousel-slide {
-  animation-play-state: paused;
+/* Pause and lift a logo on hover, only where there is a real pointer. On a
+   phone a tap counts as hover and used to freeze the row until the next tap. */
+@media (hover: hover) and (pointer: fine) {
+  .logo-carousel-track:hover .logo-carousel-slide {
+    animation-play-state: paused;
+  }
+  .logo-carousel-item img {
+    transition: transform 300ms;
+  }
+  .logo-carousel-item:hover img {
+    transform: scale(1.05);
+  }
+}
+
+/* Visitors who ask for less motion get a still row they can swipe, one copy. */
+@media (prefers-reduced-motion: reduce) {
+  .logo-carousel-track {
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .logo-carousel-track::-webkit-scrollbar {
+    display: none;
+  }
+  .logo-carousel-slide {
+    animation: none;
+  }
+  .logo-carousel-item[aria-hidden] {
+    display: none;
+  }
 }
 
 @layer base {
