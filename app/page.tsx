@@ -45,7 +45,7 @@ const testimonialLogos = [
   { src: "/logos/johns-hopkins.png", alt: "Johns Hopkins Medicine" },
 ]
 
-const scheduleTypes = ["Block", "Daily Call", "Clinic"]
+const scheduleTypes = ["Block", "Daily Call", "Clinic", "ED Shift"]
 
 // Real programs we build for, from the smallest to the largest, so a
 // visitor sees their own size somewhere on the range.

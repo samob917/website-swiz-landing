@@ -7,6 +7,7 @@ import { usePathname } from "next/navigation"
 import { ArrowRight, Menu, X } from "lucide-react"
 
 const LINKS = [
+  { href: "/", label: "Home" },
   { href: "/uses", label: "Use Cases" },
   { href: "/demo", label: "Demo" },
   { href: "/customers", label: "Customers" },
