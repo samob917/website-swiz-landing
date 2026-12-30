@@ -43,7 +43,11 @@ const organizationJsonLd = {
   url: "https://schedulingwiz.com",
   logo: "https://schedulingwiz.com/logo.png",
   description:
-    "Managed physician scheduling service for GME programs, provider groups and private practices.",
+    "A team that builds block, clinic, call and ED shift schedules for GME programs, provider groups and private practices.",
+  sameAs: [
+    "https://www.linkedin.com/company/scheduling-wizard/",
+    "https://www.ycombinator.com/companies/scheduling-wizard",
+  ],
 }
 
 export default function RootLayout({
