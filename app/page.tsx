@@ -51,10 +51,10 @@ const scheduleTypes = ["Block", "Daily Call", "Clinic"]
 // visitor sees their own size somewhere on the range.
 const scale = [
   {
-    figure: "4",
-    unit: "residents",
-    body: "A small residency's block, clinic and call schedules, built together so they never clash.",
-    href: "/uses/residency-scheduling-software",
+    figure: "8",
+    unit: "fellows",
+    body: "A fellowship's block, clinic and call schedules, built together so they never clash.",
+    href: "/uses/fellowship-scheduling-software",
   },
   {
     figure: "60",
@@ -251,7 +251,7 @@ export default function HomePage() {
             <p className="eyebrow">Any size, any rules</p>
             <h2 className="section-title mt-4">No complexity ceiling.</h2>
             <p className="mx-auto mt-4 max-w-xl text-[17px] leading-relaxed text-slate-600">
-              The smallest program and the largest residency get the same thing: a finished schedule, built to every one of their rules.
+              The smallest fellowship and the largest residency get the same thing: a finished schedule, built to every one of their rules.
             </p>
           </Reveal>
           <div className="mt-12 grid gap-5 md:grid-cols-3">
