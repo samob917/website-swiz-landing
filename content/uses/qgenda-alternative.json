@@ -98,7 +98,7 @@
             "Elective preferences factored in",
             "Coverage minimums held"
           ],
-          "description": "Scheduling Wizard generates year-long block rotation schedules that respect PGY-level requirements, elective preferences, coverage minimums, and ACGME rotation mandates, built to those rules rather than assembled by hand."
+          "description": "Scheduling Wizard builds year-long block rotation schedules that respect PGY-level requirements, elective preferences, coverage minimums, and ACGME rotation mandates, built to those rules rather than assembled by hand."
         },
         {
           "id": "cross-schedule-resolution",

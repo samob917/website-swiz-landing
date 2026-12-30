@@ -19,7 +19,7 @@
         "question": "Is Scheduling Wizard compliant with internal medicine ACGME duty hour rules?"
       },
       {
-        "answer": "We coordinate clinic around X+Y scheduling structures common in internal medicine programs. Our team balances continuity clinic half-day assignments against block rotation and call obligations simultaneously, so clinics are staffed without creating conflicts elsewhere in the schedule.",
+        "answer": "We coordinate clinic around X+Y scheduling structures common in internal medicine programs. Our team balances continuity clinic half-day assignments against block rotation and call obligations together, so clinics are staffed without creating conflicts elsewhere in the schedule.",
         "question": "How does Scheduling Wizard handle internal medicine X+Y scheduling models?"
       },
       {

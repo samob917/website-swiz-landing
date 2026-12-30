@@ -35,7 +35,7 @@
         "question": "Do ACGME duty hour rules apply to attending schedules?"
       },
       {
-        "answer": "Yes. Our team resolves dependencies across attending schedules, block rotations, call schedules, and clinic assignments simultaneously. A change in one schedule type propagates across the others, removing the manual cross-referencing and patching that causes conflicts when attending and resident schedules are built separately.",
+        "answer": "Yes. Our team resolves dependencies across attending schedules, block rotations, call schedules, and clinic assignments together. A change in one schedule type propagates across the others, removing the manual cross-referencing and patching that causes conflicts when attending and resident schedules are built separately.",
         "question": "Can Scheduling Wizard coordinate attending and resident schedules together?"
       }
     ],

@@ -27,8 +27,8 @@
         "question": "How does Scheduling Wizard handle subspecialty-specific ACGME fellowship rules?"
       },
       {
-        "answer": "Scheduling Wizard generates Block rotation schedules, Call schedules with fair call distribution, Clinic schedules, and Attending schedules. All four schedule types are built together, so that changes in one schedule type are resolved across the others. Finished schedules are delivered as Excel or Google Sheets, or in a custom interface we build for you that programs can upload to their existing publishing platform.",
-        "question": "What types of fellowship schedules does Scheduling Wizard generate?"
+        "answer": "Scheduling Wizard builds Block rotation schedules, Call schedules with fair call distribution, Clinic schedules, and Attending schedules. All four schedule types are built together, so that changes in one schedule type are resolved across the others. Finished schedules are delivered as Excel or Google Sheets, or in a custom interface we build for you that programs can upload to their existing publishing platform.",
+        "question": "What types of fellowship schedules does Scheduling Wizard build?"
       },
       {
         "answer": "With traditional fellowship scheduling software or manual Excel processes, institutional scheduling knowledge is lost when a chief fellow rotates out. Scheduling Wizard keeps your program's rules and requests written down from year to year. New chief fellows inherit the written rule set and last year's schedule.",
@@ -94,7 +94,7 @@
           "title": "Year-Long Fellowship Rotation Schedules",
           "eyebrow": "Block Scheduling",
           "highlights": [
-            "Full year generated at once",
+            "Full year built at once",
             "Elective preferences incorporated",
             "ACGME rotation requirements met"
           ],
@@ -109,7 +109,7 @@
             "Changes carried through every schedule",
             "No manual cascade fixing"
           ],
-          "description": "For fellowship programs running simultaneous block, call, and clinic schedules, changes in one propagate across the others. No more manual patching when a single change creates a cascade of downstream conflicts."
+          "description": "For fellowship programs running block, call, and clinic schedules side by side, changes in one propagate across the others. No more manual patching when a single change creates a cascade of downstream conflicts."
         },
         {
           "id": "redrafts-included",

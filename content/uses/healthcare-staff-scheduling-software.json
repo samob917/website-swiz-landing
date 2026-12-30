@@ -27,8 +27,8 @@
         "question": "How is Scheduling Wizard different from other healthcare staff scheduling software?"
       },
       {
-        "answer": "Scheduling Wizard generates Block and rotation schedules, Call schedules with fair call distribution, Clinic schedules, and Attending physician schedules. All schedule types are built together, so that rules in one schedule are reflected across the others. Finished schedules are delivered as Excel or Google Sheets, or in a custom interface we build for you that programs can upload directly to their existing publishing platform.",
-        "question": "What types of schedules does Scheduling Wizard generate?"
+        "answer": "Scheduling Wizard builds Block and rotation schedules, Call schedules with fair call distribution, Clinic schedules, and Attending physician schedules. All schedule types are built together, so that rules in one schedule are reflected across the others. Finished schedules are delivered as Excel or Google Sheets, or in a custom interface we build for you that programs can upload directly to their existing publishing platform.",
+        "question": "What types of schedules does Scheduling Wizard build?"
       },
       {
         "answer": "With traditional healthcare staff scheduling software, institutional scheduling knowledge often leaves when a chief rotates out. With Scheduling Wizard, your program's rules and requests are kept year over year. Incoming chief residents inherit the written rule set and last year's schedule and do not need to rebuild the scheduling rules from scratch. This continuity is a core part of the managed service model.",

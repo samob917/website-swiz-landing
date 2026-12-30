@@ -23,7 +23,7 @@
         "question": "How does Scheduling Wizard handle the ACGME duty hour rules?"
       },
       {
-        "answer": "Block scheduling requires balancing dozens of simultaneous rules (PGY requirements, ACGME rules, resident preferences, coverage minimums, and site availability) in a way that is fair and compliant. Most chief residents inherit a blank spreadsheet and very little institutional context, spending dozens of hours on a problem they've never solved before. Scheduling Wizard takes this off the chief by carrying the program's rules forward each year.",
+        "answer": "Block scheduling requires balancing dozens of rules at once (PGY requirements, ACGME rules, resident preferences, coverage minimums, and site availability) in a way that is fair and compliant. Most chief residents inherit a blank spreadsheet and very little institutional context, spending dozens of hours on a problem they've never solved before. Scheduling Wizard takes this off the chief by carrying the program's rules forward each year.",
         "question": "Why do chief residents struggle with building block schedules each year?"
       },
       {
@@ -58,7 +58,7 @@
         },
         {
           "id": "block-scheduling",
-          "title": "Year-Long Block Schedules Generated",
+          "title": "Year-Long Block Schedules, Built For You",
           "eyebrow": "Block Scheduling",
           "highlights": [
             "PGY-level requirements applied",

@@ -23,8 +23,8 @@
         "question": "How does Scheduling Wizard handle the ACGME duty hour rules?"
       },
       {
-        "answer": "Scheduling Wizard generates four schedule types: Block and rotation schedules, Call schedules, Clinic schedules, and Attending schedules. These are built together, so that a change in one propagates correctly across the others, removing the manual cross-schedule patching that causes errors in traditional residency management approaches.",
-        "question": "What types of schedules does Scheduling Wizard generate for residency programs?"
+        "answer": "Scheduling Wizard builds four schedule types: Block and rotation schedules, Call schedules, Clinic schedules, and Attending schedules. These are built together, so that a change in one propagates correctly across the others, removing the manual cross-schedule patching that causes errors in traditional residency management approaches.",
+        "question": "What types of schedules does Scheduling Wizard build for residency programs?"
       },
       {
         "answer": "Program rules and the reasons behind them are written down and kept with Scheduling Wizard year over year. When a new chief resident takes over, they inherit the written rule set and last year's schedule rather than starting from a blank spreadsheet. This removes the annual knowledge loss that plagues programs relying on outgoing chiefs to transfer scheduling expertise.",

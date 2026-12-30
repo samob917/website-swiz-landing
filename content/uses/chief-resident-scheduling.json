@@ -15,7 +15,7 @@
     },
     "faq": [
       {
-        "answer": "Chief resident scheduling is the process of building ACGME-compliant block, call, clinic, and attending schedules for a residency or fellowship program. It is difficult because it requires simultaneously satisfying dozens of overlapping rules (duty hour rules, rotation minimums, resident preferences, coverage requirements, and subspecialty-specific ACGME regulations) while being resolved in a short window of time by a clinician with no formal scheduling training.",
+        "answer": "Chief resident scheduling is the process of building ACGME-compliant block, call, clinic, and attending schedules for a residency or fellowship program. It is difficult because it means meeting dozens of overlapping rules at once (duty hour rules, rotation minimums, resident preferences, coverage requirements, and subspecialty-specific ACGME regulations) while being resolved in a short window of time by a clinician with no formal scheduling training.",
         "question": "What is chief resident scheduling and why is it so difficult?"
       },
       {
@@ -31,8 +31,8 @@
         "question": "What happens to scheduling knowledge when a new chief resident takes over?"
       },
       {
-        "answer": "Scheduling Wizard generates Block and rotation schedules, Call schedules with fair call distribution, Clinic schedules, and Attending schedules. All schedule types are built together using the same rule set, so a change in one schedule type resolves dependencies across the others.",
-        "question": "What types of schedules does Scheduling Wizard generate for residency programs?"
+        "answer": "Scheduling Wizard builds Block and rotation schedules, Call schedules with fair call distribution, Clinic schedules, and Attending schedules. All schedule types are built together using the same rule set, so a change in one schedule type resolves dependencies across the others.",
+        "question": "What types of schedules does Scheduling Wizard build for residency programs?"
       },
       {
         "answer": "Yes. The subspecialty requirements you tell us apply are built in too. It is the first thing most programs ask, and the answer is the same: you tell us which requirements apply, we write them down with you, and we build to them. Programs can also submit custom rules with Scheduling Wizard, including the ones unique to their site or program structure.",

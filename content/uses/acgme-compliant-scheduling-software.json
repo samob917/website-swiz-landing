@@ -15,7 +15,7 @@
     },
     "faq": [
       {
-        "answer": "ACGME compliant scheduling software is a tool or service that generates residency and fellowship schedules while building the ACGME duty hour requirements in, including the 80-hour limit (averaged over four weeks), minimum rest periods, and the 24-hour cap on continuous scheduled work. Scheduling Wizard goes further by building the subspecialty requirements you tell us apply into the schedule itself, so the requirements shape the schedule rather than being checked for afterwards.",
+        "answer": "ACGME compliant scheduling software is a tool or service that builds residency and fellowship schedules while building the ACGME duty hour requirements in, including the 80-hour limit (averaged over four weeks), minimum rest periods, and the 24-hour cap on continuous scheduled work. Scheduling Wizard goes further by building the subspecialty requirements you tell us apply into the schedule itself, so the requirements shape the schedule rather than being checked for afterwards.",
         "question": "What is ACGME compliant scheduling software?"
       },
       {
@@ -94,7 +94,7 @@
             "Elective preferences integrated",
             "ACGME rotation requirements met"
           ],
-          "description": "Year-long rotation block schedules are generated to satisfy PGY-level ACGME rotation mandates, elective preferences, and coverage minimums for your specific subspecialty program."
+          "description": "Our team builds year-long rotation block schedules around PGY-level ACGME rotation mandates, elective preferences, and coverage minimums for your specific subspecialty program."
         },
         {
           "id": "redrafts-included",
@@ -119,7 +119,7 @@
         },
         {
           "title": "One Missed Rule Is Hard to Unwind",
-          "description": "A single overlooked duty hour rule is easy to miss and awkward to unwind. Manual checks cannot catch every conflict across block, call, and clinic schedules simultaneously."
+          "description": "A single overlooked duty hour rule is easy to miss and awkward to unwind. Manual checks cannot catch every conflict across block, call, and clinic schedules at once."
         },
         {
           "title": "Knowledge Lost With Every Chief",

@@ -23,8 +23,8 @@
         "question": "How is Scheduling Wizard different from other emergency medicine scheduling software?"
       },
       {
-        "answer": "Scheduling Wizard generates block and rotation schedules, call schedules, clinic schedules, and attending schedules for emergency medicine programs. All schedule types are built together, so that a change in one does not create conflicts in another. Finished schedules are delivered as Excel or Google Sheets, or in a custom interface we build for you.",
-        "question": "What types of EM schedules does Scheduling Wizard generate?"
+        "answer": "Scheduling Wizard builds block and rotation schedules, call schedules, clinic schedules, and attending schedules for emergency medicine programs. All schedule types are built together, so that a change in one does not create conflicts in another. Finished schedules are delivered as Excel or Google Sheets, or in a custom interface we build for you.",
+        "question": "What types of EM schedules does Scheduling Wizard build?"
       },
       {
         "answer": "Yes. Many Scheduling Wizard clients use the platform they already have for day-to-day schedule viewing. Scheduling Wizard handles the schedule building, and the finished schedule goes into whatever platform you already use. The two tools serve different functions and work well alongside each other.",

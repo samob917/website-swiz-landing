@@ -23,8 +23,8 @@
         "question": "How does Scheduling Wizard handle the ACGME duty hour rules?"
       },
       {
-        "answer": "Scheduling Wizard generates four types of schedules: Block or rotation schedules, Call schedules with fair call distribution, Clinic schedules, and Attending schedules. All four are built together, so conflicts between schedule types are resolved before the final schedule is delivered. The output is delivered as Excel or Google Sheets, or in a custom interface we build for you, ready for your existing publishing platform.",
-        "question": "What types of schedules does Scheduling Wizard generate for residency programs?"
+        "answer": "Scheduling Wizard builds four types of schedules: Block or rotation schedules, Call schedules with fair call distribution, Clinic schedules, and Attending schedules. All four are built together, so conflicts between schedule types are resolved before the final schedule is delivered. The output is delivered as Excel or Google Sheets, or in a custom interface we build for you, ready for your existing publishing platform.",
+        "question": "What types of schedules does Scheduling Wizard build for residency programs?"
       },
       {
         "answer": "No. It is entirely up to you. We build the schedule either way, and deliver it in the format and structure you want: Excel or Google Sheets, or a custom interface we build for you if that is useful. Many programs keep the platform they already have for day-to-day viewing and upload our schedules straight into it; others use the custom interface, or both. Whatever works best for your program.",

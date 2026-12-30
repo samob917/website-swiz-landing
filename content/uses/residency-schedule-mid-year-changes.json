@@ -20,7 +20,7 @@
       },
       {
         "answer": "We rebuild on demand when new rules come in. Because our team handles the rebuild rather than your chief redoing it by hand, a revision turns around without the week of work it would otherwise take. Turnaround depends on how much of the schedule the change touches.",
-        "question": "How quickly can a revised schedule be generated after a mid year change?"
+        "question": "How quickly can we send back a revised schedule after a mid year change?"
       },
       {
         "answer": "Mid year changes can introduce compliance risks if a rebuild is done manually, since each revision must be re-checked against the 80-hour limit (averaged over four weeks), rest period requirements, and subspecialty-specific rules. We apply the duty hour rules as we rebuild, so a revised schedule is built to the same requirements as the original and the review has far less to find.",
@@ -98,7 +98,7 @@
             "Clinic conflicts resolved in the same pass",
             "Attending coverage stays aligned"
           ],
-          "description": "A mid year change in one schedule type ripples across block, call, clinic, and attending assignments simultaneously. No more patching one schedule only to discover it created a conflict in another."
+          "description": "A mid year change in one schedule type ripples across block, call, clinic, and attending assignments at once. No more patching one schedule only to discover it created a conflict in another."
         },
         {
           "id": "managed-service",
@@ -146,7 +146,7 @@
     },
     "solution": {
       "title": "Submit New Rules. Get a rebuilt Schedule.",
-      "description": "When mid year changes hit, submit your updated rules to Scheduling Wizard and receive the finished schedule, built to the ACGME requirements back as Excel or Google Sheets, or in a custom interface we build for you. Our managed service rebuilds across block, call, clinic, and attending schedules simultaneously, so nothing falls through the cracks."
+      "description": "When mid year changes hit, submit your updated rules to Scheduling Wizard and receive the finished schedule, built to the ACGME requirements back as Excel or Google Sheets, or in a custom interface we build for you. Our managed service rebuilds across block, call, clinic, and attending schedules together, so nothing falls through the cracks."
     },
     "metaTitle": "Residency Schedule Mid Year Changes | Rebuilt For You",
     "metaDescription": "Residency schedule mid year changes, handled. Our managed service rebuilds the affected parts of your schedule for you, with the ACGME rules applied and the rest left alone."

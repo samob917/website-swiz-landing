@@ -23,7 +23,7 @@
         "question": "How does Scheduling Wizard handle the ACGME duty hour rules?"
       },
       {
-        "answer": "Scheduling Wizard distributes call, weekends, and holidays equitably across all residents in a program. Our team balances total call burden simultaneously across the schedule, taking into account each resident's individual rules and preferences so that no resident is disproportionately burdened compared to their peers.",
+        "answer": "Scheduling Wizard distributes call, weekends, and holidays equitably across all residents in a program. Our team balances total call burden across the whole schedule, taking into account each resident's individual rules and preferences so that no resident is disproportionately burdened compared to their peers.",
         "question": "How is on-call burden distributed fairly across residents?"
       },
       {
@@ -123,7 +123,7 @@
           "description": "Schedules come back in the format your program asks for, as Excel or Google Sheets, or in a custom interface we build for you. When someone goes on leave, a rotation changes or coverage shifts mid-year, we rebuild around it. Major redrafts are part of the engagement rather than a change order, which is the difference between a finished schedule and a draft you maintain."
         }
       ],
-      "title": "Built for On Call Schedule Generation",
+      "title": "Built for Real On Call Scheduling",
       "description": "Everything we build is designed to take away the manual burden of building fair, compliant on-call schedules for residency programs."
     },
     "problems": {
@@ -145,7 +145,7 @@
       "description": "Building a fair, compliant on-call schedule manually is one of the most time-consuming burdens a chief resident faces."
     },
     "solution": {
-      "title": "A Done-For-You On Call Schedule Generator",
+      "title": "Done-For-You On Call Schedules",
       "description": "Submit your program's rules (duty hour rules, resident preferences, call fairness targets, and coverage requirements) and receive finished schedules, built to your rules, as Excel or Google Sheets, or in a custom interface we build for you. No software to learn. No annual retraining when your chiefs rotate."
     },
     "metaTitle": "On Call Schedule Generator | We Build It For You",

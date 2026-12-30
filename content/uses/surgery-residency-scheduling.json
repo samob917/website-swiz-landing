@@ -19,11 +19,11 @@
         "question": "How does Scheduling Wizard handle the ACGME duty hour rules?"
       },
       {
-        "answer": "Scheduling Wizard generates complete Block, Call, Clinic, and Attending schedules for surgical residency and fellowship programs. All four schedule types are built together, so a change in one propagates across the others. The finished schedules are delivered as Excel or Google Sheets, or in a custom interface we build for you that programs can upload directly to their existing publishing platform.",
-        "question": "What types of schedules does Scheduling Wizard generate for surgery programs?"
+        "answer": "Scheduling Wizard builds complete Block, Call, Clinic, and Attending schedules for surgical residency and fellowship programs. All four schedule types are built together, so a change in one propagates across the others. The finished schedules are delivered as Excel or Google Sheets, or in a custom interface we build for you that programs can upload directly to their existing publishing platform.",
+        "question": "What types of schedules does Scheduling Wizard build for surgery programs?"
       },
       {
-        "answer": "Fairness is worked out in the build, not estimated. Our team distributes call, weekend, and holiday burden equitably across all residents in a surgical program while simultaneously respecting ACGME duty hour limits and individual rules. This removes the manual back-and-forth and \"why do I have more weekend call?\" disputes that are common with spreadsheet-based scheduling.",
+        "answer": "Fairness is worked out in the build, not estimated. Our team distributes call, weekend, and holiday burden equitably across all residents in a surgical program while also respecting ACGME duty hour limits and individual rules. This removes the manual back-and-forth and \"why do I have more weekend call?\" disputes that are common with spreadsheet-based scheduling.",
         "question": "How is surgery residency call scheduling made fair across all residents?"
       },
       {
@@ -80,7 +80,7 @@
             "Holiday shifts distributed fairly",
             "Post-call rest rules applied"
           ],
-          "description": "We distribute call, weekend, and holiday burden equitably across surgical residents while respecting duty hour limits, post-call rules, and individual rules simultaneously."
+          "description": "We distribute call, weekend, and holiday burden equitably across surgical residents while respecting duty hour limits, post-call rules, and individual rules together."
         },
         {
           "id": "block-scheduling",
