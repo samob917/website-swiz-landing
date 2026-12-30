@@ -34,8 +34,8 @@ export default function BookPage() {
           </p>
           <ul className="mx-auto mt-7 inline-flex flex-col gap-3 text-left text-[16px] leading-snug text-white/90 sm:text-[17px]">
             {[
-              "Reasonable annual pricing, redrafts included",
               "Call, clinic and block schedules built to your rules",
+              "Reasonable annual pricing, redrafts included",
               "Trusted by Yale, Mass\u00a0General and 35+\u00a0departments",
             ].map((t) => (
               <li key={t} className="flex items-start gap-3">
