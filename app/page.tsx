@@ -63,7 +63,7 @@ const scale = [
     href: "/uses/private-practice-physician-scheduling",
   },
   {
-    figure: "360",
+    figure: "390",
     unit: "residents",
     body: "A full residency block schedule, with every rotator from other departments placed in it.",
     href: "/uses/internal-medicine-residency-scheduling",
