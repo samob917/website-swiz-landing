@@ -33,7 +33,7 @@ export function PainAgitation1({
 }: PainAgitation1Props) {
   return (
     <SectionContainer>
-      <h2 className="mx-auto mb-4 max-w-2xl text-center text-3xl sm:text-4xl font-bold tracking-tight text-gray-900">
+      <h2 className="mx-auto mb-4 max-w-4xl text-center text-3xl sm:text-4xl font-bold tracking-tight text-gray-900">
         {heading}
       </h2>
       {body && (
@@ -41,7 +41,7 @@ export function PainAgitation1({
           {body}
         </p>
       )}
-      <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
+      <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
         {painPoints.map((p) => {
           const Icon = p.icon ? resolveIcon(p.icon) : null;
           return (

@@ -16,7 +16,7 @@ interface Faq1Props {
 export function Faq1({ heading, items }: Faq1Props) {
   return (
     <SectionContainer>
-      <h2 className="mx-auto mb-12 max-w-2xl text-center text-3xl sm:text-4xl font-bold tracking-tight text-gray-900">
+      <h2 className="mx-auto mb-12 max-w-4xl text-center text-3xl sm:text-4xl font-bold tracking-tight text-gray-900">
         {heading}
       </h2>
       <Accordion type="single" collapsible className="mx-auto max-w-3xl">

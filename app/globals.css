@@ -2,6 +2,21 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Line breaks: headings wrap into even lines, and no paragraph ends on a
+   lone word. :where() keeps these at zero specificity, so any utility such
+   as whitespace-nowrap still wins. The longhand leaves text-wrap-mode alone. */
+:where(h1, h2, h3, h4) {
+  text-wrap-style: balance;
+}
+:where(p, li, blockquote, figcaption, dd) {
+  text-wrap-style: pretty;
+}
+/* Short centered text reads best with lines of even length. */
+:where(.text-center) :where(p),
+:where(p.text-center) {
+  text-wrap-style: balance;
+}
+
 body {
   font-family: "Inter", sans-serif;
 }

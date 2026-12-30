@@ -27,7 +27,7 @@ export function FeatureShowcase1({
 }: FeatureShowcase1Props) {
   return (
     <SectionContainer>
-      <h2 className="mx-auto mb-4 max-w-2xl text-center text-3xl sm:text-4xl font-bold tracking-tight text-gray-900">
+      <h2 className="mx-auto mb-4 max-w-4xl text-center text-3xl sm:text-4xl font-bold tracking-tight text-gray-900">
         {heading}
       </h2>
       {description && (

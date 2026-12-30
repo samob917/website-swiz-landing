@@ -43,7 +43,7 @@ export function Hero1({
         {imageSrc ? (
           <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
             <div className="flex flex-col gap-6">
-              <h1 className="hero-text hero-text-bold hero-glow text-white text-4xl sm:text-5xl lg:text-6xl">
+              <h1 className="hero-text hero-text-bold hero-glow text-white text-4xl sm:text-5xl lg:text-[3.25rem]">
                 {renderHeading(heading)}
               </h1>
               <p className="text-white/80 text-base sm:text-lg leading-relaxed max-w-xl">
@@ -65,7 +65,7 @@ export function Hero1({
           </div>
         ) : (
           <div className="flex flex-col items-center text-center">
-            <h1 className="hero-text hero-text-bold hero-glow text-white text-4xl sm:text-5xl md:text-6xl lg:text-7xl mb-6 sm:mb-8 max-w-5xl">
+            <h1 className="hero-text hero-text-bold hero-glow text-white text-[clamp(2.15rem,5vw,3.6rem)] mb-6 sm:mb-8 max-w-5xl">
               {renderHeading(heading)}
             </h1>
             <p className="text-white/80 text-base sm:text-lg lg:text-xl leading-relaxed max-w-3xl mb-10">

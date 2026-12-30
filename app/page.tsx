@@ -313,7 +313,7 @@ export default function HomePage() {
           </Reveal>
 
           {/* The rest */}
-          <div className="mt-5 grid gap-5 md:grid-cols-3">
+          <div className="mt-5 grid gap-5 lg:grid-cols-3">
             {others.map((t, i) => (
               <Reveal key={t.author} delay={i * 100}>
                 <Link
@@ -344,8 +344,9 @@ export default function HomePage() {
           <Reveal>
             <p className="eyebrow">Specialties</p>
             <h2 className="section-title mt-4">Serving any specialty.</h2>
-            <p className="mx-auto mt-4 max-w-xl text-[17px] leading-relaxed text-slate-600">
-              Residencies, fellowships, attending groups and private practices. If it has a schedule, we can build it.
+            <p className="mx-auto mt-4 max-w-2xl text-[17px] leading-relaxed text-slate-600">
+              Residencies, fellowships, attending groups and private practices.{" "}
+              <span className="whitespace-nowrap sm:block">If it has a schedule, we can build it.</span>
             </p>
           </Reveal>
           <Reveal delay={120} className="mt-10 flex flex-wrap justify-center gap-2.5">
