@@ -1,8 +1,8 @@
 {
   "name": "Scheduling Wizard",
   "domain": "https://schedulingwiz.com",
-  "blogLive": false,
-  "blogLaunchDate": null,
+  "blogLive": true,
+  "blogLaunchDate": "2026-12-29",
   "globalSeo": {
     "titleTemplate": "%s | Scheduling Wizard",
     "defaultDescription": "A team that builds block, clinic and call schedules for residencies, fellowships and physician groups. Send us your rules, get back the finished schedule.",
