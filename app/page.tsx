@@ -148,13 +148,8 @@ export default function HomePage() {
             Backed by Y Combinator
           </a>
 
-          {/* The small line is part of the H1 so the page's main heading says
-              what we do in the words people search for. */}
           <h1 className="mt-7">
-            <span className="fade-up block text-[12px] font-semibold uppercase tracking-[0.2em] text-white/50 sm:text-[13px]" style={{ animationDelay: "40ms" }}>
-              The First Effective GME &amp; Physician Scheduling Service
-            </span>
-            <span className="mt-4 block text-[clamp(2.4rem,7vw,4.75rem)] font-semibold leading-[1.02] tracking-[-0.04em] text-white lg:whitespace-nowrap">
+            <span className="block text-[clamp(2.4rem,7vw,4.75rem)] font-semibold leading-[1.02] tracking-[-0.04em] text-white lg:whitespace-nowrap">
               <span className="word-rise" style={{ animationDelay: "60ms" }}>Never</span>{" "}<span className="word-rise" style={{ animationDelay: "180ms" }}>Schedule</span>{" "}<TypedAgain />
             </span>
           </h1>
@@ -193,7 +188,7 @@ export default function HomePage() {
       {/* ───────────────────────── Logos ───────────────────────── */}
       <section className="border-b border-line bg-ivory py-14 sm:py-16">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-          <h2 className="section-title text-center">The First Effective GME &amp; Physician Scheduling Service</h2>
+          <h2 className="section-title text-center">Your team of residency &amp; physician scheduling experts</h2>
           <p className="mb-10 mt-4 text-center text-[13px] font-semibold uppercase tracking-[0.16em] text-slate-500">
             Trusted by programs at leading medical institutions
           </p>
