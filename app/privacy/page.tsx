@@ -31,7 +31,7 @@ export const metadata: Metadata = {
 
 // Shown to visitors. Update this whenever the policy text changes;
 // scripts/check-privacy-date.mjs warns on every build if it goes stale.
-const LAST_UPDATED = "December 2, 2026"
+const LAST_UPDATED = "December 29, 2026"
 
 export default function PrivacyPage() {
   return (
@@ -98,7 +98,12 @@ export default function PrivacyPage() {
                 </a>
                 , which can include showing you ads.
               </p>
-              <p>Both run unless you turn them off.</p>
+              <p>
+                We also use Vercel Web Analytics, from the company that hosts
+                this site, to count page views. It sets no cookies and does not
+                identify you.
+              </p>
+              <p>All of these run unless you turn them off.</p>
               <p>
                 If you fill in a form here, we receive what you type into it,
                 and we keep it in our email for as long as we are in touch with

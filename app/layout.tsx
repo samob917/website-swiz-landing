@@ -4,6 +4,7 @@ import { Inter } from "next/font/google"
 import "./globals.css"
 import { Navigation } from "@/components/navigation"
 import { Footer } from "@/components/footer"
+import { VercelAnalytics } from "@/components/vercel-analytics"
 import site from "@/content/site.json"
 import { PrivacyChoices } from "@/components/privacy-choices"
 import { ThemeSwitcher } from "@/components/theme-switcher"
@@ -77,6 +78,7 @@ export default function RootLayout({
         <WandSparkles />
         <CalendlyHost />
         {process.env.NODE_ENV !== "production" && <ThemeSwitcher />}
+        <VercelAnalytics />
       </body>
     </html>
   )
