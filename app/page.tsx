@@ -65,7 +65,7 @@ const scale = [
   {
     figure: "390",
     unit: "residents",
-    body: "A full internal medicine year: every service staffed, rotators from other departments placed, and hundreds of vacation and elective requests built in.",
+    body: "A full internal medicine year: every service staffed, rotators from other departments placed, and hundreds of vacation and elective requests accounted for.",
     href: "/uses/internal-medicine-residency-scheduling",
   },
 ]
