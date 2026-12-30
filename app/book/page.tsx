@@ -30,13 +30,13 @@ export default function BookPage() {
             Schedule a <span className="text-gradient-gold">Call</span>
           </h1>
           <p className="mx-auto mt-3 max-w-lg text-[17px] leading-relaxed text-white/80 md:max-w-none md:whitespace-nowrap">
-            Pick a time that suits you. <span className="text-[#E8DCC0]">Tell us how your schedules work and we will build them for you.</span>
+            Tell us how your schedules work. <span className="whitespace-nowrap text-[#E8DCC0]">We&apos;ll build them.</span>
           </p>
           <ul className="mx-auto mt-7 inline-flex flex-col gap-3 text-left text-[16px] leading-snug text-white/90 sm:text-[17px]">
             {[
-              "Reasonable annual pricing, no added charge for schedule redrafts",
-              "Call, clinic and block schedules built to your rules and requests",
-              "Trusted by Yale, Mass\u00a0General, LA\u00a0General and 35+ departments",
+              "Reasonable annual pricing, redrafts included",
+              "Call, clinic and block schedules built to your rules",
+              "Trusted by Yale, Mass\u00a0General and 35+\u00a0departments",
             ].map((t) => (
               <li key={t} className="flex items-start gap-3">
                 <Check className="mt-0.5 h-5 w-5 shrink-0 text-yellow-400" strokeWidth={3} />
