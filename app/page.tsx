@@ -71,10 +71,10 @@ const scale = [
 ]
 
 const faqs = [
-  { q: "Is Scheduling Wizard software?", a: "No, we are a team. You send us your rules and requests, and we send back the finished schedule in Excel, Google Sheets or a live view we build for you. If you already publish schedules in a tool like Amion or QGenda, you can keep doing that." },
+  { q: "Is Scheduling Wizard software?", a: "No, we are a team. You send us your rules and requests, and we send back the finished schedule in Excel, Google Sheets or a custom interface we build for your program. If you already publish schedules in a tool like Amion or QGenda, you can keep doing that." },
   { q: "Which schedules do you build?", a: "Block, call and clinic schedules, plus others such as attending and holiday schedules, for residencies, fellowships, attending groups and private practices." },
   { q: "How do you handle the ACGME rules?", a: "We build the ACGME requirements that apply to your program into the schedule from the start, alongside your program's own rules, and you review everything before it goes live." },
-  { q: "What happens when something changes mid-year?", a: "Tell us. Leave, swaps, a new rotation or a change in coverage: we rebuild the schedule around it and send you the new version." },
+  { q: "What happens when something changes mid-year?", a: "Big changes like a maternity leave, a resident leaving or a rotation moving ripple through the rest of the schedule. Tell us, and we send you a new draft that changes as little of the existing schedule as possible." },
   { q: "Which specialties do you work with?", a: "Any specialty. We serve 35+ departments across 20+ hospitals and practices, including internal medicine, emergency medicine, surgery, neurology, psychiatry, urology and pediatrics." },
   { q: "How do we get started?", a: "Book a 30-minute call and tell us how your schedules work today. We take it from there." },
 ]
