@@ -29,7 +29,7 @@ export default function BookPage() {
           <h1 className="text-[2.1rem] font-semibold tracking-[-0.035em] text-white sm:text-5xl">
             Schedule a <span className="text-gradient-gold">Call</span>
           </h1>
-          <p className="mx-auto mt-3 max-w-lg text-[17px] leading-relaxed text-white/80">
+          <p className="mx-auto mt-3 max-w-lg text-[17px] leading-relaxed text-white/80 md:max-w-none md:whitespace-nowrap">
             Pick a time that suits you. Tell us how your schedules work and we will build them for you.
           </p>
           <ul className="mx-auto mt-7 inline-flex flex-col gap-3 text-left text-[16px] leading-snug text-white/90 sm:text-[17px]">
