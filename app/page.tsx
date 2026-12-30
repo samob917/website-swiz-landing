@@ -225,9 +225,9 @@ export default function HomePage() {
       {/* ───────────────────────── The difference ───────────────────────── */}
       <section className="hero-background relative overflow-hidden py-20 sm:py-24">
         <div className="relative z-10 mx-auto max-w-6xl px-5 sm:px-6 lg:px-8">
-          <Reveal className="mx-auto max-w-2xl text-center">
+          <Reveal className="mx-auto max-w-4xl text-center">
             <p className="eyebrow on-dark">The difference</p>
-            <h2 className="mt-4 text-[1.85rem] font-semibold leading-[1.1] tracking-[-0.03em] text-white sm:text-[2.5rem]">
+            <h2 className="mt-4 text-[1.85rem] font-semibold leading-[1.1] tracking-[-0.03em] text-white sm:text-[2.5rem] lg:whitespace-nowrap">
               Not software. <span className="text-gradient-gold">A team that builds it for you.</span>
             </h2>
           </Reveal>
