@@ -54,6 +54,25 @@ const nextConfig = {
             { source: "/blog/best-doctor-scheduling-software", destination: "/blog/residency-scheduling-tools-review", permanent: true },
             { source: "/blog/healthcare-staff-scheduling-tools", destination: "/blog/compare-physician-scheduling-tools", permanent: true },
             { source: "/blog/best-software-hospital-scheduling", destination: "/blog/compare-physician-scheduling-tools", permanent: true },
+            // Dec 2026 consolidation: near-duplicate posts merged into one post per
+            // search, or into the use page that already targets that search.
+            { source: "/blog/best-scheduling-tools-residency", destination: "/blog/residency-scheduling-tools-review", permanent: true },
+            { source: "/blog/residency-block-schedule-tools", destination: "/blog/residency-scheduling-tools-review", permanent: true },
+            { source: "/blog/residency-call-scheduling-tools", destination: "/blog/residency-call-scheduling-software", permanent: true },
+            { source: "/blog/best-call-scheduling-tools-acgme", destination: "/blog/residency-call-scheduling-software", permanent: true },
+            { source: "/blog/best-residency-scheduling-tools", destination: "/blog/residency-call-scheduling-software", permanent: true },
+            { source: "/blog/best-tools-residency-scheduling", destination: "/blog/best-scheduling-tools-acgme", permanent: true },
+            { source: "/blog/attending-physician-scheduling-tools-compared", destination: "/blog/compare-physician-scheduling-tools", permanent: true },
+            { source: "/blog/best-physician-scheduling-tools", destination: "/blog/compare-physician-scheduling-tools", permanent: true },
+            { source: "/blog/acgme-residency-scheduling", destination: "/blog/acgme-compliant-schedule-tips", permanent: true },
+            { source: "/blog/building-acgme-call-schedules", destination: "/blog/acgme-duty-hours-call-rules", permanent: true },
+            { source: "/blog/family-medicine-residency-scheduling-tools", destination: "/blog/acgme-family-medicine-scheduling-rules", permanent: true },
+            { source: "/blog/qgenda-alternatives-comparison", destination: "/uses/qgenda-alternative", permanent: true },
+            { source: "/blog/compare-acgme-call-scheduling-tools", destination: "/uses/amion-alternative", permanent: true },
+            { source: "/blog/best-on-call-scheduling-software", destination: "/uses/on-call-scheduling-software", permanent: true },
+            { source: "/blog/compare-acgme-scheduling-tools", destination: "/uses/acgme-compliant-scheduling-software", permanent: true },
+            { source: "/blog/best-schedule-generators-for-residency", destination: "/uses/on-call-schedule-generator", permanent: true },
+            { source: "/blog/qgenda-vs-shiftadmin-pricing", destination: "/uses/qgenda-alternative", permanent: true },
           ]
         : [
             // Blog hidden: every blog URL lands on the homepage, as before.
