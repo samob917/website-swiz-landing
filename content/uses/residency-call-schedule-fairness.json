@@ -27,11 +27,11 @@
         "question": "Why is building a fair call schedule so difficult manually?"
       },
       {
-        "answer": "Scheduling Wizard is a done-for-you managed service, not software you operate yourself. Programs submit their rules and receive finished, ready-to-publish call schedules as Excel or Google Sheets, or on a custom live view we build for you. There is no platform to learn and no annual retraining when chief residents rotate. The finished schedules can be uploaded directly to your publishing platform for day-to-day access.",
+        "answer": "Scheduling Wizard is a done-for-you managed service, not software you operate yourself. Programs submit their rules and receive finished, ready-to-publish call schedules as Excel or Google Sheets, or in a custom interface we build for you. There is no platform to learn and no annual retraining when chief residents rotate. The finished schedules can be uploaded directly to your publishing platform for day-to-day access.",
         "question": "How is Scheduling Wizard different from self-service scheduling software?"
       },
       {
-        "answer": "Scheduling Wizard's expert schedulers do this full time to produce your finished schedule. Programs do not interact with any software interface. You submit your rules, and Scheduling Wizard builds the schedule and delivers completed schedules as Excel or Google Sheets, or on a custom live view we build for you.",
+        "answer": "Scheduling Wizard's expert schedulers do this full time to produce your finished schedule. Programs do not interact with any software interface. You submit your rules, and Scheduling Wizard builds the schedule and delivers completed schedules as Excel or Google Sheets, or in a custom interface we build for you.",
         "question": "Who builds the call schedules at Scheduling Wizard?"
       },
       {
@@ -117,10 +117,10 @@
           "eyebrow": "What You Get",
           "highlights": [
             "Excel or Google Sheets, your format",
-            "Or a custom live view we build for you",
+            "Or a custom interface we build for you",
             "Mid-year rebuilds are not billed separately"
           ],
-          "description": "Schedules come back in the format your program asks for, as Excel or Google Sheets, or on a custom live view we build for you. When someone goes on leave, a rotation changes or coverage shifts mid-year, we rebuild around it. Major redrafts are part of the engagement rather than a change order, which is the difference between a finished schedule and a draft you maintain."
+          "description": "Schedules come back in the format your program asks for, as Excel or Google Sheets, or in a custom interface we build for you. When someone goes on leave, a rotation changes or coverage shifts mid-year, we rebuild around it. Major redrafts are part of the engagement rather than a change order, which is the difference between a finished schedule and a draft you maintain."
         }
       ],
       "title": "Built for Fair Residency Call Scheduling",
@@ -146,7 +146,7 @@
     },
     "solution": {
       "title": "Fairness Built Into Every Schedule",
-      "description": "Submit your program's rules, call fairness targets, resident preferences, and ACGME rules to Scheduling Wizard. Our schedulers produce finished, compliant call schedules delivered as Excel or Google Sheets, or on a custom live view we build for you. No software to learn, no fairness arguments to referee."
+      "description": "Submit your program's rules, call fairness targets, resident preferences, and ACGME rules to Scheduling Wizard. Our schedulers produce finished, compliant call schedules delivered as Excel or Google Sheets, or in a custom interface we build for you. No software to learn, no fairness arguments to referee."
     },
     "metaTitle": "Fair Residency Call Schedules | Built to Your Rules",
     "metaDescription": "Residency call schedule fairness is hard to get right by hand. Our managed service builds your call schedule with call equity worked out and the ACGME rules applied."

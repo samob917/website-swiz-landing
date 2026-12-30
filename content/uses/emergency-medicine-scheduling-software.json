@@ -19,11 +19,11 @@
         "question": "Is Scheduling Wizard compliant with ACGME rules for emergency medicine?"
       },
       {
-        "answer": "Most emergency medicine scheduling software is self-service, meaning a chief resident must learn the platform, enter all the rules, and troubleshoot conflicts themselves. Scheduling Wizard is a managed service. Programs submit their rules and receive finished schedules, built to your rules, as Excel or Google Sheets, or on a custom live view we build for you. There is no software to learn and no platform to operate.",
+        "answer": "Most emergency medicine scheduling software is self-service, meaning a chief resident must learn the platform, enter all the rules, and troubleshoot conflicts themselves. Scheduling Wizard is a managed service. Programs submit their rules and receive finished schedules, built to your rules, as Excel or Google Sheets, or in a custom interface we build for you. There is no software to learn and no platform to operate.",
         "question": "How is Scheduling Wizard different from other emergency medicine scheduling software?"
       },
       {
-        "answer": "Scheduling Wizard generates block and rotation schedules, call schedules, clinic schedules, and attending schedules for emergency medicine programs. All schedule types are built together, so that a change in one does not create conflicts in another. Finished schedules are delivered as Excel or Google Sheets, or on a custom live view we build for you.",
+        "answer": "Scheduling Wizard generates block and rotation schedules, call schedules, clinic schedules, and attending schedules for emergency medicine programs. All schedule types are built together, so that a change in one does not create conflicts in another. Finished schedules are delivered as Excel or Google Sheets, or in a custom interface we build for you.",
         "question": "What types of EM schedules does Scheduling Wizard generate?"
       },
       {
@@ -85,9 +85,9 @@
           "highlights": [
             "No software to learn",
             "Schedules delivered as Excel or Google Sheets",
-            "Or a custom live view we build"
+            "Or a custom interface we build"
           ],
-          "description": "Unlike self-service emergency medicine scheduling software, Scheduling Wizard operates as a fully managed service. Submit your rules and receive finished schedules, built to your rules, as Excel or Google Sheets, or on a custom live view we build for you. The schedules are built by our team, who do this full time."
+          "description": "Unlike self-service emergency medicine scheduling software, Scheduling Wizard operates as a fully managed service. Submit your rules and receive finished schedules, built to your rules, as Excel or Google Sheets, or in a custom interface we build for you. The schedules are built by our team, who do this full time."
         },
         {
           "id": "institutional-continuity",
@@ -117,10 +117,10 @@
           "eyebrow": "What You Get",
           "highlights": [
             "Excel or Google Sheets, your format",
-            "Or a custom live view we build for you",
+            "Or a custom interface we build for you",
             "Mid-year rebuilds are not billed separately"
           ],
-          "description": "Schedules come back in the format your program asks for, as Excel or Google Sheets, or on a custom live view we build for you. When someone goes on leave, a rotation changes or coverage shifts mid-year, we rebuild around it. Major redrafts are part of the engagement rather than a change order, which is the difference between a finished schedule and a draft you maintain."
+          "description": "Schedules come back in the format your program asks for, as Excel or Google Sheets, or in a custom interface we build for you. When someone goes on leave, a rotation changes or coverage shifts mid-year, we rebuild around it. Major redrafts are part of the engagement rather than a change order, which is the difference between a finished schedule and a draft you maintain."
         }
       ],
       "title": "Built for Emergency Medicine Scheduling",
@@ -146,7 +146,7 @@
     },
     "solution": {
       "title": "Scheduling Wizard Delivers Your EM Schedules",
-      "description": "Submit your emergency medicine program's rules and receive finished, ACGME-compliant block, call, and attending schedules as Excel or Google Sheets, or on a custom live view we build for you. No software to learn. No annual retraining. Subspecialty-specific compliance rules are built into the schedule as it is created, not manually checked after the fact."
+      "description": "Submit your emergency medicine program's rules and receive finished, ACGME-compliant block, call, and attending schedules as Excel or Google Sheets, or in a custom interface we build for you. No software to learn. No annual retraining. Subspecialty-specific compliance rules are built into the schedule as it is created, not manually checked after the fact."
     },
     "metaTitle": "Emergency Medicine Scheduling Software | Done For You",
     "metaDescription": "Emergency medicine scheduling software can be a burden on chief residents. Scheduling Wizard is a managed service that builds the schedule for you, to your rules and the ACGME requirements."

@@ -15,7 +15,7 @@
     },
     "faq": [
       {
-        "answer": "Residency scheduling software helps programs build and manage rotation, call, and clinic schedules for residents. Most tools are self-service platforms that require someone to learn and operate them. Scheduling Wizard is different: it is a managed service, not a self-service platform. Programs submit their rules and receive finished schedules, built to your rules, as Excel or Google Sheets, or on a custom live view we build for you. There is no software to learn, no dashboard to manage, and no annual retraining needed when chief residents rotate.",
+        "answer": "Residency scheduling software helps programs build and manage rotation, call, and clinic schedules for residents. Most tools are self-service platforms that require someone to learn and operate them. Scheduling Wizard is different: it is a managed service, not a self-service platform. Programs submit their rules and receive finished schedules, built to your rules, as Excel or Google Sheets, or in a custom interface we build for you. There is no software to learn, no dashboard to manage, and no annual retraining needed when chief residents rotate.",
         "question": "What is residency scheduling software and how does Scheduling Wizard differ?"
       },
       {
@@ -23,11 +23,11 @@
         "question": "How does Scheduling Wizard handle the ACGME duty hour rules?"
       },
       {
-        "answer": "Scheduling Wizard generates four types of schedules: Block or rotation schedules, Call schedules with fair call distribution, Clinic schedules, and Attending schedules. All four are built together, so conflicts between schedule types are resolved before the final schedule is delivered. The output is delivered as Excel or Google Sheets, or on a custom live view we build for you, ready for your existing publishing platform.",
+        "answer": "Scheduling Wizard generates four types of schedules: Block or rotation schedules, Call schedules with fair call distribution, Clinic schedules, and Attending schedules. All four are built together, so conflicts between schedule types are resolved before the final schedule is delivered. The output is delivered as Excel or Google Sheets, or in a custom interface we build for you, ready for your existing publishing platform.",
         "question": "What types of schedules does Scheduling Wizard generate for residency programs?"
       },
       {
-        "answer": "No. It is entirely up to you. We build the schedule either way, and deliver it in the format and structure you want: Excel or Google Sheets, or a custom live view we build for you if that is useful. Many programs keep the platform they already have for day-to-day viewing and upload our schedules straight into it; others use the live view, or both. Whatever works best for your program.",
+        "answer": "No. It is entirely up to you. We build the schedule either way, and deliver it in the format and structure you want: Excel or Google Sheets, or a custom interface we build for you if that is useful. Many programs keep the platform they already have for day-to-day viewing and upload our schedules straight into it; others use the custom interface, or both. Whatever works best for your program.",
         "question": "Do we need to replace the platform we use now to use Scheduling Wizard?"
       },
       {
@@ -73,10 +73,10 @@
           "eyebrow": "Managed Service",
           "highlights": [
             "Submit rules, receive finished schedules",
-            "Delivered as Excel or Google Sheets, or on a custom live view we build for you",
+            "Delivered as Excel or Google Sheets, or in a custom interface we build for you",
             "No platform or training required"
           ],
-          "description": "Unlike self-service residency scheduling software, Scheduling Wizard is a done-for-you managed service. Your team submits rules and receives finished schedules, built to your rules, as Excel or Google Sheets, or on a custom live view we build for you. The schedules are built by our team, who do this full time."
+          "description": "Unlike self-service residency scheduling software, Scheduling Wizard is a done-for-you managed service. Your team submits rules and receives finished schedules, built to your rules, as Excel or Google Sheets, or in a custom interface we build for you. The schedules are built by our team, who do this full time."
         },
         {
           "id": "institutional-continuity",
@@ -117,10 +117,10 @@
           "eyebrow": "What You Get",
           "highlights": [
             "Excel or Google Sheets, your format",
-            "Or a custom live view we build for you",
+            "Or a custom interface we build for you",
             "Mid-year rebuilds are not billed separately"
           ],
-          "description": "Schedules come back in the format your program asks for, as Excel or Google Sheets, or on a custom live view we build for you. When someone goes on leave, a rotation changes or coverage shifts mid-year, we rebuild around it. Major redrafts are part of the engagement rather than a change order, which is the difference between a finished schedule and a draft you maintain."
+          "description": "Schedules come back in the format your program asks for, as Excel or Google Sheets, or in a custom interface we build for you. When someone goes on leave, a rotation changes or coverage shifts mid-year, we rebuild around it. Major redrafts are part of the engagement rather than a change order, which is the difference between a finished schedule and a draft you maintain."
         }
       ],
       "title": "Built for Residency and Fellowship Scheduling",
@@ -146,7 +146,7 @@
     },
     "solution": {
       "title": "Scheduling Wizard Delivers Your Schedules Done Right",
-      "description": "Submit your program's rules (rotation requirements, subspecialty ACGME rules, resident preferences, and call fairness targets) and receive finished schedules, built to your rules, as Excel or Google Sheets, or on a custom live view we build for you. No software to learn. No annual retraining when chiefs rotate. A managed service built specifically for GME."
+      "description": "Submit your program's rules (rotation requirements, subspecialty ACGME rules, resident preferences, and call fairness targets) and receive finished schedules, built to your rules, as Excel or Google Sheets, or in a custom interface we build for you. No software to learn. No annual retraining when chiefs rotate. A managed service built specifically for GME."
     },
     "metaTitle": "Residency Scheduling Software | Built For You",
     "metaDescription": "Residency scheduling software, run for you. Send us your rules and we deliver complete block, call, clinic and attending schedules, built to the ACGME requirements."

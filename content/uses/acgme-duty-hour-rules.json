@@ -35,7 +35,7 @@
         "question": "How do subspecialty ACGME duty hour rules differ across programs?"
       },
       {
-        "answer": "Yes. You can keep Amion for the day to day. We deliver the finished schedule as Excel or Google Sheets and you upload it to Amion the way you do today, or we build you a custom live view if you would rather have that. We build the schedule that goes into Amion, the part that is probably being built by hand in Excel today.",
+        "answer": "Yes. You can keep Amion for the day to day. We deliver the finished schedule as Excel or Google Sheets and you upload it to Amion the way you do today, or we build you a custom interface if you would rather have that. We build the schedule that goes into Amion, the part that is probably being built by hand in Excel today.",
         "question": "Can Scheduling Wizard work with our Amion system?"
       }
     ],
@@ -76,7 +76,7 @@
             "Delivered ready to publish",
             "No software training required"
           ],
-          "description": "Programs submit their rules and receive finished schedules, built to your rules, as Excel or Google Sheets, or on a custom live view we build for you. There is no platform to operate or software to train incoming chiefs on. Scheduling Wizard does the building. The schedules are built by our team, who do this full time."
+          "description": "Programs submit their rules and receive finished schedules, built to your rules, as Excel or Google Sheets, or in a custom interface we build for you. There is no platform to operate or software to train incoming chiefs on. Scheduling Wizard does the building. The schedules are built by our team, who do this full time."
         },
         {
           "id": "institutional-continuity",
@@ -117,10 +117,10 @@
           "eyebrow": "What You Get",
           "highlights": [
             "Excel or Google Sheets, your format",
-            "Or a custom live view we build for you",
+            "Or a custom interface we build for you",
             "Mid-year rebuilds are not billed separately"
           ],
-          "description": "Schedules come back in the format your program asks for, as Excel or Google Sheets, or on a custom live view we build for you. When someone goes on leave, a rotation changes or coverage shifts mid-year, we rebuild around it. Major redrafts are part of the engagement rather than a change order, which is the difference between a finished schedule and a draft you maintain."
+          "description": "Schedules come back in the format your program asks for, as Excel or Google Sheets, or in a custom interface we build for you. When someone goes on leave, a rotation changes or coverage shifts mid-year, we rebuild around it. Major redrafts are part of the engagement rather than a change order, which is the difference between a finished schedule and a draft you maintain."
         }
       ],
       "title": "Built Around Your Program’s Rules",
@@ -146,7 +146,7 @@
     },
     "solution": {
       "title": "Compliance Built Into Every Schedule",
-      "description": "Scheduling Wizard operates as a done-for-you managed service. Submit your program's rules and receive finished Block, Call, Clinic, and Attending schedules as Excel or Google Sheets, or on a custom live view we build for you, with ACGME duty hour compliance built into the schedule as it is created, not manually checked after the fact. The subspecialty requirements you tell us apply are built in too."
+      "description": "Scheduling Wizard operates as a done-for-you managed service. Submit your program's rules and receive finished Block, Call, Clinic, and Attending schedules as Excel or Google Sheets, or in a custom interface we build for you, with ACGME duty hour compliance built into the schedule as it is created, not manually checked after the fact. The subspecialty requirements you tell us apply are built in too."
     },
     "metaTitle": "ACGME Duty Hour Rules | Compliance Built In",
     "metaDescription": "The ACGME duty hour rules, explained, and built into the schedule for you. Send us your program's rules and we build to them."

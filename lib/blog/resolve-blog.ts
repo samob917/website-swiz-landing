@@ -65,7 +65,6 @@ function readAll(): BlogPost[] {
   }
   return files
     .map((f) => JSON.parse(fs.readFileSync(path.join(DIR, f), "utf8")) as BlogPost)
-    .filter((p) => p.publish !== false)
     .sort((a, b) => {
       const at = a.publishedAt ? Date.parse(a.publishedAt) : 0
       const bt = b.publishedAt ? Date.parse(b.publishedAt) : 0
@@ -80,7 +79,9 @@ let cache: BlogPost[] | null = null
 const loaded = () => (cache ??= readAll())
 
 function released(now = new Date()): BlogPost[] {
+  // publish:false posts never appear, and links to them are unwrapped too.
   const posts = loaded().filter((p) => {
+    if (p.publish === false) return false
     const r = releaseDate(p)
     return !r || r.getTime() <= now.getTime()
   })

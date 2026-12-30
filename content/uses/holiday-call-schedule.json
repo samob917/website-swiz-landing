@@ -23,15 +23,15 @@
         "question": "Is the holiday call schedule ACGME compliant for my residency subspecialty?"
       },
       {
-        "answer": "Turnaround depends on your program's complexity and the rules submitted. Programs submit their scheduling rules to Scheduling Wizard, and the managed service builds the schedule and delivers the finished schedule as Excel or Google Sheets, or on a custom live view we build for you. Because our team does the build rather than your chief doing it by hand, it turns around faster.",
+        "answer": "Turnaround depends on your program's complexity and the rules submitted. Programs submit their scheduling rules to Scheduling Wizard, and the managed service builds the schedule and delivers the finished schedule as Excel or Google Sheets, or in a custom interface we build for you. Because our team does the build rather than your chief doing it by hand, it turns around faster.",
         "question": "How long does it take to receive a finished holiday call schedule?"
       },
       {
-        "answer": "Scheduling Wizard delivers finished schedules as Excel or Google Sheets files, and can build a custom live view for your program if you want one. The files are ready to use immediately and can be uploaded directly to the platform your program already uses, for day-to-day access by residents and attendings.",
+        "answer": "Scheduling Wizard delivers finished schedules as Excel or Google Sheets files, and can build a custom interface for your program if you want one. The files are ready to use immediately and can be uploaded directly to the platform your program already uses, for day-to-day access by residents and attendings.",
         "question": "What format is the holiday call schedule delivered in?"
       },
       {
-        "answer": "No. Scheduling Wizard is a managed service, not self-service software. Chief residents submit their program rules and receive a finished holiday call schedule back as Excel or Google Sheets, or on a custom live view we build for you. There is no platform or dashboard to learn. This also means institutional scheduling knowledge persists with Scheduling Wizard year over year, so new chief residents don't start from scratch when they rotate into the role.",
+        "answer": "No. Scheduling Wizard is a managed service, not self-service software. Chief residents submit their program rules and receive a finished holiday call schedule back as Excel or Google Sheets, or in a custom interface we build for you. There is no platform or dashboard to learn. This also means institutional scheduling knowledge persists with Scheduling Wizard year over year, so new chief residents don't start from scratch when they rotate into the role.",
         "question": "Do chief residents need to learn new software to use Scheduling Wizard?"
       },
       {
@@ -107,9 +107,9 @@
           "highlights": [
             "No software to learn",
             "Delivered ready to use",
-            "Or a custom live view we build"
+            "Or a custom interface we build"
           ],
-          "description": "Scheduling Wizard operates as a done-for-you managed service. Submit your rules and receive a finished holiday call schedule as Excel or Google Sheets, or on a custom live view we build for you. The schedules are built by our team, who do this full time."
+          "description": "Scheduling Wizard operates as a done-for-you managed service. Submit your rules and receive a finished holiday call schedule as Excel or Google Sheets, or in a custom interface we build for you. The schedules are built by our team, who do this full time."
         },
         {
           "id": "redrafts-included",
@@ -117,10 +117,10 @@
           "eyebrow": "What You Get",
           "highlights": [
             "Excel or Google Sheets, your format",
-            "Or a custom live view we build for you",
+            "Or a custom interface we build for you",
             "Mid-year rebuilds are not billed separately"
           ],
-          "description": "Schedules come back in the format your program asks for, as Excel or Google Sheets, or on a custom live view we build for you. When someone goes on leave, a rotation changes or coverage shifts mid-year, we rebuild around it. Major redrafts are part of the engagement rather than a change order, which is the difference between a finished schedule and a draft you maintain."
+          "description": "Schedules come back in the format your program asks for, as Excel or Google Sheets, or in a custom interface we build for you. When someone goes on leave, a rotation changes or coverage shifts mid-year, we rebuild around it. Major redrafts are part of the engagement rather than a change order, which is the difference between a finished schedule and a draft you maintain."
         }
       ],
       "title": "Built for Holiday Call Scheduling Complexity",
@@ -146,7 +146,7 @@
     },
     "solution": {
       "title": "A Fair Holiday Call Schedule Delivered to You",
-      "description": "Submit your program rules (holiday coverage requirements, resident preferences, ACGME duty hour rules, and fairness targets) and our team delivers a finished, compliant holiday call schedule as Excel or Google Sheets, or on a custom live view we build for you. No software to learn, no annual retraining when chiefs rotate."
+      "description": "Submit your program rules (holiday coverage requirements, resident preferences, ACGME duty hour rules, and fairness targets) and our team delivers a finished, compliant holiday call schedule as Excel or Google Sheets, or in a custom interface we build for you. No software to learn, no annual retraining when chiefs rotate."
     },
     "metaTitle": "Residency Holiday Call Schedule | Built For You",
     "metaDescription": "Holiday call schedule planning for residency programs, built for you. Send us your rules and we deliver a fair, balanced holiday call schedule built to the ACGME rules."

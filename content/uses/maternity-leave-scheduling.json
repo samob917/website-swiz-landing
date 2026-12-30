@@ -31,7 +31,7 @@
         "question": "What schedule types are affected by maternity leave and does SW handle all of them?"
       },
       {
-        "answer": "Programs submit their scheduling rules, rotation requirements, ACGME rules, resident preferences, coverage minimums, and the specifics of the maternity leave (dates, affected resident, any accommodation requirements). Scheduling Wizard builds the schedule from there and delivers the finished schedule as Excel or Google Sheets, or on a custom live view we build for you, ready for whatever platform you already use.",
+        "answer": "Programs submit their scheduling rules, rotation requirements, ACGME rules, resident preferences, coverage minimums, and the specifics of the maternity leave (dates, affected resident, any accommodation requirements). Scheduling Wizard builds the schedule from there and delivers the finished schedule as Excel or Google Sheets, or in a custom interface we build for you, ready for whatever platform you already use.",
         "question": "What does the program need to submit to get a revised schedule?"
       },
       {
@@ -106,10 +106,10 @@
           "eyebrow": "Managed Service",
           "highlights": [
             "Submit rules, receive schedules",
-            "Delivered as Excel or Google Sheets, or on a custom live view we build for you",
+            "Delivered as Excel or Google Sheets, or in a custom interface we build for you",
             "No scheduling software to operate"
           ],
-          "description": "Scheduling Wizard is a done-for-you service. Submit your rules and leave details, and our schedulers deliver finished schedules as Excel or Google Sheets, or on a custom live view we build for you. The schedules are built by our team, who do this full time."
+          "description": "Scheduling Wizard is a done-for-you service. Submit your rules and leave details, and our schedulers deliver finished schedules as Excel or Google Sheets, or in a custom interface we build for you. The schedules are built by our team, who do this full time."
         },
         {
           "id": "redrafts-included",
@@ -117,10 +117,10 @@
           "eyebrow": "What You Get",
           "highlights": [
             "Excel or Google Sheets, your format",
-            "Or a custom live view we build for you",
+            "Or a custom interface we build for you",
             "Mid-year rebuilds are not billed separately"
           ],
-          "description": "Schedules come back in the format your program asks for, as Excel or Google Sheets, or on a custom live view we build for you. When someone goes on leave, a rotation changes or coverage shifts mid-year, we rebuild around it. Major redrafts are part of the engagement rather than a change order, which is the difference between a finished schedule and a draft you maintain."
+          "description": "Schedules come back in the format your program asks for, as Excel or Google Sheets, or in a custom interface we build for you. When someone goes on leave, a rotation changes or coverage shifts mid-year, we rebuild around it. Major redrafts are part of the engagement rather than a change order, which is the difference between a finished schedule and a draft you maintain."
         }
       ],
       "title": "Built for Real Scheduling Complexity",
@@ -146,7 +146,7 @@
     },
     "solution": {
       "title": "A Done-For-You Schedule That Absorbs Leave",
-      "description": "Submit your program's rules, including the maternity leave details, and our team rebuilds your ACGME-compliant block, call, and clinic schedules. You receive finished schedules as Excel or Google Sheets, or on a custom live view we build for you, ready to publish. No software to learn, no manual reshuffling."
+      "description": "Submit your program's rules, including the maternity leave details, and our team rebuilds your ACGME-compliant block, call, and clinic schedules. You receive finished schedules as Excel or Google Sheets, or in a custom interface we build for you, ready to publish. No software to learn, no manual reshuffling."
     },
     "metaTitle": "Maternity Leave Residency Scheduling | Rebuilt For You",
     "metaDescription": "Maternity leave residency scheduling, handled. Our managed service rebuilds the schedule around a resident's leave, with coverage and fairness held, and nothing for your chief to redo."

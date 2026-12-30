@@ -15,7 +15,7 @@
     },
     "faq": [
       {
-        "answer": "Physician scheduling software typically refers to self-service tools that require your team to learn, configure, and operate a platform. Scheduling Wizard takes a different approach entirely: it is a managed service where your program submits its rules and receives finished schedules, built to your rules, delivered as Excel or Google Sheets, or on a custom live view we build for you. There is no software for your team to learn or maintain. This done-for-you model removes the operator burden from chief residents and coordinators entirely.",
+        "answer": "Physician scheduling software typically refers to self-service tools that require your team to learn, configure, and operate a platform. Scheduling Wizard takes a different approach entirely: it is a managed service where your program submits its rules and receives finished schedules, built to your rules, delivered as Excel or Google Sheets, or in a custom interface we build for you. There is no software for your team to learn or maintain. This done-for-you model removes the operator burden from chief residents and coordinators entirely.",
         "question": "What is physician scheduling software and how does Scheduling Wizard differ?"
       },
       {
@@ -27,7 +27,7 @@
         "question": "What types of physician schedules does Scheduling Wizard produce?"
       },
       {
-        "answer": "Yes. It is entirely up to you. We build the schedule either way, and deliver it in the format and structure you want: Excel or Google Sheets, or a custom live view we build for you if that is useful. Many programs keep the platform they already have for day-to-day viewing and upload our schedules straight into it; others use the live view, or both. Whatever works best for your program.",
+        "answer": "Yes. It is entirely up to you. We build the schedule either way, and deliver it in the format and structure you want: Excel or Google Sheets, or a custom interface we build for you if that is useful. Many programs keep the platform they already have for day-to-day viewing and upload our schedules straight into it; others use the custom interface, or both. Whatever works best for your program.",
         "question": "Can Scheduling Wizard work alongside the tools you already use?"
       },
       {
@@ -41,7 +41,7 @@
     ],
     "hero": {
       "title": "Physician Scheduling, Built For You",
-      "description": "Send us your rules and receive finished schedules, built to your rules, as Excel or Google Sheets, or on a custom live view we build for you."
+      "description": "Send us your rules and receive finished schedules, built to your rules, as Excel or Google Sheets, or in a custom interface we build for you."
     },
     "features": {
       "items": [
@@ -65,7 +65,7 @@
             "Finished schedules delivered",
             "Expert schedulers handle complexity"
           ],
-          "description": "Unlike self-service physician scheduling software, Scheduling Wizard handles the entire scheduling process. Submit your rules and receive finished schedules as Excel or Google Sheets, or on a custom live view we build for you, no software to operate, no learning curve, no annual retraining. The schedules are built by our team, who do this full time."
+          "description": "Unlike self-service physician scheduling software, Scheduling Wizard handles the entire scheduling process. Submit your rules and receive finished schedules as Excel or Google Sheets, or in a custom interface we build for you, no software to operate, no learning curve, no annual retraining. The schedules are built by our team, who do this full time."
         },
         {
           "id": "block-scheduling",
@@ -106,10 +106,10 @@
           "eyebrow": "What You Get",
           "highlights": [
             "Excel or Google Sheets, your format",
-            "Or a custom live view we build for you",
+            "Or a custom interface we build for you",
             "Mid-year rebuilds are not billed separately"
           ],
-          "description": "Schedules come back in the format your program asks for, as Excel or Google Sheets, or on a custom live view we build for you. When someone goes on leave, a rotation changes or coverage shifts mid-year, we rebuild around it. Major redrafts are part of the engagement rather than a change order, which is the difference between a finished schedule and a draft you maintain."
+          "description": "Schedules come back in the format your program asks for, as Excel or Google Sheets, or in a custom interface we build for you. When someone goes on leave, a rotation changes or coverage shifts mid-year, we rebuild around it. Major redrafts are part of the engagement rather than a change order, which is the difference between a finished schedule and a draft you maintain."
         }
       ],
       "title": "Built for Physician and Residency Scheduling",
@@ -135,7 +135,7 @@
     },
     "solution": {
       "title": "Your Schedules Built and Delivered by Experts",
-      "description": "Scheduling Wizard is a done-for-you managed service, not another tool to learn. Send us your rules and receive finished Block, Call, Clinic and Attending schedules as Excel or Google Sheets, or on a custom live view we build for you. No platform to navigate. No retraining when chiefs rotate."
+      "description": "Scheduling Wizard is a done-for-you managed service, not another tool to learn. Send us your rules and receive finished Block, Call, Clinic and Attending schedules as Excel or Google Sheets, or in a custom interface we build for you. No platform to navigate. No retraining when chiefs rotate."
     },
     "metaTitle": "Physician Scheduling Software | Built For You",
     "metaDescription": "Physician scheduling software, delivered as a service. Send us your rules and we build the finished schedules, for residency and fellowship programs, provider groups and private practices."

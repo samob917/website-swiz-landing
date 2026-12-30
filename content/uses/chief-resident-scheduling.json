@@ -5,7 +5,7 @@
   "title": "Chief Resident Scheduling | Done-For-You Service",
   "description": "Chief resident scheduling can be overwhelming. Scheduling Wizard is a managed service that builds your schedules for you, to the ACGME requirements.",
   "h1": "Chief Resident Scheduling, Done For You",
-  "paragraph": "With Scheduling Wizard, you submit your rules and our experts deliver a complete schedule built to the ACGME requirements, as Excel or Google Sheets, or on a custom live view we build for you.",
+  "paragraph": "With Scheduling Wizard, you submit your rules and our experts deliver a complete schedule built to the ACGME requirements, as Excel or Google Sheets, or in a custom interface we build for you.",
   "category": "role",
   "data": {
     "cta": {
@@ -23,7 +23,7 @@
         "question": "How does Scheduling Wizard handle ACGME duty hour compliance for chief residents?"
       },
       {
-        "answer": "No. Scheduling Wizard is a managed service, not self-service software. Chief residents submit their program's rules and receive finished schedules, built to your rules, as Excel or Google Sheets, or on a custom live view we build for you. There is no platform to log into, no interface to learn, and no onboarding burden. The finished schedule goes into whatever platform you already publish through.",
+        "answer": "No. Scheduling Wizard is a managed service, not self-service software. Chief residents submit their program's rules and receive finished schedules, built to your rules, as Excel or Google Sheets, or in a custom interface we build for you. There is no platform to log into, no interface to learn, and no onboarding burden. The finished schedule goes into whatever platform you already publish through.",
         "question": "Do chief residents need to learn new software to use Scheduling Wizard?"
       },
       {
@@ -65,7 +65,7 @@
             "Rules in, schedules out",
             "Ready-to-publish delivery"
           ],
-          "description": "Chief residents submit their rules and receive finished schedules, built to your rules, as Excel or Google Sheets, or on a custom live view we build for you. No platform to log into, no software to learn, and no annual retraining cycle when the next chief takes over. The schedules are built by our team, who do this full time."
+          "description": "Chief residents submit their rules and receive finished schedules, built to your rules, as Excel or Google Sheets, or in a custom interface we build for you. No platform to log into, no software to learn, and no annual retraining cycle when the next chief takes over. The schedules are built by our team, who do this full time."
         },
         {
           "id": "acgme-compliance",
@@ -117,10 +117,10 @@
           "eyebrow": "What You Get",
           "highlights": [
             "Excel or Google Sheets, your format",
-            "Or a custom live view we build for you",
+            "Or a custom interface we build for you",
             "Mid-year rebuilds are not billed separately"
           ],
-          "description": "Schedules come back in the format your program asks for, as Excel or Google Sheets, or on a custom live view we build for you. When someone goes on leave, a rotation changes or coverage shifts mid-year, we rebuild around it. Major redrafts are part of the engagement rather than a change order, which is the difference between a finished schedule and a draft you maintain."
+          "description": "Schedules come back in the format your program asks for, as Excel or Google Sheets, or in a custom interface we build for you. When someone goes on leave, a rotation changes or coverage shifts mid-year, we rebuild around it. Major redrafts are part of the engagement rather than a change order, which is the difference between a finished schedule and a draft you maintain."
         }
       ],
       "title": "Built for Chief Resident Scheduling",
@@ -146,7 +146,7 @@
     },
     "solution": {
       "title": "Your Chief Resident Scheduling Done by Experts",
-      "description": "Scheduling Wizard is a done-for-you managed service. Submit your program's rules (rotation requirements, ACGME rules, resident preferences, and call fairness targets) and receive finished schedules, built to your rules, as Excel or Google Sheets, or on a custom live view we build for you. No software to learn. No annual retraining when chiefs rotate."
+      "description": "Scheduling Wizard is a done-for-you managed service. Submit your program's rules (rotation requirements, ACGME rules, resident preferences, and call fairness targets) and receive finished schedules, built to your rules, as Excel or Google Sheets, or in a custom interface we build for you. No software to learn. No annual retraining when chiefs rotate."
     },
     "metaTitle": "Chief Resident Scheduling | Done-For-You Service",
     "metaDescription": "Chief resident scheduling can be overwhelming. Scheduling Wizard is a managed service that builds your schedules for you, to the ACGME requirements."
@@ -163,7 +163,7 @@
   "seoMetadata": {
     "h1": "Effortless Chief Resident Scheduling",
     "metaTitle": "Chief Resident Scheduling | Done-For-You Service",
-    "h1Paragraph": "With Scheduling Wizard, you submit your rules and our experts deliver a complete schedule built to the ACGME requirements, as Excel or Google Sheets, or on a custom live view we build for you.",
+    "h1Paragraph": "With Scheduling Wizard, you submit your rules and our experts deliver a complete schedule built to the ACGME requirements, as Excel or Google Sheets, or in a custom interface we build for you.",
     "metaDescription": "Chief resident scheduling can be overwhelming. Scheduling Wizard is a managed service that builds your schedules for you, to the ACGME requirements."
   },
   "finalMetadata": {

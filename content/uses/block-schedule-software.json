@@ -15,7 +15,7 @@
     },
     "faq": [
       {
-        "answer": "Residency block schedule software is used to build year-long rotation assignments for residents across clinical sites, PGY levels, and ACGME-required rotations. Scheduling Wizard takes this a step further as a managed service, instead of operating software yourself, you submit your program's rules and receive the finished schedule, built to the ACGME requirements, delivered as Excel or Google Sheets, or on a custom live view we build for you. No platform to learn, no configuration required.",
+        "answer": "Residency block schedule software is used to build year-long rotation assignments for residents across clinical sites, PGY levels, and ACGME-required rotations. Scheduling Wizard takes this a step further as a managed service, instead of operating software yourself, you submit your program's rules and receive the finished schedule, built to the ACGME requirements, delivered as Excel or Google Sheets, or in a custom interface we build for you. No platform to learn, no configuration required.",
         "question": "What is residency block schedule software and how does it work?"
       },
       {
@@ -27,11 +27,11 @@
         "question": "Why do chief residents struggle with building block schedules each year?"
       },
       {
-        "answer": "Yes. It is entirely up to you. We build the schedule either way, and deliver it in the format and structure you want: Excel or Google Sheets, or a custom live view we build for you if that is useful. Many programs keep the platform they already have for day-to-day viewing and upload our schedules straight into it; others use the live view, or both. Whatever works best for your program.",
+        "answer": "Yes. It is entirely up to you. We build the schedule either way, and deliver it in the format and structure you want: Excel or Google Sheets, or a custom interface we build for you if that is useful. Many programs keep the platform they already have for day-to-day viewing and upload our schedules straight into it; others use the custom interface, or both. Whatever works best for your program.",
         "question": "Can Scheduling Wizard work alongside your existing platform?"
       },
       {
-        "answer": "Scheduling Wizard produces Block/Rotation schedules, Call schedules, Clinic schedules, and Attending schedules. All schedule types are built together, so a change in one schedule type resolves dependencies in the others. Finished schedules are delivered as Excel or Google Sheets, or on a custom live view we build for you ready for immediate use.",
+        "answer": "Scheduling Wizard produces Block/Rotation schedules, Call schedules, Clinic schedules, and Attending schedules. All schedule types are built together, so a change in one schedule type resolves dependencies in the others. Finished schedules are delivered as Excel or Google Sheets, or in a custom interface we build for you ready for immediate use.",
         "question": "What types of schedules does Scheduling Wizard produce for residency programs?"
       },
       {
@@ -65,7 +65,7 @@
             "Elective preferences factored in",
             "Coverage minimums built in"
           ],
-          "description": "We build complete year-long block schedules respecting PGY-level requirements, elective preferences, coverage minimums, and ACGME rotation mandates, delivered as Excel or Google Sheets, or on a custom live view we build for you, ready for your program to publish immediately."
+          "description": "We build complete year-long block schedules respecting PGY-level requirements, elective preferences, coverage minimums, and ACGME rotation mandates, delivered as Excel or Google Sheets, or in a custom interface we build for you, ready for your program to publish immediately."
         },
         {
           "id": "acgme-compliance",
@@ -96,7 +96,7 @@
           "highlights": [
             "Submit rules, get schedules",
             "Excel or Sheets, ready to publish",
-            "Or a custom live view we build"
+            "Or a custom interface we build"
           ],
           "description": "Scheduling Wizard operates as a done-for-you managed service. Chief residents submit rules and receive finished block schedules, no platform to navigate, no scheduling software to master, no training required. The schedules are built by our team, who do this full time."
         },
@@ -106,10 +106,10 @@
           "eyebrow": "What You Get",
           "highlights": [
             "Excel or Google Sheets, your format",
-            "Or a custom live view we build for you",
+            "Or a custom interface we build for you",
             "Mid-year rebuilds are not billed separately"
           ],
-          "description": "Schedules come back in the format your program asks for, as Excel or Google Sheets, or on a custom live view we build for you. When someone goes on leave, a rotation changes or coverage shifts mid-year, we rebuild around it. Major redrafts are part of the engagement rather than a change order, which is the difference between a finished schedule and a draft you maintain."
+          "description": "Schedules come back in the format your program asks for, as Excel or Google Sheets, or in a custom interface we build for you. When someone goes on leave, a rotation changes or coverage shifts mid-year, we rebuild around it. Major redrafts are part of the engagement rather than a change order, which is the difference between a finished schedule and a draft you maintain."
         }
       ],
       "title": "Built for Residency Block Scheduling",
@@ -135,7 +135,7 @@
     },
     "solution": {
       "title": "Done For You Block Schedule Delivery",
-      "description": "Submit your program's rules (rotation requirements, PGY-level rules, resident preferences, and subspecialty-specific ACGME standards) and receive finished, compliant block schedules as Excel or Google Sheets, or on a custom live view we build for you. No software to learn, and no institutional knowledge lost when chiefs rotate."
+      "description": "Submit your program's rules (rotation requirements, PGY-level rules, resident preferences, and subspecialty-specific ACGME standards) and receive finished, compliant block schedules as Excel or Google Sheets, or in a custom interface we build for you. No software to learn, and no institutional knowledge lost when chiefs rotate."
     },
     "metaTitle": "Residency Block Schedule Software | Built For You",
     "metaDescription": "Residency block schedule software, managed for you. We take your program's own rules and deliver complete block schedules built to the ACGME requirements, with nothing for your chiefs to run."

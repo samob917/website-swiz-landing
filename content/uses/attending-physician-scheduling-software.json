@@ -15,7 +15,7 @@
     },
     "faq": [
       {
-        "answer": "Attending physician scheduling software is used to build faculty coverage schedules for residency and fellowship programs. Scheduling Wizard takes this a step further by operating as a fully managed service; your program submits its rules, and our team builds finished attending schedules to your coverage, call-equity and supervision rules and delivers them as Excel or Google Sheets, or on a custom live view we build for you. There is no platform for your team to log into or learn.",
+        "answer": "Attending physician scheduling software is used to build faculty coverage schedules for residency and fellowship programs. Scheduling Wizard takes this a step further by operating as a fully managed service; your program submits its rules, and our team builds finished attending schedules to your coverage, call-equity and supervision rules and delivers them as Excel or Google Sheets, or in a custom interface we build for you. There is no platform for your team to log into or learn.",
         "question": "What is attending physician scheduling software and how does it work?"
       },
       {
@@ -23,7 +23,7 @@
         "question": "What rules do you build an attending schedule around?"
       },
       {
-        "answer": "No. It is entirely up to you. We build the schedule either way, and deliver it in the format and structure you want: Excel or Google Sheets, or a custom live view we build for you if that is useful. Many programs keep the platform they already have for day-to-day viewing and upload our schedules straight into it; others use the live view, or both. Whatever works best for your program.",
+        "answer": "No. It is entirely up to you. We build the schedule either way, and deliver it in the format and structure you want: Excel or Google Sheets, or a custom interface we build for you if that is useful. Many programs keep the platform they already have for day-to-day viewing and upload our schedules straight into it; others use the custom interface, or both. Whatever works best for your program.",
         "question": "Does Scheduling Wizard replace the platform we use now for attending scheduling?"
       },
       {
@@ -41,7 +41,7 @@
     ],
     "hero": {
       "title": "Attending Physician Scheduling Software? We Can Build the Schedule For You",
-      "description": "Scheduling Wizard builds attending physician schedules and delivers them as Excel or Google Sheets, or on a custom live view we build for you. No software for your team to learn or operate."
+      "description": "Scheduling Wizard builds attending physician schedules and delivers them as Excel or Google Sheets, or in a custom interface we build for you. No software for your team to learn or operate."
     },
     "features": {
       "items": [
@@ -76,7 +76,7 @@
             "Zero software training required",
             "Our team does the building"
           ],
-          "description": "Unlike traditional attending physician scheduling software, Scheduling Wizard is a fully managed service. Your team submits rules and receives finished schedules as Excel or Google Sheets, or on a custom live view we build for you, no platform to log into, no tools to train on. The schedules are built by our team, who do this full time."
+          "description": "Unlike traditional attending physician scheduling software, Scheduling Wizard is a fully managed service. Your team submits rules and receives finished schedules as Excel or Google Sheets, or in a custom interface we build for you, no platform to log into, no tools to train on. The schedules are built by our team, who do this full time."
         },
         {
           "id": "institutional-continuity",
@@ -106,10 +106,10 @@
           "eyebrow": "What You Get",
           "highlights": [
             "Excel or Google Sheets, your format",
-            "Or a custom live view we build for you",
+            "Or a custom interface we build for you",
             "Mid-year rebuilds are not billed separately"
           ],
-          "description": "Schedules come back in the format your program asks for, as Excel or Google Sheets, or on a custom live view we build for you. When someone goes on leave, a rotation changes or coverage shifts mid-year, we rebuild around it. Major redrafts are part of the engagement rather than a change order, which is the difference between a finished schedule and a draft you maintain."
+          "description": "Schedules come back in the format your program asks for, as Excel or Google Sheets, or in a custom interface we build for you. When someone goes on leave, a rotation changes or coverage shifts mid-year, we rebuild around it. Major redrafts are part of the engagement rather than a change order, which is the difference between a finished schedule and a draft you maintain."
         }
       ],
       "title": "Built for Attending Physician Scheduling",
@@ -135,7 +135,7 @@
     },
     "solution": {
       "title": "Attending Schedules Built and Delivered by Experts",
-      "description": "Scheduling Wizard operates as a done-for-you managed service. Send us your rules, including attending coverage requirements, faculty preferences and any supervision the program requires, and receive finished schedules, built to your rules, as Excel or Google Sheets, or on a custom live view we build for you."
+      "description": "Scheduling Wizard operates as a done-for-you managed service. Send us your rules, including attending coverage requirements, faculty preferences and any supervision the program requires, and receive finished schedules, built to your rules, as Excel or Google Sheets, or in a custom interface we build for you."
     },
     "metaTitle": "Attending Physician Scheduling Software | Managed Service",
     "metaDescription": "Attending physician scheduling software that operates as a managed service. Send us your coverage rules and we build the finished attending schedules."

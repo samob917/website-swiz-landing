@@ -19,7 +19,7 @@
         "question": "How does Scheduling Wizard handle the ACGME duty hour rules?"
       },
       {
-        "answer": "Scheduling Wizard generates complete Block, Call, Clinic, and Attending schedules for surgical residency and fellowship programs. All four schedule types are built together, so a change in one propagates across the others. The finished schedules are delivered as Excel or Google Sheets, or on a custom live view we build for you that programs can upload directly to their existing publishing platform.",
+        "answer": "Scheduling Wizard generates complete Block, Call, Clinic, and Attending schedules for surgical residency and fellowship programs. All four schedule types are built together, so a change in one propagates across the others. The finished schedules are delivered as Excel or Google Sheets, or in a custom interface we build for you that programs can upload directly to their existing publishing platform.",
         "question": "What types of schedules does Scheduling Wizard generate for surgery programs?"
       },
       {
@@ -31,7 +31,7 @@
         "question": "What happens when a new chief resident takes over the surgery program?"
       },
       {
-        "answer": "No. It is entirely up to you. We build the schedule either way, and deliver it in the format and structure you want: Excel or Google Sheets, or a custom live view we build for you if that is useful. Many programs keep the platform they already have for day-to-day viewing and upload our schedules straight into it; others use the live view, or both. Whatever works best for your program.",
+        "answer": "No. It is entirely up to you. We build the schedule either way, and deliver it in the format and structure you want: Excel or Google Sheets, or a custom interface we build for you if that is useful. Many programs keep the platform they already have for day-to-day viewing and upload our schedules straight into it; others use the custom interface, or both. Whatever works best for your program.",
         "question": "Does Scheduling Wizard replace the platform we use now for surgery programs?"
       },
       {
@@ -39,7 +39,7 @@
         "question": "Who at a surgery residency program typically works with Scheduling Wizard?"
       },
       {
-        "answer": "The process has three steps. First, your program submits its scheduling rules, rotation requirements, ACGME rules, resident preferences, call coverage targets, and any site-specific rules. Second, our team builds a compliant, finished schedule. Third, you receive the finished schedule as Excel or Google Sheets, or on a custom live view we build for you, ready to review and publish. No software to learn, no platform to onboard.",
+        "answer": "The process has three steps. First, your program submits its scheduling rules, rotation requirements, ACGME rules, resident preferences, call coverage targets, and any site-specific rules. Second, our team builds a compliant, finished schedule. Third, you receive the finished schedule as Excel or Google Sheets, or in a custom interface we build for you, ready to review and publish. No software to learn, no platform to onboard.",
         "question": "How does the surgery residency scheduling process work with Scheduling Wizard?"
       }
     ],
@@ -111,9 +111,9 @@
           "highlights": [
             "No software to learn",
             "Delivered ready to publish",
-            "Or a custom live view we build"
+            "Or a custom interface we build"
           ],
-          "description": "Scheduling Wizard operates as a done-for-you managed service. Surgery programs submit rules and receive finished schedules, built to your rules, as Excel or Google Sheets, or on a custom live view we build for you. The schedules are built by our team, who do this full time."
+          "description": "Scheduling Wizard operates as a done-for-you managed service. Surgery programs submit rules and receive finished schedules, built to your rules, as Excel or Google Sheets, or in a custom interface we build for you. The schedules are built by our team, who do this full time."
         },
         {
           "id": "redrafts-included",
@@ -121,10 +121,10 @@
           "eyebrow": "What You Get",
           "highlights": [
             "Excel or Google Sheets, your format",
-            "Or a custom live view we build for you",
+            "Or a custom interface we build for you",
             "Mid-year rebuilds are not billed separately"
           ],
-          "description": "Schedules come back in the format your program asks for, as Excel or Google Sheets, or on a custom live view we build for you. When someone goes on leave, a rotation changes or coverage shifts mid-year, we rebuild around it. Major redrafts are part of the engagement rather than a change order, which is the difference between a finished schedule and a draft you maintain."
+          "description": "Schedules come back in the format your program asks for, as Excel or Google Sheets, or in a custom interface we build for you. When someone goes on leave, a rotation changes or coverage shifts mid-year, we rebuild around it. Major redrafts are part of the engagement rather than a change order, which is the difference between a finished schedule and a draft you maintain."
         }
       ],
       "title": "Built for Surgical Residency Programs",
@@ -150,7 +150,7 @@
     },
     "solution": {
       "title": "Your Surgery Schedules Done For You",
-      "description": "Submit your program's rules (rotation requirements, subspecialty ACGME rules, resident preferences, call fairness targets) and Scheduling Wizard delivers finished schedules built to the rules as Excel or Google Sheets, or on a custom live view we build for you. No software to learn. No annual retraining when chiefs rotate."
+      "description": "Submit your program's rules (rotation requirements, subspecialty ACGME rules, resident preferences, call fairness targets) and Scheduling Wizard delivers finished schedules built to the rules as Excel or Google Sheets, or in a custom interface we build for you. No software to learn. No annual retraining when chiefs rotate."
     },
     "metaTitle": "Surgery Residency Scheduling | Compliance Built In",
     "metaDescription": "Surgery residency scheduling is complex. Our managed service builds the block, call and clinic schedules to your rules and the ACGME requirements."

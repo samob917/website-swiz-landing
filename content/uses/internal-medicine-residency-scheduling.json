@@ -23,7 +23,7 @@
         "question": "How does Scheduling Wizard handle internal medicine X+Y scheduling models?"
       },
       {
-        "answer": "Scheduling Wizard delivers complete block rotation schedules, call schedules, clinic schedules, and attending schedules for internal medicine programs. All four schedule types are built together, so a change in one resolves dependencies in the others. Schedules are delivered as Excel or Google Sheets, or on a custom live view we build for you.",
+        "answer": "Scheduling Wizard delivers complete block rotation schedules, call schedules, clinic schedules, and attending schedules for internal medicine programs. All four schedule types are built together, so a change in one resolves dependencies in the others. Schedules are delivered as Excel or Google Sheets, or in a custom interface we build for you.",
         "question": "What types of schedules does Scheduling Wizard produce for IM programs?"
       },
       {
@@ -31,11 +31,11 @@
         "question": "What happens to our scheduling setup when our chief resident changes?"
       },
       {
-        "answer": "Yes. Many Scheduling Wizard clients use the platform they already have alongside the service. Scheduling Wizard handles the schedule building, delivering finished schedules as Excel or Google Sheets, or on a custom live view we build for you. You then upload those files to whatever platform you already publish through. There is no conflict between the two.",
+        "answer": "Yes. Many Scheduling Wizard clients use the platform they already have alongside the service. Scheduling Wizard handles the schedule building, delivering finished schedules as Excel or Google Sheets, or in a custom interface we build for you. You then upload those files to whatever platform you already publish through. There is no conflict between the two.",
         "question": "Can Scheduling Wizard integrate with your existing platform for schedule viewing?"
       },
       {
-        "answer": "The process has three steps. First, you submit your program's rules, rotation requirements, ACGME rules, resident preferences, call fairness targets, and clinic assignments. Second, our team builds your complete, compliant schedule. Third, you receive the finished schedule as Excel or Google Sheets, or on a custom live view we build for you, ready to review, approve and publish. No software to learn, nothing for you to configure.",
+        "answer": "The process has three steps. First, you submit your program's rules, rotation requirements, ACGME rules, resident preferences, call fairness targets, and clinic assignments. Second, our team builds your complete, compliant schedule. Third, you receive the finished schedule as Excel or Google Sheets, or in a custom interface we build for you, ready to review, approve and publish. No software to learn, nothing for you to configure.",
         "question": "How does the internal medicine residency scheduling process work with Scheduling Wizard?"
       }
     ],
@@ -107,9 +107,9 @@
           "highlights": [
             "No software to learn or operate",
             "Delivered as Excel or Google Sheets",
-            "Or a custom live view we build"
+            "Or a custom interface we build"
           ],
-          "description": "Scheduling Wizard is not software your chief residents have to learn. Submit your rules and receive finished IM schedules as Excel or Google Sheets, or on a custom live view we build for you, ready to review, approve, and upload to your existing publishing platform. The schedules are built by our team, who do this full time."
+          "description": "Scheduling Wizard is not software your chief residents have to learn. Submit your rules and receive finished IM schedules as Excel or Google Sheets, or in a custom interface we build for you, ready to review, approve, and upload to your existing publishing platform. The schedules are built by our team, who do this full time."
         },
         {
           "id": "redrafts-included",
@@ -117,10 +117,10 @@
           "eyebrow": "What You Get",
           "highlights": [
             "Excel or Google Sheets, your format",
-            "Or a custom live view we build for you",
+            "Or a custom interface we build for you",
             "Mid-year rebuilds are not billed separately"
           ],
-          "description": "Schedules come back in the format your program asks for, as Excel or Google Sheets, or on a custom live view we build for you. When someone goes on leave, a rotation changes or coverage shifts mid-year, we rebuild around it. Major redrafts are part of the engagement rather than a change order, which is the difference between a finished schedule and a draft you maintain."
+          "description": "Schedules come back in the format your program asks for, as Excel or Google Sheets, or in a custom interface we build for you. When someone goes on leave, a rotation changes or coverage shifts mid-year, we rebuild around it. Major redrafts are part of the engagement rather than a change order, which is the difference between a finished schedule and a draft you maintain."
         }
       ],
       "title": "Built for Internal Medicine Scheduling",
@@ -146,7 +146,7 @@
     },
     "solution": {
       "title": "Scheduling Wizard Handles Your IM Program",
-      "description": "Submit your internal medicine program's rotation requirements, ACGME rules, clinic assignments, and resident preferences. Our team produces finished, compliant block, call, and clinic schedules delivered as Excel or Google Sheets, or on a custom live view we build for you, ready to upload to whatever platform you already use. No software to learn. No institutional knowledge lost when chiefs rotate."
+      "description": "Submit your internal medicine program's rotation requirements, ACGME rules, clinic assignments, and resident preferences. Our team produces finished, compliant block, call, and clinic schedules delivered as Excel or Google Sheets, or in a custom interface we build for you, ready to upload to whatever platform you already use. No software to learn. No institutional knowledge lost when chiefs rotate."
     },
     "metaTitle": "Internal Medicine Residency Scheduling | Built For You",
     "metaDescription": "Internal medicine residency scheduling is a complex burden. Our managed service takes your rules and delivers a complete schedule built to the ACGME requirements."

@@ -15,11 +15,11 @@
     },
     "faq": [
       {
-        "answer": "Amion is a schedule publishing platform, while Scheduling Wizard is a managed service that builds the schedule itself. Many Scheduling Wizard clients continue using Amion to publish their finished schedules day-to-day. The difference is in schedule creation: Our team builds your compliant Block, Call, Clinic, and Attending schedules from your rules, then delivers them as Excel or Google Sheets, or on a custom live view we build for you, ready to upload directly to your existing platform.",
+        "answer": "Amion is a schedule publishing platform, while Scheduling Wizard is a managed service that builds the schedule itself. Many Scheduling Wizard clients continue using Amion to publish their finished schedules day-to-day. The difference is in schedule creation: Our team builds your compliant Block, Call, Clinic, and Attending schedules from your rules, then delivers them as Excel or Google Sheets, or in a custom interface we build for you, ready to upload directly to your existing platform.",
         "question": "What makes Scheduling Wizard different from Amion?"
       },
       {
-        "answer": "No. It is entirely up to you. We build the schedule either way, and deliver it in the format and structure you want: Excel or Google Sheets, or a custom live view we build for you if that is useful. Many programs keep Amion for day-to-day viewing and upload our schedules straight into it; others use the live view, or both. Whatever works best for your program.",
+        "answer": "No. It is entirely up to you. We build the schedule either way, and deliver it in the format and structure you want: Excel or Google Sheets, or a custom interface we build for you if that is useful. Many programs keep Amion for day-to-day viewing and upload our schedules straight into it; others use the custom interface, or both. Whatever works best for your program.",
         "question": "Do I have to stop using Amion if I work with Scheduling Wizard?"
       },
       {
@@ -27,11 +27,11 @@
         "question": "How does Scheduling Wizard handle the ACGME duty hour rules?"
       },
       {
-        "answer": "Scheduling Wizard operates as a fully managed service, meaning your program does not need to operate any scheduling software. You submit your rules, rotation requirements, resident preferences, and ACGME rules. Scheduling Wizard's team do the building and deliver finished, ready-to-publish schedules as Excel or Google Sheets, or on a custom live view we build for you. Chief residents are not required to learn or use any new platform.",
+        "answer": "Scheduling Wizard operates as a fully managed service, meaning your program does not need to operate any scheduling software. You submit your rules, rotation requirements, resident preferences, and ACGME rules. Scheduling Wizard's team do the building and deliver finished, ready-to-publish schedules as Excel or Google Sheets, or in a custom interface we build for you. Chief residents are not required to learn or use any new platform.",
         "question": "Who actually builds the schedule with Scheduling Wizard?"
       },
       {
-        "answer": "Scheduling Wizard generates Block (rotation), Call, Clinic, and Attending schedules. These are built together, so that changes in one schedule reflect across the others, removing the cross-schedule conflicts that arise when each schedule is built in isolation. Finished schedules are delivered as Excel or Google Sheets, or on a custom live view we build for you ready for whatever platform you publish through.",
+        "answer": "Scheduling Wizard generates Block (rotation), Call, Clinic, and Attending schedules. These are built together, so that changes in one schedule reflect across the others, removing the cross-schedule conflicts that arise when each schedule is built in isolation. Finished schedules are delivered as Excel or Google Sheets, or in a custom interface we build for you ready for whatever platform you publish through.",
         "question": "What types of schedules does Scheduling Wizard generate?"
       },
       {
@@ -41,7 +41,7 @@
     ],
     "hero": {
       "title": "Amion Manages Your Schedule. We Build It.",
-      "description": "You can keep Amion for the day to day. Send us your block, call and clinic rules, the ACGME ones and the local ones, and we build the schedule you upload to it, or a live view if you would rather have one."
+      "description": "You can keep Amion for the day to day. Send us your block, call and clinic rules, the ACGME ones and the local ones, and we build the schedule you upload to it, or a custom interface if you would rather have one."
     },
     "features": {
       "items": [
@@ -63,9 +63,9 @@
           "highlights": [
             "No software to learn",
             "Finished schedules delivered to you",
-            "Or a custom live view we build"
+            "Or a custom interface we build"
           ],
-          "description": "Unlike Amion's self-service model, Scheduling Wizard is a fully managed service. Submit your rules and receive finished schedules, built to your rules, as Excel or Google Sheets, or on a custom live view we build for you with no software to operate or learn. The schedules are built by our team, who do this full time."
+          "description": "Unlike Amion's self-service model, Scheduling Wizard is a fully managed service. Submit your rules and receive finished schedules, built to your rules, as Excel or Google Sheets, or in a custom interface we build for you with no software to operate or learn. The schedules are built by our team, who do this full time."
         },
         {
           "id": "acgme-compliance",
@@ -117,10 +117,10 @@
           "eyebrow": "What You Get",
           "highlights": [
             "Excel or Google Sheets, your format",
-            "Or a custom live view we build for you",
+            "Or a custom interface we build for you",
             "Mid-year rebuilds are not billed separately"
           ],
-          "description": "Schedules come back in the format your program asks for, as Excel or Google Sheets, or on a custom live view we build for you. When someone goes on leave, a rotation changes or coverage shifts mid-year, we rebuild around it. Major redrafts are part of the engagement rather than a change order, which is the difference between a finished schedule and a draft you maintain."
+          "description": "Schedules come back in the format your program asks for, as Excel or Google Sheets, or in a custom interface we build for you. When someone goes on leave, a rotation changes or coverage shifts mid-year, we rebuild around it. Major redrafts are part of the engagement rather than a change order, which is the difference between a finished schedule and a draft you maintain."
         }
       ],
       "title": "What Scheduling Wizard Handles That Amion Does Not",
@@ -146,7 +146,7 @@
     },
     "solution": {
       "title": "Schedule Creation Handled by Experts",
-      "description": "Scheduling Wizard acts as your dedicated scheduling team. Submit your program's rules and receive finished, ACGME-compliant Block, Call, Clinic, and Attending schedules as Excel or Google Sheets, or on a custom live view we build for you. Upload them to your existing platform for day-to-day viewing, exactly as you do today. No software to learn, no annual retraining."
+      "description": "Scheduling Wizard acts as your dedicated scheduling team. Submit your program's rules and receive finished, ACGME-compliant Block, Call, Clinic, and Attending schedules as Excel or Google Sheets, or in a custom interface we build for you. Upload them to your existing platform for day-to-day viewing, exactly as you do today. No software to learn, no annual retraining."
     },
     "metaTitle": "Amion Alternative | We Build It, You Keep Amion",
     "metaDescription": "Amion alternative for GME programs? Scheduling Wizard is a managed service that builds the schedule for you."

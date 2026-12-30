@@ -15,7 +15,7 @@
     },
     "faq": [
       {
-        "answer": "A managed scheduling service means your practice submits its rules and requirements, and an expert team handles the schedule building on your behalf. Scheduling Wizard takes your physician availability, coverage requirements, and preferences, has a team that does this full time build it, and delivers a finished physician schedule as Excel or Google Sheets, or on a custom live view we build for you. Your practice gets a finished schedule without needing to learn or operate any scheduling software.",
+        "answer": "A managed scheduling service means your practice submits its rules and requirements, and an expert team handles the schedule building on your behalf. Scheduling Wizard takes your physician availability, coverage requirements, and preferences, has a team that does this full time build it, and delivers a finished physician schedule as Excel or Google Sheets, or in a custom interface we build for you. Your practice gets a finished schedule without needing to learn or operate any scheduling software.",
         "question": "What is a managed scheduling service for private practice physicians?"
       },
       {
@@ -27,7 +27,7 @@
         "question": "How does Scheduling Wizard ensure fair scheduling across physician partners?"
       },
       {
-        "answer": "Scheduling Wizard delivers finished schedules as Excel or Google Sheets, or on a custom live view we build for you, ready for your practice to use immediately. If your practice uses a viewing or publishing platform, the finished schedule goes straight in. There is no separate platform or dashboard, the deliverable is a complete, finished schedule file your team can act on right away.",
+        "answer": "Scheduling Wizard delivers finished schedules as Excel or Google Sheets, or in a custom interface we build for you, ready for your practice to use immediately. If your practice uses a viewing or publishing platform, the finished schedule goes straight in. There is no separate platform or dashboard, the deliverable is a complete, finished schedule file your team can act on right away.",
         "question": "What does the scheduling output look like for a private practice?"
       },
       {
@@ -41,7 +41,7 @@
     ],
     "hero": {
       "title": "Private Practice Physician Scheduling, Built For You",
-      "description": "Send us your rules and receive complete physician schedules as Excel or Google Sheets files, or on a custom live view we build for the practice. No software to learn."
+      "description": "Send us your rules and receive complete physician schedules as Excel or Google Sheets files, or in a custom interface we build for the practice. No software to learn."
     },
     "features": {
       "items": [
@@ -63,9 +63,9 @@
           "highlights": [
             "No scheduling software to learn",
             "Rules submitted, schedules returned",
-            "Delivered as Excel or Google Sheets, or on a custom live view we build for you"
+            "Delivered as Excel or Google Sheets, or in a custom interface we build for you"
           ],
-          "description": "Submit your practice rules, physician preferences, and coverage requirements. Scheduling Wizard's expert team builds the schedule and delivers finished schedules as Excel or Google Sheets, or on a custom live view we build for you, ready for your practice to use immediately. The schedules are built by our team, who do this full time."
+          "description": "Submit your practice rules, physician preferences, and coverage requirements. Scheduling Wizard's expert team builds the schedule and delivers finished schedules as Excel or Google Sheets, or in a custom interface we build for you, ready for your practice to use immediately. The schedules are built by our team, who do this full time."
         },
         {
           "id": "full-coverage",
@@ -117,10 +117,10 @@
           "eyebrow": "What You Get",
           "highlights": [
             "Excel or Google Sheets, your format",
-            "Or a custom live view we build for you",
+            "Or a custom interface we build for you",
             "Mid-year rebuilds are not billed separately"
           ],
-          "description": "Schedules come back in the format your practice asks for, as Excel or Google Sheets, or on a custom live view we build for you. When a partner's availability changes, a site shifts its coverage or someone goes on leave, we rebuild around it. Major redrafts are part of the engagement rather than a change order."
+          "description": "Schedules come back in the format your practice asks for, as Excel or Google Sheets, or in a custom interface we build for you. When a partner's availability changes, a site shifts its coverage or someone goes on leave, we rebuild around it. Major redrafts are part of the engagement rather than a change order."
         }
       ],
       "title": "Built for Private Practice Physician Scheduling",
@@ -146,7 +146,7 @@
     },
     "solution": {
       "title": "A Managed Scheduling Service Built for Physicians",
-      "description": "Scheduling Wizard operates as a done-for-you managed service. Submit your practice rules, physician preferences, and coverage requirements, and receive finished physician schedules delivered as Excel or Google Sheets, or on a custom live view we build for you. No software to learn, no scheduling expertise required."
+      "description": "Scheduling Wizard operates as a done-for-you managed service. Submit your practice rules, physician preferences, and coverage requirements, and receive finished physician schedules delivered as Excel or Google Sheets, or in a custom interface we build for you. No software to learn, no scheduling expertise required."
     },
     "metaTitle": "Private Practice Physician Scheduling | Built For You",
     "metaDescription": "Private practice physician scheduling is complex. Our managed service takes your rules and delivers a complete schedule built to your rules."

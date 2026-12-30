@@ -15,7 +15,7 @@
     },
     "faq": [
       {
-        "answer": "Scheduling Wizard handles mid year changes through its managed service model; your program submits updated rules and receives a rebuilt schedule, built to the ACGME requirements, back as Excel or Google Sheets, or on a custom live view we build for you. There is no software for your team to operate. Our team rebuilds every affected schedule type together, so a single change in leave or coverage requirements does not cascade into unresolved conflicts elsewhere in the schedule.",
+        "answer": "Scheduling Wizard handles mid year changes through its managed service model; your program submits updated rules and receives a rebuilt schedule, built to the ACGME requirements, back as Excel or Google Sheets, or in a custom interface we build for you. There is no software for your team to operate. Our team rebuilds every affected schedule type together, so a single change in leave or coverage requirements does not cascade into unresolved conflicts elsewhere in the schedule.",
         "question": "How does Scheduling Wizard handle residency schedule mid year changes?"
       },
       {
@@ -109,7 +109,7 @@
             "Expert schedulers handle revisions",
             "Rest of the schedule left alone"
           ],
-          "description": "Scheduling Wizard is a done-for-you service. Your team submits the updated rules and receives the finished revised schedule as Excel or Google Sheets, or on a custom live view we build for you, no software to learn, no dashboards to operate, no annual retraining when chiefs rotate."
+          "description": "Scheduling Wizard is a done-for-you service. Your team submits the updated rules and receives the finished revised schedule as Excel or Google Sheets, or in a custom interface we build for you, no software to learn, no dashboards to operate, no annual retraining when chiefs rotate."
         },
         {
           "id": "redrafts-included",
@@ -117,10 +117,10 @@
           "eyebrow": "What You Get",
           "highlights": [
             "Excel or Google Sheets, your format",
-            "Or a custom live view we build for you",
+            "Or a custom interface we build for you",
             "Mid-year rebuilds are not billed separately"
           ],
-          "description": "Schedules come back in the format your program asks for, as Excel or Google Sheets, or on a custom live view we build for you. When someone goes on leave, a rotation changes or coverage shifts mid-year, we rebuild around it. Major redrafts are part of the engagement rather than a change order, which is the difference between a finished schedule and a draft you maintain."
+          "description": "Schedules come back in the format your program asks for, as Excel or Google Sheets, or in a custom interface we build for you. When someone goes on leave, a rotation changes or coverage shifts mid-year, we rebuild around it. Major redrafts are part of the engagement rather than a change order, which is the difference between a finished schedule and a draft you maintain."
         }
       ],
       "title": "Built for Mid Year Schedule Disruptions",
@@ -146,7 +146,7 @@
     },
     "solution": {
       "title": "Submit New Rules. Get a rebuilt Schedule.",
-      "description": "When mid year changes hit, submit your updated rules to Scheduling Wizard and receive the finished schedule, built to the ACGME requirements back as Excel or Google Sheets, or on a custom live view we build for you. Our managed service rebuilds across block, call, clinic, and attending schedules simultaneously, so nothing falls through the cracks."
+      "description": "When mid year changes hit, submit your updated rules to Scheduling Wizard and receive the finished schedule, built to the ACGME requirements back as Excel or Google Sheets, or in a custom interface we build for you. Our managed service rebuilds across block, call, clinic, and attending schedules simultaneously, so nothing falls through the cracks."
     },
     "metaTitle": "Residency Schedule Mid Year Changes | Rebuilt For You",
     "metaDescription": "Residency schedule mid year changes, handled. Our managed service rebuilds the affected parts of your schedule for you, with the ACGME rules applied and the rest left alone."

@@ -31,7 +31,7 @@
         "question": "Does Scheduling Wizard know the ACGME rules for my specific subspecialty?"
       },
       {
-        "answer": "Schedules are delivered as Excel or Google Sheets files. If you want one, we can also build a custom live view for your program, designed around your schedules. Many Scheduling Wizard clients upload these finished files directly into their existing platform for day-to-day viewing and access. Scheduling Wizard handles the schedule building, while you publish it where you already do. There is no new software for your program to learn or operate.",
+        "answer": "Schedules are delivered as Excel or Google Sheets files. If you want one, we can also build a custom interface for your program, designed around your schedules. Many Scheduling Wizard clients upload these finished files directly into their existing platform for day-to-day viewing and access. Scheduling Wizard handles the schedule building, while you publish it where you already do. There is no new software for your program to learn or operate.",
         "question": "How are schedules delivered and can we use them with your existing platform?"
       },
       {
@@ -73,10 +73,10 @@
           "eyebrow": "Managed Service",
           "highlights": [
             "No software to learn",
-            "Delivered as Excel, Sheets or a live view",
+            "Delivered as Excel, Sheets or a custom interface",
             "Our team does the building"
           ],
-          "description": "Programs submit their rules and receive finished schedules, built to your rules, as Excel or Google Sheets, or on a custom live view we build for you. There is no software to learn, no compliance checklist to run manually, and no reliance on a chief resident's institutional memory. The schedules are built by our team, who do this full time."
+          "description": "Programs submit their rules and receive finished schedules, built to your rules, as Excel or Google Sheets, or in a custom interface we build for you. There is no software to learn, no compliance checklist to run manually, and no reliance on a chief resident's institutional memory. The schedules are built by our team, who do this full time."
         },
         {
           "id": "institutional-continuity",
@@ -106,10 +106,10 @@
           "eyebrow": "What You Get",
           "highlights": [
             "Excel or Google Sheets, your format",
-            "Or a custom live view we build for you",
+            "Or a custom interface we build for you",
             "Mid-year rebuilds are not billed separately"
           ],
-          "description": "Schedules come back in the format your program asks for, as Excel or Google Sheets, or on a custom live view we build for you. When someone goes on leave, a rotation changes or coverage shifts mid-year, we rebuild around it. Major redrafts are part of the engagement rather than a change order, which is the difference between a finished schedule and a draft you maintain."
+          "description": "Schedules come back in the format your program asks for, as Excel or Google Sheets, or in a custom interface we build for you. When someone goes on leave, a rotation changes or coverage shifts mid-year, we rebuild around it. Major redrafts are part of the engagement rather than a change order, which is the difference between a finished schedule and a draft you maintain."
         }
       ],
       "title": "Built to Your Rules From the Start",
@@ -135,7 +135,7 @@
     },
     "solution": {
       "title": "Compliance Built Into Every Schedule",
-      "description": "Scheduling Wizard is a done-for-you managed service. Submit your program's rules and receive finished, ACGME-compliant Block, Call, Clinic, and Attending schedules as Excel or Google Sheets, or on a custom live view we build for you. Duty hour compliance is built into the schedule as it is created, not manually checked after the fact."
+      "description": "Scheduling Wizard is a done-for-you managed service. Submit your program's rules and receive finished, ACGME-compliant Block, Call, Clinic, and Attending schedules as Excel or Google Sheets, or in a custom interface we build for you. Duty hour compliance is built into the schedule as it is created, not manually checked after the fact."
     },
     "metaTitle": "ACGME Duty Hour Violations | Build the Rules In",
     "metaDescription": "Most ACGME duty hour violations trace back to the build. Scheduling Wizard builds the duty hour rules into the schedule itself, so there is less to find afterwards."

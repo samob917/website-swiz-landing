@@ -23,7 +23,7 @@
         "question": "How does Scheduling Wizard handle ACGME rules when the schedule is built for subspecialties?"
       },
       {
-        "answer": "No. It is entirely up to you. We build the schedule either way, and deliver it in the format and structure you want: Excel or Google Sheets, or a custom live view we build for you if that is useful. Many programs keep the platform they already have for day-to-day viewing and upload our schedules straight into it; others use the live view, or both. Whatever works best for your program.",
+        "answer": "No. It is entirely up to you. We build the schedule either way, and deliver it in the format and structure you want: Excel or Google Sheets, or a custom interface we build for you if that is useful. Many programs keep the platform they already have for day-to-day viewing and upload our schedules straight into it; others use the custom interface, or both. Whatever works best for your program.",
         "question": "Do I need to replace the platform we use now to use Scheduling Wizard?"
       },
       {
@@ -31,7 +31,7 @@
         "question": "Who at a residency program typically works with Scheduling Wizard?"
       },
       {
-        "answer": "Scheduling Wizard produces block or rotation schedules, Call schedules with fair call distribution, Clinic schedules, and Attending schedules. All four schedule types are built together, so that changes in one propagate correctly across the others. Finished schedules are delivered as Excel or Google Sheets, or on a custom live view we build for you ready for upload to the program's existing schedule publishing platform.",
+        "answer": "Scheduling Wizard produces block or rotation schedules, Call schedules with fair call distribution, Clinic schedules, and Attending schedules. All four schedule types are built together, so that changes in one propagate correctly across the others. Finished schedules are delivered as Excel or Google Sheets, or in a custom interface we build for you ready for upload to the program's existing schedule publishing platform.",
         "question": "What types of schedules does Scheduling Wizard produce for residency programs?"
       }
     ],
@@ -69,10 +69,10 @@
           "eyebrow": "Managed Service",
           "highlights": [
             "No software to learn",
-            "Delivered as Excel or Google Sheets, or on a custom live view we build for you",
+            "Delivered as Excel or Google Sheets, or in a custom interface we build for you",
             "Our team does the building"
           ],
-          "description": "Programs submit their rules and receive finished schedules, built to your rules, as Excel or Google Sheets, or on a custom live view we build for you. There is no platform to log into, no software to learn, and no training required when your chief residents rotate. The schedules are built by our team, who do this full time."
+          "description": "Programs submit their rules and receive finished schedules, built to your rules, as Excel or Google Sheets, or in a custom interface we build for you. There is no platform to log into, no software to learn, and no training required when your chief residents rotate. The schedules are built by our team, who do this full time."
         },
         {
           "id": "institutional-continuity",
@@ -102,10 +102,10 @@
           "eyebrow": "What You Get",
           "highlights": [
             "Excel or Google Sheets, your format",
-            "Or a custom live view we build for you",
+            "Or a custom interface we build for you",
             "Mid-year rebuilds are not billed separately"
           ],
-          "description": "Schedules come back in the format your program asks for, as Excel or Google Sheets, or on a custom live view we build for you. When someone goes on leave, a rotation changes or coverage shifts mid-year, we rebuild around it. Major redrafts are part of the engagement rather than a change order, which is the difference between a finished schedule and a draft you maintain."
+          "description": "Schedules come back in the format your program asks for, as Excel or Google Sheets, or in a custom interface we build for you. When someone goes on leave, a rotation changes or coverage shifts mid-year, we rebuild around it. Major redrafts are part of the engagement rather than a change order, which is the difference between a finished schedule and a draft you maintain."
         }
       ],
       "title": "Built to Your Subspecialty’s Rules",
@@ -131,7 +131,7 @@
     },
     "solution": {
       "title": "ACGME Requirements Built In From the Start",
-      "description": "Scheduling Wizard's managed service models your program's subspecialty-specific ACGME rules and rule set, then delivers finished, compliant Block, Call, Clinic, and Attending schedules as Excel or Google Sheets, or on a custom live view we build for you. No software to learn. No manual compliance checks. Scheduling knowledge persists year over year as chiefs rotate."
+      "description": "Scheduling Wizard's managed service models your program's subspecialty-specific ACGME rules and rule set, then delivers finished, compliant Block, Call, Clinic, and Attending schedules as Excel or Google Sheets, or in a custom interface we build for you. No software to learn. No manual compliance checks. Scheduling knowledge persists year over year as chiefs rotate."
     },
     "metaTitle": "ACGME Compliant Scheduling Software | Built For You",
     "metaDescription": "ACGME compliant scheduling software built for complex subspecialty rules. Our managed service builds the schedule to your rules and the ACGME requirements."

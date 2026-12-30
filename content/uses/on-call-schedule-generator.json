@@ -27,7 +27,7 @@
         "question": "How is on-call burden distributed fairly across residents?"
       },
       {
-        "answer": "Most scheduling tools are self-service platforms that require chief residents to learn and operate the software themselves. Scheduling Wizard is a managed service, programs submit their rules and receive finished schedules, built to your rules, back as Excel or Google Sheets, or on a custom live view we build for you, with no software to install or learn. Our schedulers handle the complexity. Programs can still upload the finished schedules to your existing platform for day-to-day viewing.",
+        "answer": "Most scheduling tools are self-service platforms that require chief residents to learn and operate the software themselves. Scheduling Wizard is a managed service, programs submit their rules and receive finished schedules, built to your rules, back as Excel or Google Sheets, or in a custom interface we build for you, with no software to install or learn. Our schedulers handle the complexity. Programs can still upload the finished schedules to your existing platform for day-to-day viewing.",
         "question": "What makes Scheduling Wizard different from self-service scheduling software?"
       },
       {
@@ -41,7 +41,7 @@
     ],
     "hero": {
       "title": "On Call Schedule Generator? We Can Build the Call Schedule For You",
-      "description": "Scheduling Wizard is a service, not a generator you operate. Send us your rules and requests and we build the call schedule, delivered as Excel or Google Sheets, or on a custom live view we build for you."
+      "description": "Scheduling Wizard is a service, not a generator you operate. Send us your rules and requests and we build the call schedule, delivered as Excel or Google Sheets, or in a custom interface we build for you."
     },
     "features": {
       "items": [
@@ -84,10 +84,10 @@
           "eyebrow": "Managed Service",
           "highlights": [
             "Submit rules, receive schedules",
-            "Delivered as Excel or Google Sheets, or on a custom live view we build for you",
+            "Delivered as Excel or Google Sheets, or in a custom interface we build for you",
             "No platform or software to learn"
           ],
-          "description": "Scheduling Wizard is a done-for-you managed service. Programs submit their rules and receive finished schedules, built to your rules, as Excel or Google Sheets, or on a custom live view we build for you. The schedules are built by our team, who do this full time."
+          "description": "Scheduling Wizard is a done-for-you managed service. Programs submit their rules and receive finished schedules, built to your rules, as Excel or Google Sheets, or in a custom interface we build for you. The schedules are built by our team, who do this full time."
         },
         {
           "id": "institutional-continuity",
@@ -117,10 +117,10 @@
           "eyebrow": "What You Get",
           "highlights": [
             "Excel or Google Sheets, your format",
-            "Or a custom live view we build for you",
+            "Or a custom interface we build for you",
             "Mid-year rebuilds are not billed separately"
           ],
-          "description": "Schedules come back in the format your program asks for, as Excel or Google Sheets, or on a custom live view we build for you. When someone goes on leave, a rotation changes or coverage shifts mid-year, we rebuild around it. Major redrafts are part of the engagement rather than a change order, which is the difference between a finished schedule and a draft you maintain."
+          "description": "Schedules come back in the format your program asks for, as Excel or Google Sheets, or in a custom interface we build for you. When someone goes on leave, a rotation changes or coverage shifts mid-year, we rebuild around it. Major redrafts are part of the engagement rather than a change order, which is the difference between a finished schedule and a draft you maintain."
         }
       ],
       "title": "Built for On Call Schedule Generation",
@@ -146,7 +146,7 @@
     },
     "solution": {
       "title": "A Done-For-You On Call Schedule Generator",
-      "description": "Submit your program's rules (duty hour rules, resident preferences, call fairness targets, and coverage requirements) and receive finished schedules, built to your rules, as Excel or Google Sheets, or on a custom live view we build for you. No software to learn. No annual retraining when your chiefs rotate."
+      "description": "Submit your program's rules (duty hour rules, resident preferences, call fairness targets, and coverage requirements) and receive finished schedules, built to your rules, as Excel or Google Sheets, or in a custom interface we build for you. No software to learn. No annual retraining when your chiefs rotate."
     },
     "metaTitle": "On Call Schedule Generator | We Build It For You",
     "metaDescription": "Looking for an on call schedule generator? A generator gives you a draft to repair. We give you the finished call schedule."

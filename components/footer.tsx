@@ -2,6 +2,10 @@ import Link from "next/link"
 import Image from "next/image"
 
 import { PrivacyChoicesLink } from "@/components/privacy-choices-link"
+import site from "@/content/site.json"
+
+// The blog link only shows once the blog is switched on (or on a preview).
+const BLOG_ON = site.blogLive === true || process.env.BLOG_LIVE === "true"
 
 const COLUMNS = [
   {
@@ -19,6 +23,7 @@ const COLUMNS = [
       { href: "/customers", label: "Customers" },
       { href: "/team", label: "Team" },
       { href: "/demo", label: "Demo" },
+      ...(BLOG_ON ? [{ href: "/blog", label: "Blog" }] : []),
       { href: "/contact", label: "Contact" },
     ],
   },

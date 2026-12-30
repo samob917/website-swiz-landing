@@ -27,7 +27,7 @@
         "question": "How is Scheduling Wizard different from other healthcare staff scheduling software?"
       },
       {
-        "answer": "Scheduling Wizard generates Block and rotation schedules, Call schedules with fair call distribution, Clinic schedules, and Attending physician schedules. All schedule types are built together, so that rules in one schedule are reflected across the others. Finished schedules are delivered as Excel or Google Sheets, or on a custom live view we build for you that programs can upload directly to their existing publishing platform.",
+        "answer": "Scheduling Wizard generates Block and rotation schedules, Call schedules with fair call distribution, Clinic schedules, and Attending physician schedules. All schedule types are built together, so that rules in one schedule are reflected across the others. Finished schedules are delivered as Excel or Google Sheets, or in a custom interface we build for you that programs can upload directly to their existing publishing platform.",
         "question": "What types of schedules does Scheduling Wizard generate?"
       },
       {
@@ -41,7 +41,7 @@
     ],
     "hero": {
       "title": "Healthcare Staff Scheduling, Built For You",
-      "description": "Scheduling Wizard builds physician and advanced practice provider schedules for residency and fellowship programs, provider groups and practices. Send us your rules and get finished schedules back as Excel or Google Sheets, or on a custom live view we build for you."
+      "description": "Scheduling Wizard builds physician and advanced practice provider schedules for residency and fellowship programs, provider groups and practices. Send us your rules and get finished schedules back as Excel or Google Sheets, or in a custom interface we build for you."
     },
     "features": {
       "items": [
@@ -62,10 +62,10 @@
           "eyebrow": "Managed Service",
           "highlights": [
             "No software to operate",
-            "Finished schedules as Excel or Google Sheets, or on a custom live view we build for you",
+            "Finished schedules as Excel or Google Sheets, or in a custom interface we build for you",
             "Our team does the building"
           ],
-          "description": "Programs submit their rules and receive finished schedules, built to your rules, as Excel or Google Sheets, or on a custom live view we build for you ready to publish. No platform to log into, no software to learn, no annual retraining when a new chief takes over. The schedules are built by our team, who do this full time."
+          "description": "Programs submit their rules and receive finished schedules, built to your rules, as Excel or Google Sheets, or in a custom interface we build for you ready to publish. No platform to log into, no software to learn, no annual retraining when a new chief takes over. The schedules are built by our team, who do this full time."
         },
         {
           "id": "institutional-continuity",
@@ -106,10 +106,10 @@
           "eyebrow": "What You Get",
           "highlights": [
             "Excel or Google Sheets, your format",
-            "Or a custom live view we build for you",
+            "Or a custom interface we build for you",
             "Mid-year rebuilds are not billed separately"
           ],
-          "description": "Schedules come back in the format your program asks for, as Excel or Google Sheets, or on a custom live view we build for you. When someone goes on leave, a rotation changes or coverage shifts mid-year, we rebuild around it. Major redrafts are part of the engagement rather than a change order, which is the difference between a finished schedule and a draft you maintain."
+          "description": "Schedules come back in the format your program asks for, as Excel or Google Sheets, or in a custom interface we build for you. When someone goes on leave, a rotation changes or coverage shifts mid-year, we rebuild around it. Major redrafts are part of the engagement rather than a change order, which is the difference between a finished schedule and a draft you maintain."
         }
       ],
       "title": "Built for How Physician Groups and Programs Actually Work",
@@ -135,7 +135,7 @@
     },
     "solution": {
       "title": "Your Schedules Built and Delivered by Experts",
-      "description": "Scheduling Wizard is a managed service, not staff scheduling software you have to operate. Send us your rules and receive finished Block, Call, Clinic and Attending schedules as Excel or Google Sheets, or on a custom live view we build for you. No software to learn. No institutional knowledge lost when the chief rotates."
+      "description": "Scheduling Wizard is a managed service, not staff scheduling software you have to operate. Send us your rules and receive finished Block, Call, Clinic and Attending schedules as Excel or Google Sheets, or in a custom interface we build for you. No software to learn. No institutional knowledge lost when the chief rotates."
     },
     "metaTitle": "Healthcare Staff Scheduling Software | Managed Service",
     "metaDescription": "Healthcare staff scheduling software that works for you, not against you. Our managed service builds physician and APP schedules and hands them back finished."

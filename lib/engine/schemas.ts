@@ -89,4 +89,12 @@ export const siteConfigSchema = z.object({
   footer: footerConfigSchema,
   usesIndex: usesIndexConfigSchema.optional(),
   featureImageMap: z.record(z.string(), z.string()).optional(),
+  // Without this, zod strips the blog block and /blog falls back to "Blog".
+  blog: z
+    .object({
+      heading: z.string(),
+      subtitle: z.string().optional(),
+      seo: z.object({ title: z.string(), description: z.string(), titleTemplate: z.string().optional() }),
+    })
+    .optional(),
 });
