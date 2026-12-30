@@ -59,7 +59,7 @@ const scale = [
   {
     figure: "60",
     unit: "physicians",
-    body: "A practice's call and clinic coverage across multiple sites, built to every physician's contract and shared equitably.",
+    body: "A practice's call and clinic coverage across multiple sites, built to every physician's contractual obligations and shared equitably.",
     href: "/uses/private-practice-physician-scheduling",
   },
   {
