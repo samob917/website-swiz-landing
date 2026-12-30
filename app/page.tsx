@@ -251,7 +251,7 @@ export default function HomePage() {
             <p className="eyebrow">Any size, any rule, any request</p>
             <h2 className="section-title mt-4">No complexity ceiling.</h2>
             <p className="mx-auto mt-4 max-w-xl text-[17px] leading-relaxed text-slate-600">
-              No schedule is too complicated and no request too specific. However many rules you have and however granular they get, they all go into the schedule we send back.
+              No schedule is too complicated and no request too specific. However many rules you have and however granular they get, we take every one of them into account.
             </p>
           </Reveal>
           <div className="mt-12 grid gap-5 md:grid-cols-3">
