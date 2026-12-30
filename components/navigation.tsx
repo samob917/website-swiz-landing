@@ -11,6 +11,7 @@ const LINKS = [
   { href: "/uses", label: "Use Cases" },
   { href: "/demo", label: "Demo" },
   { href: "/customers", label: "Customers" },
+  { href: "/blog", label: "Blog" },
   { href: "/team", label: "Team" },
   { href: "/contact", label: "Contact" },
 ]
@@ -19,7 +20,8 @@ const LINKS = [
  * Fixed header. Transparent over each page's dark hero, then a dark glass
  * bar once the reader scrolls, so "Schedule a call" is always one click away.
  */
-export function Navigation() {
+export function Navigation({ blogOn = false }: { blogOn?: boolean }) {
+  const links = blogOn ? LINKS : LINKS.filter((l) => l.href !== "/blog")
   const [isOpen, setIsOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
   const pathname = usePathname()
@@ -50,20 +52,20 @@ export function Navigation() {
           <span className="truncate text-[15px] font-semibold tracking-[0.08em] text-white sm:text-base">SCHEDULING <span className="text-yellow-500">WIZARD</span></span>
         </Link>
 
-        <div className="hidden items-center gap-1 lg:flex">
-          {LINKS.map((l) => {
+        <div className="hidden items-center gap-0.5 lg:flex xl:gap-1">
+          {links.map((l) => {
             const active = pathname === l.href || pathname.startsWith(l.href + "/")
             return (
               <Link
                 key={l.href}
                 href={l.href}
-                className={`nav-item relative rounded-full px-3.5 py-2 text-[15px] font-medium transition-all duration-200 active:scale-95 ${
+                className={`nav-item relative whitespace-nowrap rounded-full px-2.5 py-2 text-[15px] xl:px-3.5 font-medium transition-all duration-200 active:scale-95 ${
                   active ? "text-white" : "text-white/80 hover:bg-white/[0.06] hover:text-white"
                 }`}
                 aria-current={active ? "page" : undefined}
               >
                 {l.label}
-                <span aria-hidden className={`absolute inset-x-3.5 -bottom-0.5 h-[2px] rounded-full bg-yellow-500 transition-all duration-300 ${active ? "opacity-100" : "scale-x-0 opacity-0"}`} />
+                <span aria-hidden className={`absolute inset-x-2.5 -bottom-0.5 xl:inset-x-3.5 h-[2px] rounded-full bg-yellow-500 transition-all duration-300 ${active ? "opacity-100" : "scale-x-0 opacity-0"}`} />
               </Link>
             )
           })}
@@ -72,7 +74,7 @@ export function Navigation() {
         <div className="flex items-center gap-2">
           <Link
             href="/book"
-            className="btn-gold group hidden items-center gap-1.5 rounded-full px-4 py-2 text-sm font-semibold text-navy-950 sm:inline-flex"
+            className="btn-gold group hidden items-center gap-1.5 whitespace-nowrap rounded-full px-4 py-2 text-sm font-semibold text-navy-950 sm:inline-flex"
           >
             Schedule a call
             <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
@@ -90,7 +92,7 @@ export function Navigation() {
 
       {isOpen && (
         <div className="border-t border-white/10 px-3 pb-3 pt-2 lg:hidden">
-          {[{ href: "/", label: "Home" }, ...LINKS].map((l) => (
+          {links.map((l) => (
             <Link
               key={l.href}
               href={l.href}

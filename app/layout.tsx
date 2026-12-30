@@ -4,6 +4,7 @@ import { Inter } from "next/font/google"
 import "./globals.css"
 import { Navigation } from "@/components/navigation"
 import { Footer } from "@/components/footer"
+import site from "@/content/site.json"
 import { PrivacyChoices } from "@/components/privacy-choices"
 import { ThemeSwitcher } from "@/components/theme-switcher"
 import { WandSparkles } from "@/components/wand-sparkles"
@@ -68,7 +69,7 @@ export default function RootLayout({
         </head>
       <body className={`${inter.className} min-h-screen flex flex-col`}>
         <RouteProgress />
-        <Navigation />
+        <Navigation blogOn={site.blogLive === true || process.env.BLOG_LIVE === "true"} />
         <main className="flex-1">{children}</main>
         <ScheduleACall />
         <Footer />
