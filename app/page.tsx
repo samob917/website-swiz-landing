@@ -53,19 +53,25 @@ const scale = [
   {
     figure: "8",
     unit: "fellows",
-    body: "A fellowship's block, clinic and call schedules, built together so they never clash.",
+    lead: "A ",
+    highlight: "fellowship's",
+    body: " block, clinic and call schedules, built together so they never clash.",
     href: "/uses/fellowship-scheduling-software",
   },
   {
     figure: "60",
-    unit: "physicians",
-    body: "A critical care practice's coverage across multiple sites, built each quarter to every physician's contractual obligations and shared equitably.",
+    unit: "physicians & APPs",
+    lead: "A ",
+    highlight: "critical care practice's",
+    body: " coverage across multiple sites, built each quarter to every clinician's contractual obligations and shared equitably.",
     href: "/uses/private-practice-physician-scheduling",
   },
   {
-    figure: "390",
-    unit: "residents",
-    body: "A full internal medicine year: every service staffed, rotators from other departments placed, and hundreds of vacation and elective requests accounted for.",
+    figure: "350",
+    unit: "residents & rotators",
+    lead: "A full ",
+    highlight: "internal medicine year",
+    body: ": every service staffed, rotators from other departments placed, and hundreds of vacation and elective requests accounted for.",
     href: "/uses/internal-medicine-residency-scheduling",
   },
 ]
@@ -254,15 +260,17 @@ export default function HomePage() {
               No schedule is too complicated and no request too specific. However many rules you have and however granular they get, we take every one of them into account.
             </p>
           </Reveal>
-          <div className="mt-12 grid gap-5 md:grid-cols-3">
+          <div className="mt-12 grid gap-5 lg:grid-cols-3">
             {scale.map((x, i) => (
               <Reveal key={x.unit} delay={i * 90} className="h-full">
                 <Link href={x.href} className="card-link group flex h-full flex-col rounded-2xl border border-line bg-ivory p-7">
-                  <p className="flex items-baseline gap-2.5">
-                    <span className="text-5xl font-semibold tracking-[-0.04em] text-navy-950">{x.figure}</span>
-                    <span className="text-[15px] font-semibold uppercase tracking-[0.12em] text-yellow-700">{x.unit}</span>
+                  <p>
+                    <span className="block text-5xl font-semibold tracking-[-0.04em] text-navy-950">{x.figure}</span>
+                    <span className="mt-2 block text-[13px] font-semibold uppercase tracking-[0.12em] text-yellow-700">{x.unit}</span>
                   </p>
-                  <p className="mt-4 flex-1 text-[15px] leading-relaxed text-slate-600">{x.body}</p>
+                  <p className="mt-4 flex-1 text-[15px] leading-relaxed text-slate-600">
+                    {x.lead}<span className="font-semibold text-navy-950">{x.highlight}</span>{x.body}
+                  </p>
                   <span className="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-navy-950 transition-colors group-hover:text-yellow-700">
                     <span className="u-draw">See how</span>
                     <ArrowRight className="h-4 w-4 text-yellow-600 transition-transform group-hover:translate-x-1" />
