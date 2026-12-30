@@ -247,10 +247,10 @@ export default function HomePage() {
       {/* ───────────────────────── No complexity ceiling ───────────────────────── */}
       <section className="border-b border-line bg-white py-20 sm:py-24">
         <div className="mx-auto max-w-6xl px-5 sm:px-6 lg:px-8">
-          <Reveal className="mx-auto max-w-2xl text-center">
+          <Reveal className="mx-auto max-w-3xl text-center">
             <p className="eyebrow">Any size, any rule, any request</p>
             <h2 className="section-title mt-4">No complexity ceiling.</h2>
-            <p className="mx-auto mt-4 max-w-xl text-[17px] leading-relaxed text-slate-600">
+            <p className="mx-auto mt-4 max-w-[46rem] text-balance text-[17px] leading-relaxed text-slate-600">
               No schedule is too complicated and no request too specific. However many rules you have and however granular they get, we take every one of them into account.
             </p>
           </Reveal>
