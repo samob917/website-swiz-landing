@@ -59,7 +59,7 @@ const scale = [
   {
     figure: "60",
     unit: "physicians",
-    body: "A physician practice's call and clinic coverage across multiple sites, shared fairly.",
+    body: "A practice's call and clinic coverage across multiple sites, built to every physician's contract and shared equitably.",
     href: "/uses/private-practice-physician-scheduling",
   },
   {
@@ -248,10 +248,10 @@ export default function HomePage() {
       <section className="border-b border-line bg-white py-20 sm:py-24">
         <div className="mx-auto max-w-6xl px-5 sm:px-6 lg:px-8">
           <Reveal className="mx-auto max-w-2xl text-center">
-            <p className="eyebrow">Any size, any rules</p>
+            <p className="eyebrow">Any size, any rule, any request</p>
             <h2 className="section-title mt-4">No complexity ceiling.</h2>
             <p className="mx-auto mt-4 max-w-xl text-[17px] leading-relaxed text-slate-600">
-              The smallest fellowship and the largest residency get the same thing: a finished schedule, built to every one of their rules.
+              No schedule is too complicated and no request too specific. However many rules you have and however granular they get, they all go into the schedule we send back.
             </p>
           </Reveal>
           <div className="mt-12 grid gap-5 md:grid-cols-3">
