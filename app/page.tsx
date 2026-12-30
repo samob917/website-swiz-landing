@@ -154,7 +154,7 @@ export default function HomePage() {
           </h1>
 
           <p className="fade-up mt-6 text-xl font-medium tracking-[-0.01em] text-white sm:text-2xl" style={{ animationDelay: "140ms" }}>
-            Send us your rules. Just review the schedule we send back.
+            Send us your rules. <span className="text-[#E8DCC0]">Just review the schedule we send back.</span>
           </p>
 
           <p className="fade-up mx-auto mt-4 max-w-[38rem] text-[17px] leading-relaxed text-white/75 sm:text-lg" style={{ animationDelay: "200ms" }}>
