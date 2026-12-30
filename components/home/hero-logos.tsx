@@ -24,7 +24,7 @@ export function HeroLogos({ logos }: { logos: Logo[] }) {
   return (
     <div className={`hero-logos ${away ? "is-away" : ""}`}>
       <p className="hero-logos-line text-center text-[13px] font-medium uppercase tracking-[0.16em] text-white/60">
-        Serving 35+ departments<span className="hero-logos-incl">, including</span>
+        Serving 35+ <span className="whitespace-nowrap">departments<span className="hero-logos-incl">, including</span></span>
       </p>
       <div aria-hidden={away} className="hero-logos-row mt-6 flex flex-wrap items-center justify-center gap-x-10 gap-y-6 sm:gap-x-14">
         {logos.map((l) => (

@@ -146,7 +146,7 @@ export default function HomePage() {
               what we do in the words people search for. */}
           <h1 className="mt-7">
             <span className="fade-up block text-[12px] font-semibold uppercase tracking-[0.2em] text-white/50 sm:text-[13px]" style={{ animationDelay: "40ms" }}>
-              Residency &amp; physician scheduling, done for you
+              Your team of residency &amp; physician scheduling experts
             </span>
             <span className="mt-4 block text-[clamp(2.4rem,7vw,4.75rem)] font-semibold leading-[1.02] tracking-[-0.04em] text-white lg:whitespace-nowrap">
               <span className="word-rise" style={{ animationDelay: "60ms" }}>Never</span>{" "}<span className="word-rise" style={{ animationDelay: "180ms" }}>Schedule</span>{" "}<TypedAgain />
