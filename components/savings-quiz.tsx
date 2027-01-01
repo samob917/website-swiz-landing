@@ -15,6 +15,9 @@ import { gtmEvent } from "@/lib/gtm-client"
 const ENDPOINT = "https://digitalmasterygroup.com/schedwiz-quiz-api/lead"
 const BOOK_URL = "/book"
 const SAVING_RATE = 0.5 // "about half of what you pay now"
+// Below this yearly spend there's no dollar estimate: the visitor is asked to
+// book a call for a quote instead.
+const MIN_SPEND_FOR_ESTIMATE = 20000
 // The estimate only shows for these answers.
 const BIG_VENDORS = ["QGenda", "Lightning Bolt (PerfectServe)"]
 /* ------------------ */
@@ -38,6 +41,10 @@ type Result = { kind: "amount"; saving: number } | { kind: "manual" } | { kind: 
 
 const isBigVendor = (a: Answers) =>
   a.current_method === "Scheduling software" && BIG_VENDORS.includes(String(a.current_vendor))
+
+// A dollar estimate only for big-vendor users who spend at least MIN_SPEND_FOR_ESTIMATE.
+const showsEstimate = (a: Answers) =>
+  isBigVendor(a) && typeof a.yearly_spend === "number" && a.yearly_spend >= MIN_SPEND_FOR_ESTIMATE
 
 const inputClass =
   "mb-4 w-full rounded-xl border border-white/15 bg-white/[0.04] px-4 py-3.5 text-base text-white placeholder:text-white/40 focus:border-[#D9B868] focus:outline-none"
@@ -110,7 +117,7 @@ export function SavingsQuiz() {
     if (field("website")) return // honeypot
 
     const spendValue = typeof answers.yearly_spend === "number" ? answers.yearly_spend : null
-    const saving = spendValue && isBigVendor(answers) ? Math.round(spendValue * SAVING_RATE) : null
+    const saving = showsEstimate(answers) && spendValue ? Math.round(spendValue * SAVING_RATE) : null
     const lead = {
       name,
       email,
@@ -144,7 +151,7 @@ export function SavingsQuiz() {
     setStage("result")
   }
 
-  const hasEstimate = typeof answers.yearly_spend === "number"
+  const hasEstimate = showsEstimate(answers)
 
   return (
     <div className="rounded-[20px] border border-white/[0.12] bg-[#121a30]/90 px-6 py-8 text-white shadow-[0_30px_70px_-40px_rgba(0,0,0,0.6)] backdrop-blur-sm sm:px-9 sm:py-10">
