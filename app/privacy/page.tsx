@@ -31,7 +31,7 @@ export const metadata: Metadata = {
 
 // Shown to visitors. Update this whenever the policy text changes;
 // scripts/check-privacy-date.mjs warns on every build if it goes stale.
-const LAST_UPDATED = "December 29, 2026"
+const LAST_UPDATED = "December 31, 2026"
 
 export default function PrivacyPage() {
   return (
@@ -116,8 +116,9 @@ export default function PrivacyPage() {
               <p>
                 PostHog processes analytics data on our behalf, under our
                 instructions, and not for their own purposes, and we keep it
-                only while it is useful. Form submissions reach us by email
-                through EmailJS. The site is hosted by Vercel.
+                only while it is useful. Form submissions reach us by email,
+                either through EmailJS or through a marketing agency that works
+                for us. The site is hosted by Vercel.
               </p>
             </section>
 
